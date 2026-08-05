@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6192d211c6acdbc44ba5479a2b4e78f1, type: 3}
+  m_Name: Cup Sprites
+  m_EditorClassIdentifier: Assembly-CSharp::CupSpriteDataBase
+  flowerSprites:
+  - colorId: 0
+    FirstCupSprite: {fileID: 2376297506515363512, guid: a40f63d3c7c79ef42a276294816ce235, type: 3}
+    FrontCupSprite: {fileID: 21300000, guid: 03188134982fe004fbd5bc62dc6b41ff, type: 3}
+    BackCupSprite: {fileID: 21300000, guid: 7405a59e2a7869e48bfaeb09ed4dbd77, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: 588dedf078b0ef5408fc2fea93d723c6, type: 3}
+  - colorId: 3
+    FirstCupSprite: {fileID: 21300000, guid: 6998eb6e98ce9754da869b1f5ddd071a, type: 3}
+    FrontCupSprite: {fileID: 21300000, guid: 9c55f67dcbf7ba0408f1e3fdb05c6ede, type: 3}
+    BackCupSprite: {fileID: 21300000, guid: f489779123830d045be595800f0eb8a8, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: 6b5793f91e8280549a753c47e88d970f, type: 3}
+  - colorId: 1
+    FirstCupSprite: {fileID: 21300000, guid: a2fcf122f08dab34faf1683060cecaa9, type: 3}
+    FrontCupSprite: {fileID: 21300000, guid: 0f7fb0ca260112e459a3b21aa6962937, type: 3}
+    BackCupSprite: {fileID: 21300000, guid: 0bf3a533a865cab40a40c883cc1c7113, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: fb4b6eff995318a46bef4f7183ef4a08, type: 3}
+  - colorId: 5
+    FirstCupSprite: {fileID: 21300000, guid: 397403d2ccc602c4d9bb5ebeb26bc263, type: 3}
+    FrontCupSprite: {fileID: 21300000, guid: e734aa33417ca354e87dfd8753931f62, type: 3}
+    BackCupSprite: {fileID: 21300000, guid: 532e29017366b704a8464388892134c6, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: 60479623518c6d1408462835d3a5b876, type: 3}

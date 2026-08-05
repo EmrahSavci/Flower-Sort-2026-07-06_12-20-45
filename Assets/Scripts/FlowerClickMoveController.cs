@@ -1,0 +1,491 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class FlowerClickMoveController : MonoBehaviour
+{
+    public static FlowerClickMoveController Instance { get; private set; }
+
+    [Header("Canvas")]
+    [SerializeField] private Canvas canvas;
+    [SerializeField] private RectTransform dragLayer;
+
+    [Header("Animasyon ayarları")]
+    [SerializeField] private float exitUpDuration = 0.08f;
+    [SerializeField] private float curveDuration = 0.35f;
+    [SerializeField] private float dropDuration = 0.16f;
+    [SerializeField] private float delayBetweenFlowers = 0.06f;
+    [SerializeField] private float curveHeight = 180f;
+
+    [Header("Column tamamlanma animasyonu")]
+    [SerializeField] private float completeExitDuration = 0.08f;
+    [SerializeField] private float completeCurveDuration = 0.28f;
+    [SerializeField] private float completeEnterDuration = 0.12f;
+    [SerializeField] private float completeDelayBetweenFlowers = 0.04f;
+    [SerializeField] private float completeCurveHeight = 120f;
+    [SerializeField] private float completeScaleOutDuration = 0.08f;
+
+    private Camera uiCamera;
+
+    private FlowerColumn selectedSourceColumn;
+    private List<FlowerItem> selectedGroup;
+
+    private bool isAnimating;
+
+
+    [Header("Flower Sprite Database")]
+    [SerializeField] private FlowerSpriteDatabase flowerSpriteDatabase;
+
+    [Header("Gray çiçek açılınca dönüşeceği renk")]
+    [SerializeField] private FlowerColorId grayUnlockColor = FlowerColorId.Blue;
+    private void Awake()
+    {
+        Instance = this;
+
+        if (canvas.renderMode == RenderMode.ScreenSpaceOverlay)
+            uiCamera = null;
+        else
+            uiCamera = canvas.worldCamera;
+    }
+    
+    public void OnFlowerClicked(FlowerItem clickedFlower)
+    {
+        if (isAnimating)
+            return;
+
+        if (clickedFlower == null || clickedFlower.currentColumn == null)
+            return;
+
+        // Bir grup seçiliyken başka column içindeki çiçeğe tıklanırsa,
+        // o çiçeğin bulunduğu column hedef kabul edilir.
+        if (selectedGroup != null && selectedSourceColumn != null)
+        {
+            if (clickedFlower.currentColumn != selectedSourceColumn)
+            {
+                TryMoveSelectedGroupTo(clickedFlower.currentColumn);
+                SelectFlowerGroup(clickedFlower);//hedef columda çiçek üzerine tıklanırsa Yeni çiçek seçimi yapılır.
+                return;
+            }
+        }
+
+        SelectFlowerGroup(clickedFlower);
+    }
+
+    public void OnColumnClicked(FlowerColumn clickedColumn)
+    {
+        if (isAnimating)
+            return;
+
+        if (clickedColumn == null)
+            return;
+
+        if (selectedGroup == null || selectedSourceColumn == null)
+            return;
+
+
+        TryMoveSelectedGroupTo(clickedColumn);
+    }
+
+    private void SelectFlowerGroup(FlowerItem clickedFlower)
+    {
+        //Seçili çiçek tekrar tıklanırsa seçim iptal edilir.
+        if (clickedFlower.isSelectedFlower)
+        {
+            ClearSelection();
+            return;
+        }
+
+        // Yeni bir çiçek seçildiğinde önceki seçim iptal edilir.
+        ClearSelectionVisual();
+
+        FlowerColumn sourceColumn = clickedFlower.currentColumn;
+
+        List<FlowerItem> group = sourceColumn.GetSelectedGroupFromTopFlower(clickedFlower);
+
+        if (group == null || group.Count == 0)
+            return;
+
+        selectedSourceColumn = sourceColumn;
+        selectedGroup = group;
+
+        foreach (FlowerItem flower in selectedGroup)
+        {
+            flower.SetSelected(true);
+        }
+        SoundManager.Instance.PlayFlowerSelectSound();
+    }
+
+    private void TryMoveSelectedGroupTo(FlowerColumn targetColumn)
+    {
+        if (targetColumn == null)
+            return;
+
+        if (targetColumn == selectedSourceColumn)
+        {
+            ClearSelection();
+            return;
+        }
+
+        int moveCount = targetColumn.GetAcceptableMoveCount(selectedGroup);
+
+        if (moveCount <= 0)
+        {
+            Debug.Log("Bu column'a çiçek taşınamaz.");
+            ClearSelection();
+            return;
+        }
+
+        // Eğer 5 çiçek seçili ama hedefte 4 boş yer varsa,
+        // en üstten 4 çiçek gider, en alttaki 1 çiçek kaynakta kalır.
+        List<FlowerItem> moveGroup = selectedGroup.GetRange(
+            selectedGroup.Count - moveCount,
+            moveCount
+        );
+        LevelLoader.Instance.OnMove?.Invoke(moveGroup.Count);
+        FlowerColumn sourceColumn = selectedSourceColumn;
+        
+        ClearSelectionVisual();
+
+        selectedGroup = null;
+        selectedSourceColumn = null;
+
+        StartCoroutine(MoveGroupRoutine(sourceColumn, targetColumn, moveGroup));
+    }
+
+    private IEnumerator MoveGroupRoutine(
+    FlowerColumn sourceColumn,
+    FlowerColumn targetColumn,
+    List<FlowerItem> moveGroupBottomToTop)
+    {
+        isAnimating = true;
+
+        int targetStartIndex = targetColumn.FlowerCount;
+
+        sourceColumn.RemoveGroup(moveGroupBottomToTop);
+
+        // Seçilen çiçekler kaynak column'dan çıktıktan sonra,
+        // kaynak column'da kalan en üst çiçeği kontrol ediyoruz.
+        FlowerItem sourceTopFlower = sourceColumn.GetTopFlower();
+
+        if (sourceTopFlower != null)
+        {
+            Debug.Log("Kaynak column yeni en üst çiçek: " + sourceTopFlower.colorId);
+
+            if (sourceTopFlower.colorId == FlowerColorId.Gray)
+            {
+                sourceColumn.TryChangeTopGrayFlowerColor(
+                    sourceTopFlower.hiddenColorId,
+                    flowerSpriteDatabase
+                );
+
+                Debug.Log("Gray çiçek açıldı ve rengi değiştirildi: " + grayUnlockColor);
+            }
+        }
+        sourceColumn.Arrange(true);
+
+        List<FlowerItem> moveOrderTopToBottom = new List<FlowerItem>(moveGroupBottomToTop);
+        moveOrderTopToBottom.Reverse();
+
+        int completedCount = 0;
+
+        for (int i = 0; i < moveOrderTopToBottom.Count; i++)
+        {
+            FlowerItem flower = moveOrderTopToBottom[i];
+
+            int targetSlotIndex = targetStartIndex + i;
+            Vector3 finalWorldPosition = targetColumn.GetSlotWorldPosition(targetSlotIndex);
+
+            StartCoroutine(MoveSingleFlowerRoutine(
+                flower,
+                sourceColumn.MovePointWorldPosition,
+                targetColumn.MovePointWorldPosition,
+                finalWorldPosition,
+                targetColumn,
+                () => completedCount++
+            ));
+
+            yield return new WaitForSeconds(delayBetweenFlowers);
+        }
+
+        yield return new WaitUntil(() => completedCount >= moveOrderTopToBottom.Count);
+
+       
+        // Hedef column tamamen dolduysa ve tek renk olduysa saksıya gönder.
+        if (targetColumn.IsFullAndSameColor(moveGroupBottomToTop[0]))
+        {
+            yield return StartCoroutine(CompleteColumnRoutine(targetColumn));
+        }
+
+        isAnimating = false;
+    }
+
+    private IEnumerator CompleteColumnRoutine(FlowerColumn column)
+    {
+        
+
+        List<FlowerItem> allFlowersBottomToTop = column.GetAllFlowersBottomToTopCopy();
+
+        if (allFlowersBottomToTop == null || allFlowersBottomToTop.Count == 0)
+            yield break;
+
+        column.RemoveGroup(allFlowersBottomToTop);
+
+        List<FlowerItem> moveOrderTopToBottom = new List<FlowerItem>(allFlowersBottomToTop);
+        moveOrderTopToBottom.Reverse();
+
+        int completedCount = 0;
+
+        for (int i = 0; i < moveOrderTopToBottom.Count; i++)
+        {
+            FlowerItem flower = moveOrderTopToBottom[i];
+
+            StartCoroutine(MoveCompletedFlowerIntoCupRoutine(
+                flower,
+                column,
+                () => {  completedCount++; }
+            ));
+
+            yield return new WaitForSeconds(completeDelayBetweenFlowers);
+        }
+        column.SetCompleted();
+        yield return new WaitUntil(() => completedCount >= moveOrderTopToBottom.Count);
+    }
+
+    private IEnumerator MoveCompletedFlowerIntoCupRoutine(
+        FlowerItem flower,
+        FlowerColumn column,
+        System.Action onComplete)
+    {
+        LeanTween.cancel(flower.gameObject);
+
+        Vector3 startScale = flower.Rect.localScale;
+
+        flower.CanvasGroup.blocksRaycasts = false;
+        flower.SetSelected(false, true);
+
+        flower.Rect.SetParent(dragLayer, true);
+        flower.Rect.SetAsLastSibling();
+
+        Vector2 exitLocal = WorldToDragLayerLocal(column.MovePointWorldPosition);
+        Vector2 cupEnterLocal = WorldToDragLayerLocal(column.CupEnterWorldPosition);
+        Vector2 cupInsideLocal = WorldToDragLayerLocal(column.CupInsideWorldPosition);
+
+        // 1) Çiçek önce column ucuna çıksın.
+        yield return MoveLocalLine(
+            flower.Rect,
+            exitLocal,
+            completeExitDuration,
+            LeanTweenType.easeOutSine
+        );
+
+        // 2) Curve ile saksı ağzına gitsin.
+        yield return MoveLocalCurve(
+            flower.Rect,
+            cupEnterLocal,
+            completeCurveDuration,
+            completeCurveHeight
+        );
+
+        // 3) Saksının içine insin.
+        yield return MoveLocalLine(
+            flower.Rect,
+            cupInsideLocal,
+            completeEnterDuration,
+            LeanTweenType.easeInSine
+        );
+
+        flower.Rect.SetParent(column.CupInsideContainer, true);
+        flower.Rect.position = column.CupInsideWorldPosition;
+
+        if (column.HideFlowersAfterComplete)
+        {
+            yield return ScaleOutFlower(flower.Rect, completeScaleOutDuration);
+            flower.gameObject.SetActive(false);
+            SoundManager.Instance.PlayFlowerDropSound();
+        }
+        else
+        {
+            flower.Rect.localScale = startScale;
+        }
+
+        flower.CanvasGroup.blocksRaycasts = true;
+
+        onComplete?.Invoke();
+    }
+
+    private IEnumerator ScaleOutFlower(RectTransform rect, float duration)
+    {
+        bool completed = false;
+
+        Vector3 startScale = rect.localScale;
+
+        LeanTween.scale(rect.gameObject, Vector3.zero, duration)
+            .setEaseInBack()
+            .setOnComplete(() =>
+            {
+                completed = true;
+            });
+
+        yield return new WaitUntil(() => completed);
+
+        rect.localScale = startScale;
+    }
+    private IEnumerator MoveSingleFlowerRoutine(
+        FlowerItem flower,
+        Vector3 sourceExitWorldPosition,
+        Vector3 targetEntryWorldPosition,
+        Vector3 finalWorldPosition,
+        FlowerColumn targetColumn,
+        System.Action onComplete)
+    {
+        LeanTween.cancel(flower.gameObject);
+
+        flower.CanvasGroup.blocksRaycasts = false;
+
+        flower.Rect.SetParent(dragLayer, true);
+        flower.Rect.SetAsLastSibling();
+
+        Vector2 sourceExitLocal = WorldToDragLayerLocal(sourceExitWorldPosition);
+        Vector2 targetEntryLocal = WorldToDragLayerLocal(targetEntryWorldPosition);
+        Vector2 finalLocal = WorldToDragLayerLocal(finalWorldPosition);
+
+        // 1) Kaynak column'un üst ucuna çık.
+        yield return MoveLocalLine(
+            flower.Rect,
+            sourceExitLocal,
+            exitUpDuration,
+            LeanTweenType.easeOutSine
+        );
+
+        // 2) Curve şeklinde hedef column'un üst ucuna git.
+        yield return MoveLocalCurve(
+            flower.Rect,
+            targetEntryLocal,
+            curveDuration,
+            curveHeight
+        );
+
+        // 3) Hedef column'un üstünden aşağı slot pozisyonuna in.
+        yield return MoveLocalLine(
+            flower.Rect,
+            finalLocal,
+            dropDuration,
+            LeanTweenType.easeInOutSine
+        );
+
+        targetColumn.AttachFlowerWithoutArrange(flower);
+        flower.Rect.position = finalWorldPosition;
+
+        flower.CanvasGroup.blocksRaycasts = true;
+
+        onComplete?.Invoke();
+    }
+
+    private IEnumerator MoveLocalLine(
+        RectTransform rect,
+        Vector2 targetLocalPosition,
+        float duration,
+        LeanTweenType easeType)
+    {
+        bool completed = false;
+
+        Vector2 startPosition = rect.anchoredPosition;
+        SoundManager.Instance.PlayFlowerMoveSound();
+        LeanTween.value(rect.gameObject, 0f, 1f, duration)
+            .setEase(easeType)
+            .setOnUpdate((float t) =>
+            {
+                rect.anchoredPosition = Vector2.Lerp(
+                    startPosition,
+                    targetLocalPosition,
+                    t
+                );
+            })
+            .setOnComplete(() =>
+            {
+                completed = true;
+            });
+
+        yield return new WaitUntil(() => completed);
+    }
+
+    private IEnumerator MoveLocalCurve(
+        RectTransform rect,
+        Vector2 targetLocalPosition,
+        float duration,
+        float height)
+    {
+        bool completed = false;
+
+        Vector2 startPosition = rect.anchoredPosition;
+
+        Vector2 controlPosition =
+            (startPosition + targetLocalPosition) * 0.5f + Vector2.up * height;
+
+        SoundManager.Instance.PlayFlowerSwapSound();
+
+        LeanTween.value(rect.gameObject, 0f, 1f, duration)
+            .setEase(LeanTweenType.easeInOutSine)
+            .setOnUpdate((float t) =>
+            {
+                rect.anchoredPosition = QuadraticBezier(
+                    startPosition,
+                    controlPosition,
+                    targetLocalPosition,
+                    t
+                );
+            })
+            .setOnComplete(() =>
+            {
+                completed = true;
+            });
+
+        yield return new WaitUntil(() => completed);
+    }
+
+    private Vector2 QuadraticBezier(Vector2 p0, Vector2 p1, Vector2 p2, float t)
+    {
+        float oneMinusT = 1f - t;
+
+        return oneMinusT * oneMinusT * p0 +
+               2f * oneMinusT * t * p1 +
+               t * t * p2;
+    }
+
+    private Vector2 WorldToDragLayerLocal(Vector3 worldPosition)
+    {
+        Vector2 screenPoint = RectTransformUtility.WorldToScreenPoint(
+            uiCamera,
+            worldPosition
+        );
+
+        RectTransformUtility.ScreenPointToLocalPointInRectangle(
+            dragLayer,
+            screenPoint,
+            uiCamera,
+            out Vector2 localPoint
+        );
+
+        return localPoint;
+    }
+
+    private void ClearSelection()
+    {
+        ClearSelectionVisual();
+
+        selectedGroup = null;
+        selectedSourceColumn = null;
+    }
+
+    private void ClearSelectionVisual()
+    {
+        if (selectedGroup == null)
+            return;
+
+        foreach (FlowerItem flower in selectedGroup)
+        {
+            if (flower != null)
+                flower.SetSelected(false);
+        }
+    }
+}
