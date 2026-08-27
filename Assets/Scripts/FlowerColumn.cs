@@ -55,6 +55,13 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
     public bool IsCompleted { get; private set; }
     public bool HideFlowersAfterComplete => hideFlowersAfterComplete;
     public bool isEmptyColumn = false;
+
+    [Header("Mix Animation")]
+    [SerializeField] private float mixDuration = 0.55f;
+    [SerializeField] private float mixCurveWidth = 180f;
+    [SerializeField] private float mixDelay = 0.1f;
+
+    private bool isMixing;
     public Vector3 MovePointWorldPosition
     {
         get
@@ -184,7 +191,14 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
         if (FlowerClickMoveController.Instance == null)
             return;
 
+        if(!FlowerClickMoveController.Instance.isMixActive)
         FlowerClickMoveController.Instance.OnColumnClicked(this);
+        else
+        {
+            FlowerClickMoveController.Instance.isMixActive = false;
+            MixFlowersInColumn();
+        }
+        
     }
 
     public void InitFromContainer()
@@ -209,7 +223,111 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
 
         Arrange(false);
     }
+   
 
+    #region Mix Booster
+    public void MixFlowersInColumn()
+    {
+        if (isMixing)
+            return;
+
+        if (Flowers == null || Flowers.Count <= 1)
+            return;
+
+        StartCoroutine(MixFlowersRoutine());
+
+    }
+    private IEnumerator MixFlowersRoutine()
+    {
+        isMixing = true;
+
+        if (Flowers == null || Flowers.Count <= 1)
+        {
+            isMixing = false;
+            yield break;
+        }
+
+        // Mantıksal sıralamayı tersine çevir.
+        Flowers.Reverse();
+
+        int completedCount = 0;
+
+        // Animasyon sırasında tıklanamasın.
+        foreach (FlowerItem flower in Flowers)
+        {
+            flower.CanvasGroup.blocksRaycasts = false;
+        }
+
+        for (int i = 0; i < Flowers.Count; i++)
+        {
+            FlowerItem flower = Flowers[i];
+
+            Vector2 startPosition = flower.Rect.anchoredPosition;
+            Vector2 targetPosition = slotsBottomToTop[i].anchoredPosition;
+
+            float sideOffset;
+
+            // Çiçek yukarı çıkıyorsa sol taraftan,
+            // aşağı iniyorsa sağ taraftan dolaşsın.
+            if (targetPosition.y > startPosition.y)
+            {
+                sideOffset = -mixCurveWidth;
+            }
+            else if (targetPosition.y < startPosition.y)
+            {
+                sideOffset = mixCurveWidth;
+            }
+            else
+            {
+                // Ortadaki çiçek kendi yerinde kalıyorsa curve gerekmez.
+                flower.Rect.anchoredPosition = targetPosition;
+                completedCount++;
+                continue;
+            }
+            SoundManager.Instance.PlayFlowerDropSound();
+            StartCoroutine(
+                MoveMixedFlowerCurve(
+                    flower,
+                    targetPosition,
+                    sideOffset,
+                    () => completedCount++
+                )
+            );
+
+            yield return new WaitForSeconds(mixDelay);
+        }
+
+        yield return new WaitUntil(() => completedCount >= Flowers.Count);
+
+        // Hierarchy sırasını da Flowers listesiyle eşitle.
+        for (int i = 0; i < Flowers.Count; i++)
+        {
+            Flowers[i].Rect.SetSiblingIndex(i);
+            Flowers[i].currentColumn = this;
+            Flowers[i].CanvasGroup.blocksRaycasts = true;
+        }
+
+        isMixing = false;
+    }
+    private IEnumerator MoveMixedFlowerCurve(
+    FlowerItem flower,
+    Vector2 targetPosition,
+    float sideOffset,
+    System.Action onComplete)
+    {
+        yield return FlowerClickMoveController.Instance.MoveLocalSideCurve(
+            flower.Rect,
+            targetPosition,
+            mixDuration,
+            sideOffset
+        );
+
+        flower.Rect.anchoredPosition = targetPosition;
+
+        onComplete?.Invoke();
+    }
+    
+    #endregion
     public List<FlowerItem> GetSelectedGroupFromTopFlower(FlowerItem clickedFlower)
     {
         if (IsCompleted)
@@ -237,7 +355,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
 
         for (int i = topIndex - 1; i >= 0; i--)
         {
-            if (Flowers[i].colorId == selectedColor)
+            if (Flowers[i].colorId == selectedColor )
                 startIndex = i;
             else
                 break;
@@ -254,7 +372,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
         if (FreeSpace <= 0)
             return false;
 
-        if (onlyAcceptTargetColor && colorId != targetColor)
+        if (onlyAcceptTargetColor && colorId != targetColor && colorId!=FlowerColorId.Rainbow)
             return false;
 
         if (Flowers.Count == 0)
@@ -262,7 +380,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
 
         FlowerItem topFlower = Flowers[Flowers.Count - 1];
        
-        return topFlower.colorId == colorId;
+        return topFlower.colorId == colorId || topFlower.colorId==FlowerColorId.Rainbow;
     }
 
     public int GetAcceptableMoveCount(List<FlowerItem> selectedGroup)
@@ -271,6 +389,8 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
             return 0;
 
         FlowerColorId selectedColor = selectedGroup[0].colorId;
+        if(selectedColor==FlowerColorId.Rainbow)
+            return Mathf.Min(selectedGroup.Count, FreeSpace);
 
         foreach (FlowerItem flower in selectedGroup)
         {

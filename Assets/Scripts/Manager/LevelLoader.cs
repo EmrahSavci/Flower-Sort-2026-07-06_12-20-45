@@ -25,6 +25,7 @@ public class LevelLoader : MonoBehaviour
 
     public Action<int> OnMove;
 
+    
     void OnEnable()
     {
         OnMove += DecreaseMove;
@@ -80,10 +81,10 @@ public class LevelLoader : MonoBehaviour
             //}
 
             ColumnData columnData = currentLevelData.columns[i];
-
+            
             FlowerColumn column=Instantiate(currentLevelData.flowerColumn, columnsParent);
            // sceneColumns[i].gameObject.SetActive(true);
-
+          
             column.LoadColumnData(
                 columnData,
                 currentLevelData.columns[i].hiddenFlowerTargetColor,
@@ -95,7 +96,20 @@ public class LevelLoader : MonoBehaviour
 
         Debug.Log($"Level yüklendi: {currentLevelData.levelNumber}");
     }
-
+    public void AddExtraColumn()
+    {
+        FlowerColumn column = Instantiate(currentLevelData.flowerColumn, columnsParent);
+        // sceneColumns[i].gameObject.SetActive(true);
+        ColumnData extraColumn = new ColumnData();
+        extraColumn.isEmptyColumn = true;
+        column.LoadColumnData(
+            extraColumn,
+            extraColumn.hiddenFlowerTargetColor,
+            flowerPrefab,
+            flowerSpriteDatabase,
+            cupSpriteDataBase
+        );
+    }
     private void ClearAllColumns()
     {
         foreach (FlowerColumn column in sceneColumns)

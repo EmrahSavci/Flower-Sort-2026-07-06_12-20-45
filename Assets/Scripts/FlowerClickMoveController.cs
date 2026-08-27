@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class FlowerClickMoveController : MonoBehaviour
 {
@@ -28,8 +29,9 @@ public class FlowerClickMoveController : MonoBehaviour
     private Camera uiCamera;
 
     private FlowerColumn selectedSourceColumn;
+    FlowerColumn _sourceColumn;
     private List<FlowerItem> selectedGroup;
-
+   
     private bool isAnimating;
 
 
@@ -38,6 +40,15 @@ public class FlowerClickMoveController : MonoBehaviour
 
     [Header("Gray çiçek açılınca dönüşeceği renk")]
     [SerializeField] private FlowerColorId grayUnlockColor = FlowerColorId.Blue;
+
+    [Space(15)]
+    [Header("Boosters Buttons")]
+    [SerializeField] private Button mixButton;
+    [SerializeField] private Button backMoveButton;
+
+    [SerializeField] private List<FlowerItem> selectedItems;
+    [SerializeField] private FlowerColumn previousColumn;
+    public bool isMixActive = false;
     private void Awake()
     {
         Instance = this;
@@ -47,7 +58,10 @@ public class FlowerClickMoveController : MonoBehaviour
         else
             uiCamera = canvas.worldCamera;
     }
-    
+    private void Start()
+    {
+        mixButton.onClick.AddListener(() => isMixActive = true);
+    }
     public void OnFlowerClicked(FlowerItem clickedFlower)
     {
         if (isAnimating)
@@ -56,6 +70,16 @@ public class FlowerClickMoveController : MonoBehaviour
         if (clickedFlower == null || clickedFlower.currentColumn == null)
             return;
 
+        if (isMixActive)
+        {
+            ClearSelection();
+
+            isMixActive = false;
+
+            clickedFlower.currentColumn.MixFlowersInColumn();
+
+            return;
+        }
         // Bir grup seçiliyken başka column içindeki çiçeğe tıklanırsa,
         // o çiçeğin bulunduğu column hedef kabul edilir.
         if (selectedGroup != null && selectedSourceColumn != null)
@@ -88,6 +112,8 @@ public class FlowerClickMoveController : MonoBehaviour
 
     private void SelectFlowerGroup(FlowerItem clickedFlower)
     {
+        selectedItems.Clear();
+        previousColumn = null;
         //Seçili çiçek tekrar tıklanırsa seçim iptal edilir.
         if (clickedFlower.isSelectedFlower)
         {
@@ -108,13 +134,21 @@ public class FlowerClickMoveController : MonoBehaviour
         selectedSourceColumn = sourceColumn;
         selectedGroup = group;
 
+        previousColumn = selectedSourceColumn;
         foreach (FlowerItem flower in selectedGroup)
         {
             flower.SetSelected(true);
+            selectedItems.Add(flower);
         }
         SoundManager.Instance.PlayFlowerSelectSound();
     }
-
+    public void BackMoveFlower()
+    {
+        StartCoroutine(MoveGroupRoutine(_sourceColumn, previousColumn, selectedItems));
+        //selectedItems.Clear();
+        //previousColumn = null;
+        backMoveButton.interactable = false;
+    }
     private void TryMoveSelectedGroupTo(FlowerColumn targetColumn)
     {
         if (targetColumn == null)
@@ -142,14 +176,14 @@ public class FlowerClickMoveController : MonoBehaviour
             moveCount
         );
         LevelLoader.Instance.OnMove?.Invoke(moveGroup.Count);
-        FlowerColumn sourceColumn = selectedSourceColumn;
+         _sourceColumn = selectedSourceColumn;
         
         ClearSelectionVisual();
 
         selectedGroup = null;
         selectedSourceColumn = null;
 
-        StartCoroutine(MoveGroupRoutine(sourceColumn, targetColumn, moveGroup));
+        StartCoroutine(MoveGroupRoutine(_sourceColumn, targetColumn, moveGroup));
     }
 
     private IEnumerator MoveGroupRoutine(
@@ -303,10 +337,10 @@ public class FlowerClickMoveController : MonoBehaviour
             flower.gameObject.SetActive(false);
             SoundManager.Instance.PlayFlowerDropSound();
         }
-        else
-        {
-            flower.Rect.localScale = startScale;
-        }
+        //else
+        //{
+        //    flower.Rect.localScale = startScale;
+        //}
 
         flower.CanvasGroup.blocksRaycasts = true;
 
@@ -409,7 +443,7 @@ public class FlowerClickMoveController : MonoBehaviour
         yield return new WaitUntil(() => completed);
     }
 
-    private IEnumerator MoveLocalCurve(
+    public IEnumerator MoveLocalCurve(
         RectTransform rect,
         Vector2 targetLocalPosition,
         float duration,
@@ -452,6 +486,43 @@ public class FlowerClickMoveController : MonoBehaviour
                t * t * p2;
     }
 
+    //Mix booster özelliği için
+    public IEnumerator MoveLocalSideCurve(
+    RectTransform rect,
+    Vector2 targetLocalPosition,
+    float duration,
+    float sideOffset)
+    {
+        bool completed = false;
+
+        Vector2 startPosition = rect.anchoredPosition;
+
+        // Başlangıç ve hedefin orta noktası
+        Vector2 middlePoint = (startPosition + targetLocalPosition) * 0.5f;
+
+        // Curve'ü sağa veya sola doğru dışarı taşıyoruz.
+        Vector2 controlPosition = middlePoint + Vector2.right * sideOffset;
+
+        LeanTween.value(rect.gameObject, 0f, 1f, duration)
+            .setEase(LeanTweenType.easeInOutSine)
+            .setOnUpdate((float t) =>
+            {
+                rect.anchoredPosition = QuadraticBezier(
+                    startPosition,
+                    controlPosition,
+                    targetLocalPosition,
+                    t
+                );
+            })
+            .setOnComplete(() =>
+            {
+                rect.anchoredPosition = targetLocalPosition;
+                completed = true;
+                SoundManager.Instance.PlayFlowerSwapSound();
+            });
+
+        yield return new WaitUntil(() => completed);
+    }
     private Vector2 WorldToDragLayerLocal(Vector3 worldPosition)
     {
         Vector2 screenPoint = RectTransformUtility.WorldToScreenPoint(

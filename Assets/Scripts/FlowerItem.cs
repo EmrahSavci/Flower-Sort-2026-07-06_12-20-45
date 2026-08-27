@@ -47,11 +47,11 @@ public class FlowerItem : MonoBehaviour, IPointerClickHandler
         isSelectedFlower = selected;
         LeanTween.cancel(gameObject);
 
-        Vector3 targetScale = selected ? defaultScale * 1.08f : defaultScale;
+        Vector3 targetScale = selected ? defaultScale * 1.25f : defaultScale;
 
         if (instant)
         {
-            transform.localScale = targetScale;
+            transform.localScale = Vector3.one;
         }
         else
         {

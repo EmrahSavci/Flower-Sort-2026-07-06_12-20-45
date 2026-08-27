@@ -68,7 +68,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 3fa16d143faba554984b6b77cda2a7af, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 188a483bd2e227145acd9dc6b1ea1c28, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -103,8 +103,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlowerItem
   colorId: 0
+  hiddenColorId: 0
   currentColumn: {fileID: 0}
   selectedFrame: {fileID: 2587497515008973246}
+  isSelectedFlower: 0
 --- !u!1 &2587497515008973246
 GameObject:
   m_ObjectHideFlags: 0
@@ -122,7 +124,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &7649135030818156720
 RectTransform:
   m_ObjectHideFlags: 0
@@ -139,8 +141,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 97.84, y: 96.39}
+  m_AnchoredPosition: {x: 0.3765, y: 2.4098}
+  m_SizeDelta: {x: 82.3265, y: 81.3283}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8682318520911487273
 CanvasRenderer:
