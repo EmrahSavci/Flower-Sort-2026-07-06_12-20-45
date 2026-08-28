@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -29,7 +30,7 @@ public class FlowerClickMoveController : MonoBehaviour
     private Camera uiCamera;
 
     private FlowerColumn selectedSourceColumn;
-    FlowerColumn _sourceColumn;
+   public  FlowerColumn _sourceColumn;
     private List<FlowerItem> selectedGroup;
    
     private bool isAnimating;
@@ -43,12 +44,14 @@ public class FlowerClickMoveController : MonoBehaviour
 
     [Space(15)]
     [Header("Boosters Buttons")]
-    [SerializeField] private Button mixButton;
-    [SerializeField] private Button backMoveButton;
+   
+    [SerializeField] private BoosterBackMove backMoveButton;
 
     [SerializeField] private List<FlowerItem> selectedItems;
     [SerializeField] private FlowerColumn previousColumn;
+    [SerializeField] private bool isFlowerBackMove;
     public bool isMixActive = false;
+    public Action OnMixBooster;
     private void Awake()
     {
         Instance = this;
@@ -60,7 +63,7 @@ public class FlowerClickMoveController : MonoBehaviour
     }
     private void Start()
     {
-        mixButton.onClick.AddListener(() => isMixActive = true);
+       
     }
     public void OnFlowerClicked(FlowerItem clickedFlower)
     {
@@ -77,7 +80,7 @@ public class FlowerClickMoveController : MonoBehaviour
             isMixActive = false;
 
             clickedFlower.currentColumn.MixFlowersInColumn();
-
+            OnMixBooster?.Invoke();
             return;
         }
         // Bir grup seçiliyken başka column içindeki çiçeğe tıklanırsa,
@@ -106,7 +109,7 @@ public class FlowerClickMoveController : MonoBehaviour
         if (selectedGroup == null || selectedSourceColumn == null)
             return;
 
-
+        previousColumn= clickedColumn;
         TryMoveSelectedGroupTo(clickedColumn);
     }
 
@@ -142,12 +145,16 @@ public class FlowerClickMoveController : MonoBehaviour
         }
         SoundManager.Instance.PlayFlowerSelectSound();
     }
+
+    //Çiçekleri geri alma işlemi
     public void BackMoveFlower()
     {
-        StartCoroutine(MoveGroupRoutine(_sourceColumn, previousColumn, selectedItems));
+        Debug.Log("Önceki kolumn:" + previousColumn.name + "   hedef colum: " + _sourceColumn.name);
+        StartCoroutine(MoveGroupRoutine(previousColumn, _sourceColumn, selectedItems));
+        
         //selectedItems.Clear();
         //previousColumn = null;
-        backMoveButton.interactable = false;
+        backMoveButton.Clickable(false);
     }
     private void TryMoveSelectedGroupTo(FlowerColumn targetColumn)
     {
@@ -184,6 +191,7 @@ public class FlowerClickMoveController : MonoBehaviour
         selectedSourceColumn = null;
 
         StartCoroutine(MoveGroupRoutine(_sourceColumn, targetColumn, moveGroup));
+        isFlowerBackMove = true;
     }
 
     private IEnumerator MoveGroupRoutine(
@@ -249,7 +257,12 @@ public class FlowerClickMoveController : MonoBehaviour
         {
             yield return StartCoroutine(CompleteColumnRoutine(targetColumn));
         }
-
+        else if (isFlowerBackMove)
+        {
+            backMoveButton.Clickable(true);
+            isFlowerBackMove = false;
+        }
+            //adımı geri alma butonunu aktif ediyoruz
         isAnimating = false;
     }
 

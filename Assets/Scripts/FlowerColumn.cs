@@ -43,7 +43,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
     [SerializeField] private Image cupFlowerImage;
 
 
-    public List<FlowerItem> Flowers { get; private set; } = new List<FlowerItem>();
+    public List<FlowerItem> Flowers  = new List<FlowerItem>();
 
     public int Capacity => slotsBottomToTop.Length;
     public int FlowerCount => Flowers.Count;

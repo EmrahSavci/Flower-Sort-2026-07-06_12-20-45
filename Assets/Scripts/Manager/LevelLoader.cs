@@ -83,8 +83,8 @@ public class LevelLoader : MonoBehaviour
             ColumnData columnData = currentLevelData.columns[i];
             
             FlowerColumn column=Instantiate(currentLevelData.flowerColumn, columnsParent);
-           // sceneColumns[i].gameObject.SetActive(true);
-          
+            // sceneColumns[i].gameObject.SetActive(true);
+            column.name = "Column_" + (i + 1).ToString();
             column.LoadColumnData(
                 columnData,
                 currentLevelData.columns[i].hiddenFlowerTargetColor,
