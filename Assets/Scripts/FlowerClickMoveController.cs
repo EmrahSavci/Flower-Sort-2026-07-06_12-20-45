@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -44,14 +45,26 @@ public class FlowerClickMoveController : MonoBehaviour
 
     [Space(15)]
     [Header("Boosters Buttons")]
-   
+
+    [Header("Back Goto")]
     [SerializeField] private BoosterBackMove backMoveButton;
 
     [SerializeField] private List<FlowerItem> selectedItems;
     [SerializeField] private FlowerColumn previousColumn;
     [SerializeField] private bool isFlowerBackMove;
+
+    [Header("Mix Booster")]
     public bool isMixActive = false;
     public Action OnMixBooster;
+
+    
+    [Header("Cut Booster")]
+    public bool isCutActive = false;
+
+    private FlowerColumn cutSourceColumn;
+    private List<FlowerItem> cutSelectedGroup;
+
+    public Action OnCutBooster;
     private void Awake()
     {
         Instance = this;
@@ -72,7 +85,11 @@ public class FlowerClickMoveController : MonoBehaviour
 
         if (clickedFlower == null || clickedFlower.currentColumn == null)
             return;
-
+        if (isCutActive)
+        {
+            HandleCutFlowerClick(clickedFlower);
+            return;
+        }
         if (isMixActive)
         {
             ClearSelection();
@@ -106,10 +123,23 @@ public class FlowerClickMoveController : MonoBehaviour
         if (clickedColumn == null)
             return;
 
+        
+        
+        if (isCutActive)
+        {
+            if (cutSelectedGroup == null || cutSourceColumn == null)
+            {
+                Debug.Log("Önce kesilecek çiçeği seç.");
+                return;
+            }
+
+            TryMoveCutGroupTo(clickedColumn);
+
+            return;
+        }
         if (selectedGroup == null || selectedSourceColumn == null)
             return;
-
-        previousColumn= clickedColumn;
+        previousColumn = clickedColumn;
         TryMoveSelectedGroupTo(clickedColumn);
     }
 
@@ -156,6 +186,259 @@ public class FlowerClickMoveController : MonoBehaviour
         //previousColumn = null;
         backMoveButton.Clickable(false);
     }
+    #region Cut Booster
+    private void HandleCutFlowerClick(FlowerItem clickedFlower)
+    {
+        FlowerColumn column = clickedFlower.currentColumn;
+
+        if (column == null)
+            return;
+
+        // Henüz kesilecek grup seçilmediyse
+        if (cutSelectedGroup == null)
+        {
+            List<FlowerItem> group =
+                column.GetCutGroupFromFlower(clickedFlower);
+
+            if (group == null || group.Count == 0)
+            {
+                Debug.Log("Bu noktadan column kesilemez.");
+
+                // İstersen yanlış seçim sesi:
+                // SoundManager.Instance.PlayWrongColumnSound();
+
+                return;
+            }
+
+            cutSourceColumn = column;
+            cutSelectedGroup = group;
+
+            foreach (FlowerItem flower in cutSelectedGroup)
+            {
+                flower.SetSelected(true);
+            }
+
+            Debug.Log(
+                $"Kesilecek çiçek sayısı: {cutSelectedGroup.Count}"
+            );
+
+            SoundManager.Instance.PlayFlowerSelectSound();
+
+            return;
+        }
+
+
+        // Kesilecek grup zaten seçiliyken
+        // başka dolu column'daki çiçeğe basılırsa
+        // hedef olarak kabul etmiyoruz.
+        if (column != cutSourceColumn)
+        {
+            Debug.Log("Kesilen çiçekler sadece boş sarmaşığa taşınabilir.");
+
+            // SoundManager.Instance.PlayWrongColumnSound();
+        }
+    }
+    public void ActivateCutBooster()
+    {
+        if (isAnimating)
+            return;
+
+        ClearSelection();
+
+        // Mix açıksa kapat.
+        isMixActive = false;
+
+        cutSourceColumn = null;
+        cutSelectedGroup = null;
+
+        isCutActive = true;
+
+        Debug.Log("Cut Booster aktif. Kesmek istediğin çiçeği seç.");
+    }
+    private void TryMoveCutGroupTo(FlowerColumn targetColumn)
+    {
+        if (targetColumn == null)
+            return;
+
+        if (cutSourceColumn == null)
+            return;
+
+        if (cutSelectedGroup == null || cutSelectedGroup.Count == 0)
+            return;
+
+
+        // Aynı column olamaz.
+        if (targetColumn == cutSourceColumn)
+        {
+            Debug.Log("Aynı column hedef seçilemez.");
+            return;
+        }
+
+
+        // Yalnızca tamamen boş column.
+        if (targetColumn.FlowerCount > 0)
+        {
+            Debug.Log("Makas ile kesilen grup sadece boş column'a taşınabilir.");
+
+            // SoundManager.Instance.PlayWrongColumnSound();
+
+            return;
+        }
+
+
+        // İstersen yalnızca gerçek boş sarmaşıklara izin ver.
+        if (!targetColumn.isEmptyColumn)
+        {
+            Debug.Log("Bu column Cut Booster hedefi değil.");
+
+            return;
+        }
+
+
+        // Grup hedefe sığmalı.
+        if (targetColumn.FreeSpace < cutSelectedGroup.Count)
+        {
+            Debug.Log(
+                $"Boş yer yetersiz. Gerekli: {cutSelectedGroup.Count}, " +
+                $"Mevcut: {targetColumn.FreeSpace}"
+            );
+
+            return;
+        }
+
+
+        FlowerColumn sourceColumn = cutSourceColumn;
+
+        List<FlowerItem> group =
+            new List<FlowerItem>(cutSelectedGroup);
+
+
+        // Seçim görsellerini kaldır.
+        foreach (FlowerItem flower in group)
+        {
+            flower.SetSelected(false);
+        }
+
+
+        cutSelectedGroup = null;
+        cutSourceColumn = null;
+
+        isCutActive = false;
+
+
+        // Normal Undo state'ine karışmasın.
+        isFlowerBackMove = false;
+
+        if (backMoveButton != null)
+            backMoveButton.Clickable(false);
+
+
+        StartCoroutine(
+            MoveCutGroupRoutine(
+                sourceColumn,
+                targetColumn,
+                group
+            )
+        );
+
+
+        // Booster UI güncellensin.
+        OnCutBooster?.Invoke();
+    }
+    private IEnumerator MoveCutGroupRoutine(
+    FlowerColumn sourceColumn,
+    FlowerColumn targetColumn,
+    List<FlowerItem> cutGroupBottomToTop)
+    {
+        isAnimating = true;
+
+        int targetStartIndex = targetColumn.FlowerCount;
+
+
+        // ==============================
+        // KAYNAKTAN ÇIKAR
+        // ==============================
+
+        sourceColumn.RemoveGroup(cutGroupBottomToTop);
+
+
+        // Kaynak column'da Gray çiçek ortaya çıktıysa aç.
+        FlowerItem sourceTopFlower =
+            sourceColumn.GetTopFlower();
+
+        if (sourceTopFlower != null &&
+            sourceTopFlower.colorId == FlowerColorId.Gray)
+        {
+            sourceColumn.TryChangeTopGrayFlowerColor(
+                sourceTopFlower.hiddenColorId,
+                flowerSpriteDatabase
+            );
+        }
+
+
+        // Alt tarafta kalan çiçekleri yeniden diz.
+        sourceColumn.Arrange(true);
+
+
+        // ==============================
+        // ÜSTTEN ALTA DOĞRU TAŞI
+        // ==============================
+
+        List<FlowerItem> moveOrder =
+            new List<FlowerItem>(cutGroupBottomToTop);
+
+        moveOrder.Reverse();
+
+        int completedCount = 0;
+
+
+        for (int i = 0; i < moveOrder.Count; i++)
+        {
+            FlowerItem flower = moveOrder[i];
+
+            int targetSlotIndex =
+                targetStartIndex + i;
+
+            Vector3 finalWorldPosition =
+                targetColumn.GetSlotWorldPosition(targetSlotIndex);
+
+
+            StartCoroutine(
+                MoveSingleFlowerRoutine(
+                    flower,
+
+                    sourceColumn.MovePointWorldPosition,
+
+                    targetColumn.MovePointWorldPosition,
+
+                    finalWorldPosition,
+
+                    targetColumn,
+
+                    () => completedCount++
+                )
+            );
+
+
+            yield return new WaitForSeconds(
+                delayBetweenFlowers
+            );
+        }
+
+
+        yield return new WaitUntil(
+            () => completedCount >= moveOrder.Count
+        );
+
+
+        // Hedef normal renkli column değil,
+        // boş yardımcı sarmaşık olduğu için
+        // completion kontrolüne gerek yok.
+
+
+        isAnimating = false;
+    }
+    #endregion
     private void TryMoveSelectedGroupTo(FlowerColumn targetColumn)
     {
         if (targetColumn == null)

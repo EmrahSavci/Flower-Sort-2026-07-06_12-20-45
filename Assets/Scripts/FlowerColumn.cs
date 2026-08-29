@@ -326,7 +326,40 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
 
         onComplete?.Invoke();
     }
-    
+
+    #endregion
+    #region Cut Booster
+    public List<FlowerItem> GetCutGroupFromFlower(FlowerItem clickedFlower)
+    {
+        if (IsCompleted)
+            return null;
+
+        if (clickedFlower == null)
+            return null;
+
+        if (Flowers == null || Flowers.Count == 0)
+            return null;
+
+        int clickedIndex = Flowers.IndexOf(clickedFlower);
+
+        if (clickedIndex < 0)
+            return null;
+
+        // En alttaki çiçekten kesmeye izin verme.
+        // Çünkü bu durumda komple column taşınmış olur.
+        if (clickedIndex == 0)
+        {
+            Debug.Log("Column en alttan kesilemez.");
+            return null;
+        }
+
+        int count = Flowers.Count - clickedIndex;
+
+        if (count <= 0)
+            return null;
+
+        return Flowers.GetRange(clickedIndex, count);
+    }
     #endregion
     public List<FlowerItem> GetSelectedGroupFromTopFlower(FlowerItem clickedFlower)
     {
