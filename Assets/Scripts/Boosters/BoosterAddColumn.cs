@@ -3,6 +3,7 @@ using UnityEngine.UI;
 
 public class BoosterAddColumn : BoosterBase,IBooster
 {
+    
     public void UseBooster()
     {
         if(boosterCount<=0) return;
@@ -29,5 +30,7 @@ public class BoosterAddColumn : BoosterBase,IBooster
    public  void GetBoosterData()
     {
        base.BoosterData();
+
+
     }
 }

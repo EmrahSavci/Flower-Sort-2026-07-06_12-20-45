@@ -26,7 +26,7 @@ public class BoosterBackMove : BoosterBase,IBooster
     public void Clickable(bool enable)
     {
         isClickable = enable;
-        boosterButton.interactable = enable;
+        
         if (boosterCount <= 0 || !isClickable)
             buttonImage.sprite = passiveSprite;
         else if (boosterCount >= 1 && isClickable)

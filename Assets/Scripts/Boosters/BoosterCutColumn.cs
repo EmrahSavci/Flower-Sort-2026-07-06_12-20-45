@@ -42,18 +42,17 @@ public class BoosterCutColumn : BoosterBase, IBooster
         if (infoPanel != null)
             infoPanel.SetActive(true);
 
-        // Senin MixBooster sisteminle aynı mantık:
-        // booster tıklandığı anda miktarı düşürüyoruz.
-        boosterCount--;
-
-        PlayerPrefs.SetInt(boosterDataKey, boosterCount);
+       
+        
     }
 
     public void GetBoosterData()
     {
         if (infoPanel != null)
             infoPanel.SetActive(false);
+        boosterCount--;
 
+        PlayerPrefs.SetInt(boosterDataKey, boosterCount);
         base.BoosterData();
     }
 }
