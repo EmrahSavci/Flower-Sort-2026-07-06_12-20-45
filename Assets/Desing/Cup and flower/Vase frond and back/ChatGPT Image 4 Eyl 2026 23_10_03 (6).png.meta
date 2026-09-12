@@ -124,7 +124,7 @@ TextureImporter:
         width: 859
         height: 501
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -141,12 +141,12 @@ TextureImporter:
       name: ChatGPT Image 4 Eyl 2026 23_10_03 (6)_1
       rect:
         serializedVersion: 2
-        x: 0
-        y: 23
-        width: 1203
-        height: 672
+        x: 187
+        y: 33
+        width: 878
+        height: 661
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -163,7 +163,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: c3d6a95b6d814964394d177fd4047d9b
     internalID: 0
     vertices: []
     indices: 

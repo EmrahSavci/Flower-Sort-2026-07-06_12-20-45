@@ -125,12 +125,12 @@ TextureImporter:
       name: ChatGPT Image 4 Eyl 2026 23_10_03 (4)_0
       rect:
         serializedVersion: 2
-        x: 200
-        y: 700
+        x: 192
+        y: 733
         width: 860
         height: 497
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -144,59 +144,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ChatGPT Image 4 Eyl 2026 23_10_03 (4)_1
-      rect:
-        serializedVersion: 2
-        x: 730
-        y: 712
-        width: 7
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9d68ec92095e24d40800000000000000
-      internalID: 5567264496722806489
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ChatGPT Image 4 Eyl 2026 23_10_03 (4)_2
-      rect:
-        serializedVersion: 2
-        x: 737
-        y: 714
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 331092552ff2ba780800000000000000
-      internalID: -8670783939714416333
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: ChatGPT Image 4 Eyl 2026 23_10_03 (4)_3
       rect:
         serializedVersion: 2
-        x: 0
+        x: 187
         y: 33
-        width: 1070
-        height: 663
+        width: 878
+        height: 661
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -213,7 +169,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: aa7e8e40813bea545950e7c97462f8c1
     internalID: 0
     vertices: []
     indices: 

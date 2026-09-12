@@ -137,9 +137,9 @@ TextureImporter:
       name: ChatGPT Image 4 Eyl 2026 23_09_49_0
       rect:
         serializedVersion: 2
-        x: 178
+        x: 186
         y: 712
-        width: 880
+        width: 878
         height: 486
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -159,10 +159,10 @@ TextureImporter:
       name: ChatGPT Image 4 Eyl 2026 23_09_49_6
       rect:
         serializedVersion: 2
-        x: 153
+        x: 186
         y: 30
-        width: 945
-        height: 669
+        width: 878
+        height: 661
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}

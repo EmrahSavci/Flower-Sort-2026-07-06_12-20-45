@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6192d211c6acdbc44ba5479a2b4e78f1, type: 3}
+  m_Name: Cup Sprites_2
+  m_EditorClassIdentifier: Assembly-CSharp::CupSpriteDataBase
+  flowerSprites:
+  - colorId: 0
+    FirstCupSprite: {fileID: 4478126360800970790, guid: a8ca31ce35004ed44bd0dbdd186daec0, type: 3}
+    FrontCupSprite: {fileID: -3473240612543773880, guid: c4508c642be48414a86835a34427a5cc, type: 3}
+    BackCupSprite: {fileID: 4478126360800970790, guid: a8ca31ce35004ed44bd0dbdd186daec0, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: e63d8e96651cc814394bcb9d2dd97e49, type: 3}
+  - colorId: 3
+    FirstCupSprite: {fileID: -7649703806748530102, guid: 9b648ddab3a294349b9e981d2244948f, type: 3}
+    FrontCupSprite: {fileID: 8223152424910049625, guid: 6f32b99a9d8f04242b8449df936988f4, type: 3}
+    BackCupSprite: {fileID: -7649703806748530102, guid: 9b648ddab3a294349b9e981d2244948f, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: e63d8e96651cc814394bcb9d2dd97e49, type: 3}
+  - colorId: 1
+    FirstCupSprite: {fileID: 8579152619547695213, guid: ac8b678d9cc1b624b923978f726f7425, type: 3}
+    FrontCupSprite: {fileID: 9096641726193038229, guid: 512ec5539b5306f4b9d4362511fe97ea, type: 3}
+    BackCupSprite: {fileID: 8579152619547695213, guid: ac8b678d9cc1b624b923978f726f7425, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: e63d8e96651cc814394bcb9d2dd97e49, type: 3}
+  - colorId: 5
+    FirstCupSprite: {fileID: -3331323782033992373, guid: 8a8277ac33802af44a47c9f8aa99dea1, type: 3}
+    FrontCupSprite: {fileID: 5062975452657923831, guid: 7497a7f683f56d7498ce70c3e66affa9, type: 3}
+    BackCupSprite: {fileID: -3331323782033992373, guid: 8a8277ac33802af44a47c9f8aa99dea1, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: e63d8e96651cc814394bcb9d2dd97e49, type: 3}
