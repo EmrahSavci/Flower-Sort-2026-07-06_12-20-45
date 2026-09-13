@@ -30,6 +30,8 @@ MonoBehaviour:
   - colorId: 7
     sprite: {fileID: 21300000, guid: 528edd8756d9af54eb6bf4418d36dbb3, type: 3}
   - colorId: 8
+    sprite: {fileID: 21300000, guid: 4f4deb32e41a47d4e99016475301ad6e, type: 3}
+  - colorId: 10
     sprite: {fileID: 21300000, guid: e78dcca8a478e7c45b5aca0fed132ac6, type: 3}
-  - colorId: 9
+  - colorId: 11
     sprite: {fileID: 21300000, guid: 27c95f295ac0f614b9e7fd643edf4c58, type: 3}

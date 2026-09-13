@@ -119,7 +119,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ChatGPT Image 6 Eyl 2026 19_16_21 (4)_2
+      name: orange vase
       rect:
         serializedVersion: 2
         x: 101
@@ -156,7 +156,7 @@ TextureImporter:
     nameFileIdTable:
       ChatGPT Image 6 Eyl 2026 19_16_21 (4)_0: -2408638530598493850
       ChatGPT Image 6 Eyl 2026 19_16_21 (4)_1: 550494586443794171
-      ChatGPT Image 6 Eyl 2026 19_16_21 (4)_2: -7649703806748530102
+      orange vase: -7649703806748530102
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

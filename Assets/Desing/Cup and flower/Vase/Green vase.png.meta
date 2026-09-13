@@ -215,7 +215,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ChatGPT Image 6 Eyl 2026 19_16_19 (3)_27
+      name: green vase
       rect:
         serializedVersion: 2
         x: 102
@@ -270,7 +270,6 @@ TextureImporter:
       ChatGPT Image 6 Eyl 2026 19_16_19 (3)_24: -4451470028442262057
       ChatGPT Image 6 Eyl 2026 19_16_19 (3)_25: -2261267150489270275
       ChatGPT Image 6 Eyl 2026 19_16_19 (3)_26: 4672146475156161305
-      ChatGPT Image 6 Eyl 2026 19_16_19 (3)_27: -4286188225545955855
       ChatGPT Image 6 Eyl 2026 19_16_19 (3)_28: -5101252788548114692
       ChatGPT Image 6 Eyl 2026 19_16_19 (3)_29: -7890725906298072155
       ChatGPT Image 6 Eyl 2026 19_16_19 (3)_3: -6802575890466101236
@@ -285,6 +284,7 @@ TextureImporter:
       ChatGPT Image 6 Eyl 2026 19_16_19 (3)_7: -8496445264251985688
       ChatGPT Image 6 Eyl 2026 19_16_19 (3)_8: -322209335405480945
       ChatGPT Image 6 Eyl 2026 19_16_19 (3)_9: -7545392189768035057
+      green vase: -4286188225545955855
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -119,7 +119,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ChatGPT Image 4 Eyl 2026 23_10_03 (5)_0
+      name: purple vase front
       rect:
         serializedVersion: 2
         x: 187
@@ -176,9 +176,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ChatGPT Image 4 Eyl 2026 23_10_03 (5)_0: 5052158308276135375
       ChatGPT Image 4 Eyl 2026 23_10_03 (5)_1: 5062975452657923831
       ChatGPT Image 4 Eyl 2026 23_10_03 (5)_2: 6690526748531097076
+      purple vase front: 5052158308276135375
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

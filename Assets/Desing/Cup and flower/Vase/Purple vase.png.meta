@@ -1,19 +1,13 @@
 fileFormatVersion: 2
-guid: 83c958b4fde1e0245b0a1edfcdccde02
+guid: 8a8277ac33802af44a47c9f8aa99dea1
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7953122287158526111
-    second: ChatGPT Image 6 Eyl 2026 19_16_13 (2)_0
+      213: -3331323782033992373
+    second: ChatGPT Image 6 Eyl 2026 19_16_36 (7)_0
   - first:
-      213: 3890924983205638609
-    second: ChatGPT Image 6 Eyl 2026 19_16_13 (2)_1
-  - first:
-      213: -6009747544052508728
-    second: ChatGPT Image 6 Eyl 2026 19_16_13 (2)_2
-  - first:
-      213: -766759105875109227
-    second: ChatGPT Image 6 Eyl 2026 19_16_13 (2)_3
+      213: 791429892804879159
+    second: ChatGPT Image 6 Eyl 2026 19_16_36 (7)_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -122,13 +116,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ChatGPT Image 6 Eyl 2026 19_16_13 (2)_0
+      name: purple vase
       rect:
         serializedVersion: 2
-        x: 102
-        y: 119
-        width: 1049
-        height: 978
+        x: 99
+        y: 115
+        width: 1044
+        height: 925
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -137,8 +131,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 16f7ca2da65d0a190800000000000000
-      internalID: -7953122287158526111
+      spriteID: b459d0c9ba2c4c1d0800000000000000
+      internalID: -3331323782033992373
       vertices: []
       indices: 
       edges: []
@@ -157,10 +151,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ChatGPT Image 6 Eyl 2026 19_16_13 (2)_0: -7953122287158526111
-      ChatGPT Image 6 Eyl 2026 19_16_13 (2)_1: 3890924983205638609
-      ChatGPT Image 6 Eyl 2026 19_16_13 (2)_2: -6009747544052508728
-      ChatGPT Image 6 Eyl 2026 19_16_13 (2)_3: -766759105875109227
+      ChatGPT Image 6 Eyl 2026 19_16_36 (7)_1: 791429892804879159
+      purple vase: -3331323782033992373
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

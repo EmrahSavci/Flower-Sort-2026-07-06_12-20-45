@@ -8,6 +8,9 @@ public enum FlowerColorId
     Purple,
     Green,
     Cyan,
+    White,
+    Black,
+
     Gray,
     Rainbow,
     Empty

@@ -27,6 +27,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
     [SerializeField] private GameObject completeEffect;
     [SerializeField] private bool hideFlowersAfterComplete = true;
     [SerializeField] private ParticleSystem completeParticleEffect;
+    [SerializeField] private float completeEffectScale = 0.75f;
 
     [Header("İsteğe bağlı: sadece hedef renge izin ver")]
     [SerializeField] private bool onlyAcceptTargetColor;
@@ -514,7 +515,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
         if (completeEffect != null)
         {
             completeEffect.SetActive(true);
-            LeanTween.scale(completeEffect, Vector3.one*0.75f, 1f).setEaseOutBack();
+            LeanTween.scale(completeEffect, Vector3.one*completeEffectScale, 1f).setEaseOutBack();
         }
         SoundManager.Instance.PlayColumnCompleteSound();
     }

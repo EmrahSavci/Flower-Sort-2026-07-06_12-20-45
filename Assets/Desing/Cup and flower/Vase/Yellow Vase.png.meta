@@ -1,13 +1,34 @@
 fileFormatVersion: 2
-guid: 42742230f72df594d98280416696d1f3
+guid: 0d51eb03f60d66f4193e73b7aad1a319
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6500504504550382491
-    second: ChatGPT Image 6 Eyl 2026 19_16_24 (5)_0
+      213: -7190254672652581040
+    second: ChatGPT Image 6 Eyl 2026 19_16_39 (10)_0
   - first:
-      213: 763021744318575689
-    second: ChatGPT Image 6 Eyl 2026 19_16_24 (5)_1
+      213: 2337713309914658311
+    second: ChatGPT Image 6 Eyl 2026 19_16_39 (10)_1
+  - first:
+      213: -8772353811015708069
+    second: ChatGPT Image 6 Eyl 2026 19_16_39 (10)_2
+  - first:
+      213: 881991160992591863
+    second: ChatGPT Image 6 Eyl 2026 19_16_39 (10)_3
+  - first:
+      213: 2280632432710735885
+    second: ChatGPT Image 6 Eyl 2026 19_16_39 (10)_4
+  - first:
+      213: 9209814868441738059
+    second: ChatGPT Image 6 Eyl 2026 19_16_39 (10)_5
+  - first:
+      213: 2986174099864913645
+    second: ChatGPT Image 6 Eyl 2026 19_16_39 (10)_6
+  - first:
+      213: -4623227414230456457
+    second: ChatGPT Image 6 Eyl 2026 19_16_39 (10)_7
+  - first:
+      213: -1397785981473113648
+    second: ChatGPT Image 6 Eyl 2026 19_16_39 (10)_8
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -116,13 +137,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ChatGPT Image 6 Eyl 2026 19_16_24 (5)_1
+      name: yellow vase
       rect:
         serializedVersion: 2
-        x: 99
-        y: 149
-        width: 1068
-        height: 969
+        x: 96
+        y: 125
+        width: 1051
+        height: 957
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -131,8 +152,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 944f10adb3cc69a00800000000000000
-      internalID: 763021744318575689
+      spriteID: 05743f78875173c90800000000000000
+      internalID: -7190254672652581040
       vertices: []
       indices: 
       edges: []
@@ -151,8 +172,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ChatGPT Image 6 Eyl 2026 19_16_24 (5)_0: 6500504504550382491
-      ChatGPT Image 6 Eyl 2026 19_16_24 (5)_1: 763021744318575689
+      ChatGPT Image 6 Eyl 2026 19_16_39 (10)_1: 2337713309914658311
+      ChatGPT Image 6 Eyl 2026 19_16_39 (10)_2: -8772353811015708069
+      ChatGPT Image 6 Eyl 2026 19_16_39 (10)_3: 881991160992591863
+      ChatGPT Image 6 Eyl 2026 19_16_39 (10)_4: 2280632432710735885
+      ChatGPT Image 6 Eyl 2026 19_16_39 (10)_5: 9209814868441738059
+      ChatGPT Image 6 Eyl 2026 19_16_39 (10)_6: 2986174099864913645
+      ChatGPT Image 6 Eyl 2026 19_16_39 (10)_7: -4623227414230456457
+      ChatGPT Image 6 Eyl 2026 19_16_39 (10)_8: -1397785981473113648
+      yellow vase: -7190254672652581040
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

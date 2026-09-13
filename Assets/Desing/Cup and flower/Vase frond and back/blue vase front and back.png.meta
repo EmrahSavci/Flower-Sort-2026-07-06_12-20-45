@@ -141,7 +141,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: blue vase front and back_1
+      name: blue vase front
       rect:
         serializedVersion: 2
         x: 187
@@ -176,8 +176,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
+      blue vase front: -3473240612543773880
       blue vase front and back_0: 6844391170222971779
-      blue vase front and back_1: -3473240612543773880
       blue vase front and back_2: 700303447258863414
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

@@ -38,7 +38,7 @@ MonoBehaviour:
     isEmptyColumn: 0
     targetCupColor: 3
     hiddenFlowerTargetColor: 0
-    flowersBottomToTop: 03000000030000000300000005000000
+    flowersBottomToTop: 03000000030000000500000005000000
   - rowIndex: 0
     columnIndex: 4
     hasCup: 1

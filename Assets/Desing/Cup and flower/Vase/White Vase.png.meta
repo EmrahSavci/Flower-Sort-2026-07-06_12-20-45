@@ -1,13 +1,16 @@
 fileFormatVersion: 2
-guid: ac8b678d9cc1b624b923978f726f7425
+guid: 9bb9cfbb75a139a469de56ab63c15212
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8579152619547695213
-    second: ChatGPT Image 6 Eyl 2026 19_16_28 (6)_0
+      213: 6062985471120987989
+    second: ChatGPT Image 6 Eyl 2026 19_16_38 (9)_0
   - first:
-      213: 4205259908267226567
-    second: ChatGPT Image 6 Eyl 2026 19_16_28 (6)_1
+      213: -587765680800487028
+    second: ChatGPT Image 6 Eyl 2026 19_16_38 (9)_1
+  - first:
+      213: 5067732218660537576
+    second: ChatGPT Image 6 Eyl 2026 19_16_38 (9)_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -116,13 +119,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ChatGPT Image 6 Eyl 2026 19_16_28 (6)_0
+      name: white vase
       rect:
         serializedVersion: 2
-        x: 79
-        y: 98
-        width: 1085
-        height: 968
+        x: 96
+        y: 126
+        width: 1051
+        height: 951
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -131,8 +134,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d68900a6ad54f0770800000000000000
-      internalID: 8579152619547695213
+      spriteID: 8e440165a93345640800000000000000
+      internalID: 5067732218660537576
       vertices: []
       indices: 
       edges: []
@@ -151,8 +154,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ChatGPT Image 6 Eyl 2026 19_16_28 (6)_0: 8579152619547695213
-      ChatGPT Image 6 Eyl 2026 19_16_28 (6)_1: 4205259908267226567
+      ChatGPT Image 6 Eyl 2026 19_16_38 (9)_0: 6062985471120987989
+      ChatGPT Image 6 Eyl 2026 19_16_38 (9)_1: -587765680800487028
+      white vase: 5067732218660537576
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,13 +1,10 @@
 fileFormatVersion: 2
-guid: 82afdf1a3192118408ec444a6f1201c8
+guid: c8d80f6c2f91f5b498fea2ba71f22a6d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7792502802958583303
-    second: ChatGPT Image 4 Eyl 2026 23_10_02 (2)_0
-  - first:
-      213: -599659898834344125
-    second: ChatGPT Image 4 Eyl 2026 23_10_02 (2)_1
+      213: 4191572776551555142
+    second: ChatGPT Image 6 Eyl 2026 19_16_37 (8)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -116,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ChatGPT Image 4 Eyl 2026 23_10_02 (2)_0
+      name: red vase
       rect:
         serializedVersion: 2
-        x: 199
-        y: 710
-        width: 861
-        height: 489
+        x: 112
+        y: 105
+        width: 1030
+        height: 937
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -131,30 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9f9fa66bcf77bd390800000000000000
-      internalID: -7792502802958583303
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ChatGPT Image 4 Eyl 2026 23_10_02 (2)_1
-      rect:
-        serializedVersion: 2
-        x: 187
-        y: 32
-        width: 878
-        height: 661
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 347aee7cf749da7f0800000000000000
-      internalID: -599659898834344125
+      spriteID: 640ad8c7b357b2a30800000000000000
+      internalID: 4191572776551555142
       vertices: []
       indices: 
       edges: []
@@ -163,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 90ade8f7175a49e4793923717ad98c99
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -173,8 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ChatGPT Image 4 Eyl 2026 23_10_02 (2)_0: -7792502802958583303
-      ChatGPT Image 4 Eyl 2026 23_10_02 (2)_1: -599659898834344125
+      red vase: 4191572776551555142
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

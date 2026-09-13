@@ -144,7 +144,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ChatGPT Image 4 Eyl 2026 23_10_04 (7)_2
+      name: white vase front
       rect:
         serializedVersion: 2
         x: 187
@@ -181,8 +181,8 @@ TextureImporter:
     nameFileIdTable:
       ChatGPT Image 4 Eyl 2026 23_10_04 (7)_0: -3281240871948222016
       ChatGPT Image 4 Eyl 2026 23_10_04 (7)_1: -7499611160185587310
-      ChatGPT Image 4 Eyl 2026 23_10_04 (7)_2: 825910693718923490
       ChatGPT Image 4 Eyl 2026 23_10_04 (7)_3: 6435922270551187743
+      white vase front: 825910693718923490
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

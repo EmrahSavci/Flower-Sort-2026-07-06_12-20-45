@@ -17,19 +17,44 @@ MonoBehaviour:
     FirstCupSprite: {fileID: 4478126360800970790, guid: a8ca31ce35004ed44bd0dbdd186daec0, type: 3}
     FrontCupSprite: {fileID: -3473240612543773880, guid: c4508c642be48414a86835a34427a5cc, type: 3}
     BackCupSprite: {fileID: 4478126360800970790, guid: a8ca31ce35004ed44bd0dbdd186daec0, type: 3}
-    CompleteFlowerSprite: {fileID: 21300000, guid: e63d8e96651cc814394bcb9d2dd97e49, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: 59ab2b473579e9b4f9d5bcec215d5f69, type: 3}
   - colorId: 3
     FirstCupSprite: {fileID: -7649703806748530102, guid: 9b648ddab3a294349b9e981d2244948f, type: 3}
     FrontCupSprite: {fileID: 8223152424910049625, guid: 6f32b99a9d8f04242b8449df936988f4, type: 3}
     BackCupSprite: {fileID: -7649703806748530102, guid: 9b648ddab3a294349b9e981d2244948f, type: 3}
-    CompleteFlowerSprite: {fileID: 21300000, guid: e63d8e96651cc814394bcb9d2dd97e49, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: b686e8df0e84233419abf021ccd35444, type: 3}
   - colorId: 1
     FirstCupSprite: {fileID: 8579152619547695213, guid: ac8b678d9cc1b624b923978f726f7425, type: 3}
     FrontCupSprite: {fileID: 9096641726193038229, guid: 512ec5539b5306f4b9d4362511fe97ea, type: 3}
     BackCupSprite: {fileID: 8579152619547695213, guid: ac8b678d9cc1b624b923978f726f7425, type: 3}
-    CompleteFlowerSprite: {fileID: 21300000, guid: e63d8e96651cc814394bcb9d2dd97e49, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: c35d18f768337cb4ab21808a073f579e, type: 3}
   - colorId: 5
     FirstCupSprite: {fileID: -3331323782033992373, guid: 8a8277ac33802af44a47c9f8aa99dea1, type: 3}
-    FrontCupSprite: {fileID: 5062975452657923831, guid: 7497a7f683f56d7498ce70c3e66affa9, type: 3}
+    FrontCupSprite: {fileID: 5052158308276135375, guid: 7497a7f683f56d7498ce70c3e66affa9, type: 3}
     BackCupSprite: {fileID: -3331323782033992373, guid: 8a8277ac33802af44a47c9f8aa99dea1, type: 3}
-    CompleteFlowerSprite: {fileID: 21300000, guid: e63d8e96651cc814394bcb9d2dd97e49, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: b823645dbf712184a937f06862e14308, type: 3}
+  - colorId: 2
+    FirstCupSprite: {fileID: -7190254672652581040, guid: 0d51eb03f60d66f4193e73b7aad1a319, type: 3}
+    FrontCupSprite: {fileID: -599659898834344125, guid: 82afdf1a3192118408ec444a6f1201c8, type: 3}
+    BackCupSprite: {fileID: -7190254672652581040, guid: 0d51eb03f60d66f4193e73b7aad1a319, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: a1d21cab9a4d9ce488556ceca608feab, type: 3}
+  - colorId: 6
+    FirstCupSprite: {fileID: -4286188225545955855, guid: c50bde0cbe5c2d24ea5fccec73c2147e, type: 3}
+    FrontCupSprite: {fileID: 3400353633844255786, guid: 056e50c5c46428742bf3c336932a954b, type: 3}
+    BackCupSprite: {fileID: -4286188225545955855, guid: c50bde0cbe5c2d24ea5fccec73c2147e, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: 409eb6e365e7f8045a02120027ada192, type: 3}
+  - colorId: 4
+    FirstCupSprite: {fileID: 4191572776551555142, guid: c8d80f6c2f91f5b498fea2ba71f22a6d, type: 3}
+    FrontCupSprite: {fileID: -5104730754758829639, guid: 8e0c46048d78aa7478f416350c9ecce4, type: 3}
+    BackCupSprite: {fileID: 4191572776551555142, guid: c8d80f6c2f91f5b498fea2ba71f22a6d, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: 3f49a11e362c8e94486b319e7a97fd77, type: 3}
+  - colorId: 7
+    FirstCupSprite: {fileID: -7953122287158526111, guid: 83c958b4fde1e0245b0a1edfcdccde02, type: 3}
+    FrontCupSprite: {fileID: 5998642114217858886, guid: bbc5a3a14473ba74988dd5daaed92e2c, type: 3}
+    BackCupSprite: {fileID: -7953122287158526111, guid: 83c958b4fde1e0245b0a1edfcdccde02, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: 410c1bab2dcced14f897623d7c46b1d0, type: 3}
+  - colorId: 8
+    FirstCupSprite: {fileID: 5067732218660537576, guid: 9bb9cfbb75a139a469de56ab63c15212, type: 3}
+    FrontCupSprite: {fileID: 825910693718923490, guid: c43937cf7671e2f479a82cdbf921ba15, type: 3}
+    BackCupSprite: {fileID: 5067732218660537576, guid: 9bb9cfbb75a139a469de56ab63c15212, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: 0b789a25aca4eb040816c669c59ef8c6, type: 3}
