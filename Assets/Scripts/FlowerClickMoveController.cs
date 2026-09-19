@@ -579,6 +579,7 @@ public class FlowerClickMoveController : MonoBehaviour
         }
         column.SetCompleted();
         yield return new WaitUntil(() => completedCount >= moveOrderTopToBottom.Count);
+        LevelLoader.Instance.NotifyColumnCompleted(column);
     }
 
     private IEnumerator MoveCompletedFlowerIntoCupRoutine(
@@ -834,6 +835,21 @@ public class FlowerClickMoveController : MonoBehaviour
         );
 
         return localPoint;
+    }
+
+    public void ResetForLevel()
+    {
+        StopAllCoroutines();
+        ClearSelection();
+        isAnimating = false;
+        isMixActive = false;
+        isCutActive = false;
+        cutSourceColumn = null;
+        cutSelectedGroup = null;
+        previousColumn = null;
+        _sourceColumn = null;
+        if (selectedItems != null) selectedItems.Clear();
+        if (backMoveButton != null) backMoveButton.Clickable(false);
     }
 
     private void ClearSelection()

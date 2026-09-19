@@ -3,12 +3,12 @@ using UnityEngine.UI;
 
 public class settings : MonoBehaviour
 {
-    public const string SoundKey = "Settings.SoundEnabled";
-    public const string MusicKey = "Settings.MusicEnabled";
-    public const string VibrationKey = "Settings.VibrationEnabled";
-    public static bool SoundEnabled => PlayerPrefs.GetInt(SoundKey, 1) != 0;
-    public static bool MusicEnabled => PlayerPrefs.GetInt(MusicKey, 1) != 0;
-    public static bool VibrationEnabled => PlayerPrefs.GetInt(VibrationKey, 1) != 0;
+    public const string SoundKey = GameData.SoundKey;
+    public const string MusicKey = GameData.MusicKey;
+    public const string VibrationKey = GameData.VibrationKey;
+    public static bool SoundEnabled => GameData.SoundEnabled;
+    public static bool MusicEnabled => GameData.MusicEnabled;
+    public static bool VibrationEnabled => GameData.VibrationEnabled;
 
     [System.Serializable]
     public class SwitchView
@@ -92,7 +92,6 @@ public class settings : MonoBehaviour
     }
     private static void Save(string key, bool enabled)
     {
-        PlayerPrefs.SetInt(key, enabled ? 1 : 0);
-        PlayerPrefs.Save();
+        GameData.SetSetting(key, enabled);
     }
 }

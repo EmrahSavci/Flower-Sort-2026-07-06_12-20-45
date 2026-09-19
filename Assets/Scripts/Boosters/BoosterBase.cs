@@ -53,7 +53,7 @@ public class BoosterBase : MonoBehaviour
     {
         boosterCount = PlayerPrefs.GetInt(boosterDataKey, 1);
         if (boosterCountText != null) boosterCountText.text = boosterCount.ToString();
-        if(boosterOpenLevelIndex>PlayerPrefs.GetInt("LevelIndex",0))
+        if(boosterOpenLevelIndex>GameData.LevelIndex)
         {
             if (boosterOpenLevelText != null) boosterOpenLevelText.text = $"Lvl {boosterOpenLevelIndex}";
             if (buttonImage != null) buttonImage.sprite = passiveSprite;

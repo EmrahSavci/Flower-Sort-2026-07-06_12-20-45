@@ -21,6 +21,36 @@ public class LevelLoader : MonoBehaviour
     [SerializeField] private TMPro.TextMeshProUGUI movesText;
 
 
+    [SerializeField] private LevelData[] levels;
+    [SerializeField] private bool loadOnStart = true;
+    public int CurrentLevelIndex { get; private set; }
+    public event Action LevelCompleted;
+    private readonly HashSet<FlowerColumn> finishedColumns = new HashSet<FlowerColumn>();
+    private bool completionSent;
+    public bool HasLevel(int index) => levels != null && index > 0 && index <= levels.Length && levels[index - 1] != null;
+    public bool LoadLevel(int index)
+    {
+        if (!HasLevel(index)) return false;
+        CurrentLevelIndex = index;
+        currentLevelData = levels[index - 1];
+        LoadCurrentLevel();
+        return true;
+    }
+    public void NotifyColumnCompleted(FlowerColumn column)
+    {
+        if (completionSent || column == null || column.isEmptyColumn || !column.IsCompleted || !sceneColumns.Contains(column)) return;
+        finishedColumns.Add(column);
+        int targets = 0;
+        foreach (var c in sceneColumns)
+        {
+            if (c == null || c.isEmptyColumn) continue;
+            targets++;
+            if (!c.IsCompleted || !finishedColumns.Contains(c)) return;
+        }
+        if (targets == 0) return;
+        completionSent = true;
+        LevelCompleted?.Invoke();
+    }
     private int currentMoves;
 
     public Action<int> OnMove;
@@ -45,7 +75,7 @@ public class LevelLoader : MonoBehaviour
     }
     private void Start()
     {
-        LoadCurrentLevel();
+        if (loadOnStart) LoadCurrentLevel();
     }
 
     public void LoadCurrentLevel()
@@ -62,12 +92,15 @@ public class LevelLoader : MonoBehaviour
             return;
         }
 
+        if (FlowerClickMoveController.Instance != null) FlowerClickMoveController.Instance.ResetForLevel();
         ClearAllColumns();
+        finishedColumns.Clear();
+        completionSent = false;
 
         currentMoves = currentLevelData.moveLimit;
 
         if (levelText != null)
-            levelText.text = $"Level {currentLevelData.levelNumber}";
+            levelText.text = $"Level {(CurrentLevelIndex > 0 ? CurrentLevelIndex : currentLevelData.levelNumber)}";
 
         if (movesText != null)
             movesText.text = currentMoves.ToString();
@@ -84,6 +117,7 @@ public class LevelLoader : MonoBehaviour
             
             FlowerColumn column=Instantiate(currentLevelData.flowerColumn, columnsParent);
             // sceneColumns[i].gameObject.SetActive(true);
+            sceneColumns.Add(column);
             column.name = "Column_" + (i + 1).ToString();
             column.LoadColumnData(
                 columnData,
@@ -94,12 +128,13 @@ public class LevelLoader : MonoBehaviour
             );
         }
 
-        Debug.Log($"Level yüklendi: {currentLevelData.levelNumber}");
+        Debug.Log($"Level yüklendi: {(CurrentLevelIndex > 0 ? CurrentLevelIndex : currentLevelData.levelNumber)}");
     }
     public void AddExtraColumn()
     {
         FlowerColumn column = Instantiate(currentLevelData.flowerColumn, columnsParent);
         // sceneColumns[i].gameObject.SetActive(true);
+        sceneColumns.Add(column);
         ColumnData extraColumn = new ColumnData();
         extraColumn.isEmptyColumn = true;
         column.LoadColumnData(
@@ -112,11 +147,13 @@ public class LevelLoader : MonoBehaviour
     }
     private void ClearAllColumns()
     {
-        foreach (FlowerColumn column in sceneColumns)
+        foreach (var column in columnsParent.GetComponentsInChildren<FlowerColumn>(true))
         {
-            if (column != null)
-                column.ClearColumn();
+            column.gameObject.SetActive(false);
+            if (Application.isPlaying) Destroy(column.gameObject);
+            else DestroyImmediate(column.gameObject);
         }
+        sceneColumns.Clear();
     }
 
     public void SetLevel(LevelData levelData)
