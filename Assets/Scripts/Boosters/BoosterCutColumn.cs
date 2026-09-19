@@ -7,7 +7,10 @@ public class BoosterCutColumn : BoosterBase, IBooster
     private void OnEnable()
     {
         if (FlowerClickMoveController.Instance != null)
+        {
+            FlowerClickMoveController.Instance.OnCutBooster -= GetBoosterData;
             FlowerClickMoveController.Instance.OnCutBooster += GetBoosterData;
+        }
     }
 
     private void OnDisable()
@@ -22,7 +25,8 @@ public class BoosterCutColumn : BoosterBase, IBooster
 
         boosterButton.onClick.AddListener(UseBooster);
 
-        GetBoosterData();
+        OnEnable();
+        base.BoosterData();
 
         if (infoPanel != null)
             infoPanel.SetActive(false);
@@ -30,12 +34,11 @@ public class BoosterCutColumn : BoosterBase, IBooster
 
     public void UseBooster()
     {
-        if (boosterCount <= 0)
+        if (OpenPurchaseIfEmpty() || !isClickableButton)
             return;
 
         if (FlowerClickMoveController.Instance == null)
             return;
-        FlowerClickMoveController.Instance.OnCutBooster += GetBoosterData;
         // Başka booster aktifse burada engelleyebilirsin.
         FlowerClickMoveController.Instance.ActivateCutBooster();
 

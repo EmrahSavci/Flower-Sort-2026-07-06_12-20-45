@@ -29,7 +29,14 @@ public class SoundManager : MonoBehaviour
     private void Awake()
     {
         Instance = this;
+        SetAudioMuted(!settings.SoundEnabled, !settings.MusicEnabled);
     }
+    public void SetAudioMuted(bool soundMuted, bool musicMuted)
+    {
+        if (sfxAudioSource != null) sfxAudioSource.mute = soundMuted;
+        if (musicAudioSource != null) musicAudioSource.mute = musicMuted;
+    }
+
     public void PlayBackgroundMusic()
     {
         if (backgroundMusic != null)

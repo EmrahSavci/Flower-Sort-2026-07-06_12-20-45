@@ -7,7 +7,8 @@ public class BoosterBackMove : BoosterBase,IBooster
     [SerializeField] private bool isClickable = false;
     public void UseBooster()
     {
-        if (!isClickable || boosterCount <= 0)
+        if (OpenPurchaseIfEmpty() || !isClickableButton) return;
+        if (!isClickable)
             return;
 
         boosterCount--;
@@ -20,20 +21,29 @@ public class BoosterBackMove : BoosterBase,IBooster
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        boosterButton = GetComponent<UnityEngine.UI.Button>();
+        BoosterData();
         Clickable(false);
         boosterButton.onClick.AddListener(UseBooster);
     }
     public void Clickable(bool enable)
     {
         isClickable = enable;
-        
-        if (boosterCount <= 0 || !isClickable)
+        if (!isClickableButton)
+            buttonImage.sprite = closeSprite;
+        else if (boosterCount <= 0 || !isClickable)
             buttonImage.sprite = passiveSprite;
         else if (boosterCount >= 1 && isClickable)
             buttonImage.sprite = activeSprite;
     }
-    void GetData()
+    public override void BoosterData()
     {
         base.BoosterData();
+        
+    }
+
+    void GetData()
+    {
+        BoosterData();
     }
 }

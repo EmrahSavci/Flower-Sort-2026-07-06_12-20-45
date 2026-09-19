@@ -6,7 +6,7 @@ public class BoosterAddColumn : BoosterBase,IBooster
     
     public void UseBooster()
     {
-        if(boosterCount<=0) return;
+        if(boosterCount<=0 || !isClickableButton) return;
 
         
         boosterCount--;

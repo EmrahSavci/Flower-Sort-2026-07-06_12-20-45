@@ -1,0 +1,204 @@
+fileFormatVersion: 2
+guid: abc03fe424b089a4e99e65c73c66a428
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5778264516497245891
+    second: ChatGPT Image 18 Eyl 2026 21_27_47 (2)_0
+  - first:
+      213: -5308629395333119332
+    second: ChatGPT Image 18 Eyl 2026 21_27_47 (2)_1
+  - first:
+      213: 7635779556650086705
+    second: ChatGPT Image 18 Eyl 2026 21_27_47 (2)_2
+  - first:
+      213: 3970484890054214074
+    second: ChatGPT Image 18 Eyl 2026 21_27_47 (2)_3
+  - first:
+      213: -5682833958672198140
+    second: ChatGPT Image 18 Eyl 2026 21_27_47 (2)_4
+  - first:
+      213: 4861806384216878309
+    second: ChatGPT Image 18 Eyl 2026 21_27_47 (2)_5
+  - first:
+      213: -3547944793573457733
+    second: ChatGPT Image 18 Eyl 2026 21_27_47 (2)_6
+  - first:
+      213: 8915032649367704915
+    second: ChatGPT Image 18 Eyl 2026 21_27_47 (2)_7
+  - first:
+      213: -4433377834646489486
+    second: ChatGPT Image 18 Eyl 2026 21_27_47 (2)_8
+  - first:
+      213: -2929860183074518037
+    second: ChatGPT Image 18 Eyl 2026 21_27_47 (2)_9
+  - first:
+      213: -2631054626703664843
+    second: ChatGPT Image 18 Eyl 2026 21_27_47 (2)_10
+  - first:
+      213: 5553954466699194822
+    second: ChatGPT Image 18 Eyl 2026 21_27_47 (2)_11
+  - first:
+      213: -5821116695561377964
+    second: ChatGPT Image 18 Eyl 2026 21_27_47 (2)_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ChatGPT Image 18 Eyl 2026 21_27_47 (2)_2
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 66
+        width: 1095
+        height: 1105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1317159fc0db7f960800000000000000
+      internalID: 7635779556650086705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 21976adc926a08147875976df053ed71
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ChatGPT Image 18 Eyl 2026 21_27_47 (2)_0: -5778264516497245891
+      ChatGPT Image 18 Eyl 2026 21_27_47 (2)_1: -5308629395333119332
+      ChatGPT Image 18 Eyl 2026 21_27_47 (2)_10: -2631054626703664843
+      ChatGPT Image 18 Eyl 2026 21_27_47 (2)_11: 5553954466699194822
+      ChatGPT Image 18 Eyl 2026 21_27_47 (2)_12: -5821116695561377964
+      ChatGPT Image 18 Eyl 2026 21_27_47 (2)_2: 7635779556650086705
+      ChatGPT Image 18 Eyl 2026 21_27_47 (2)_3: 3970484890054214074
+      ChatGPT Image 18 Eyl 2026 21_27_47 (2)_4: -5682833958672198140
+      ChatGPT Image 18 Eyl 2026 21_27_47 (2)_5: 4861806384216878309
+      ChatGPT Image 18 Eyl 2026 21_27_47 (2)_6: -3547944793573457733
+      ChatGPT Image 18 Eyl 2026 21_27_47 (2)_7: 8915032649367704915
+      ChatGPT Image 18 Eyl 2026 21_27_47 (2)_8: -4433377834646489486
+      ChatGPT Image 18 Eyl 2026 21_27_47 (2)_9: -2929860183074518037
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
