@@ -58,3 +58,8 @@ MonoBehaviour:
     FrontCupSprite: {fileID: 825910693718923490, guid: c43937cf7671e2f479a82cdbf921ba15, type: 3}
     BackCupSprite: {fileID: 5067732218660537576, guid: 9bb9cfbb75a139a469de56ab63c15212, type: 3}
     CompleteFlowerSprite: {fileID: 21300000, guid: 0b789a25aca4eb040816c669c59ef8c6, type: 3}
+  - colorId: 9
+    FirstCupSprite: {fileID: 3755939940510264670, guid: 001e369cf491b2241b96391504b0bb03, type: 3}
+    FrontCupSprite: {fileID: -7644735821822334264, guid: fe39c1bdc076d624b902bd22e481c668, type: 3}
+    BackCupSprite: {fileID: 3755939940510264670, guid: 001e369cf491b2241b96391504b0bb03, type: 3}
+    CompleteFlowerSprite: {fileID: 21300000, guid: 1f561d1bb291f3546b7e84f741b2b25f, type: 3}

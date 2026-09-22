@@ -34,7 +34,7 @@ public class MixBooster : BoosterBase,IBooster
 
     void Start()
     {
-        boosterButton = GetComponent<Button>();
+        
 
         boosterButton.onClick.AddListener(UseBooster);
         OnEnable();
@@ -46,5 +46,10 @@ public class MixBooster : BoosterBase,IBooster
         
         if (infoPanel != null) infoPanel.SetActive(false);
         base.BoosterData();
+    }
+    public void CloseMixBooster()
+    {
+        if (infoPanel != null) infoPanel.SetActive(false);
+        FlowerClickMoveController.Instance.isMixActive = false;
     }
 }

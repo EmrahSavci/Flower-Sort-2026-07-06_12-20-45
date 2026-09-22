@@ -31,7 +31,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
 
     [Header("İsteğe bağlı: sadece hedef renge izin ver")]
     [SerializeField] private bool onlyAcceptTargetColor;
-    [SerializeField] private FlowerColorId targetColor;
+    public FlowerColorId targetColor;
     [SerializeField] private FlowerColorId cupTargetColor;
     [Header("Dizilim animasyonu")]
     [SerializeField] private float arrangeDuration = 0.12f;
@@ -41,7 +41,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
     [SerializeField] private Image cupImage;
     [SerializeField] private Image cupFrontImage;
     [SerializeField] private Image cupBackImage;
-    [SerializeField] private Image cupFlowerImage;
+    [SerializeField] private Image[] cupFlowerImage;
 
 
     public List<FlowerItem> Flowers  = new List<FlowerItem>();
@@ -156,14 +156,20 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
         {
             cupObject.SetActive(false);
             isEmptyColumn = true;
+            FlowerClickMoveController.Instance.isHaveEmptyColumn = true;
         }
         else
         {
             cupObject.SetActive(true);
             cupImage.sprite = cupSpriteDataBase.GetCupSprite(columnData.targetCupColor);
-            cupFlowerImage.sprite = cupSpriteDataBase.GetComplateFlowerSprite(columnData.targetCupColor);
+            
             cupFrontImage.sprite = cupSpriteDataBase.GetFrontCupSprite(columnData.targetCupColor);
             cupBackImage.sprite = cupSpriteDataBase.GetBackCupSprite(columnData.targetCupColor);
+
+            for (int i = 0; i < cupFlowerImage.Length; i++)
+            {
+                cupFlowerImage[i].sprite = cupSpriteDataBase.GetComplateFlowerSprite(columnData.targetCupColor);
+            }
         }
         
 
@@ -199,7 +205,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
             FlowerClickMoveController.Instance.isMixActive = false;
             MixFlowersInColumn();
         }
-        
+        Vibration.VibratePop();
     }
 
     public void InitFromContainer()
@@ -481,7 +487,12 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
             Flowers.Remove(flower);
         }
         if(Flowers.Count == 0)
+        {
             targetColor = FlowerColorId.Empty;
+            if(IsCompleted==false)
+                FlowerClickMoveController.Instance.isHaveEmptyColumn = true;
+        }
+            
     }
 
     public void AttachFlowerWithoutArrange(FlowerItem flower)
@@ -518,6 +529,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
             LeanTween.scale(completeEffect, Vector3.one*completeEffectScale, 1f).setEaseOutBack();
         }
         SoundManager.Instance.PlayColumnCompleteSound();
+        Vibration.VibratePeek();
     }
 
     public void Arrange(bool animated)

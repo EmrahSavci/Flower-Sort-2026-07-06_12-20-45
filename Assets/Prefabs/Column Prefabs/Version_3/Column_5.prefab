@@ -87,7 +87,10 @@ MonoBehaviour:
   cupImage: {fileID: 508961325320877967}
   cupFrontImage: {fileID: 1035762077250133763}
   cupBackImage: {fileID: 5178974069399362896}
-  cupFlowerImage: {fileID: 8943397031537362322}
+  cupFlowerImage:
+  - {fileID: 8943397031537362322}
+  - {fileID: 3063160095108271878}
+  - {fileID: 7399156378822107118}
   Flowers: []
   firsFlowerCount: 0
   isEmptyColumn: 0
@@ -778,7 +781,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.67002, y: 328.94998}
+  m_AnchoredPosition: {x: 8.6, y: 328.94998}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &4079695862496223539
@@ -1202,7 +1205,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 5, y: 188}
+  m_AnchoredPosition: {x: 5, y: 272}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &8941896285518781115
@@ -1313,7 +1316,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -21, y: -1.250061}
+  m_AnchoredPosition: {x: 9.4, y: 6.1}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &1019102937437201784
@@ -1367,6 +1370,10 @@ PrefabInstance:
     - target: {fileID: 3486594467446966669, guid: 0fc731c7ad4f536459f4fea50f96a10e, type: 3}
       propertyPath: m_Name
       value: ConfettiDirectionalRainbow
+      objectReference: {fileID: 0}
+    - target: {fileID: 3486594467466098769, guid: 0fc731c7ad4f536459f4fea50f96a10e, type: 3}
+      propertyPath: ShapeModule.angle
+      value: 33.24
       objectReference: {fileID: 0}
     - target: {fileID: 3486594467466159031, guid: 0fc731c7ad4f536459f4fea50f96a10e, type: 3}
       propertyPath: m_SortingLayer

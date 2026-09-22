@@ -1,4 +1,6 @@
+using Cysharp.Threading.Tasks;
 using System.Collections;
+using System.Threading.Tasks;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -12,6 +14,8 @@ public class LevelFlow : MonoBehaviour
     [SerializeField] private GameObject completePanel;
     [SerializeField] private GameObject confettiRoot;
     [SerializeField] private CanvasGroup gameInput;
+
+    [SerializeField] private CanvasGroup loadingPanel;
     [SerializeField] private TextMeshProUGUI menuCoinText;
     [SerializeField] private TextMeshProUGUI menuLevelText;
     [SerializeField] private TextMeshProUGUI rewardText;
@@ -20,6 +24,7 @@ public class LevelFlow : MonoBehaviour
     [SerializeField] private BoosterBuyPanel boosterPanel;
     [SerializeField] private float confettiDelay = 2f;
     private bool running;
+    private bool isLoading;
     private bool completed;
     private Coroutine celebration;
     private void OnEnable()
@@ -58,8 +63,10 @@ public class LevelFlow : MonoBehaviour
         mainMenu.SetActive(true);
         RefreshMenu();
     }
-    public void PlaySavedLevel()
-    {
+    public async void PlaySavedLevel()
+    {   isLoading = false;
+        ShowLoadingPanel();
+        await UniTask.WaitWhile(() => !isLoading);
         if (running || !loader.HasLevel(GameData.LevelIndex)) return;
         ClearOverlays();
         mainMenu.SetActive(false);
@@ -71,6 +78,25 @@ public class LevelFlow : MonoBehaviour
         running = loader.LoadLevel(GameData.LevelIndex);
         foreach(var booster in gameIn.GetComponentsInChildren<BoosterBase>(true)) booster.BoosterData();
         if (!running) ShowMenu();
+        
+    }
+    void ShowLoadingPanel()
+    {
+        loadingPanel.interactable = true;
+        loadingPanel.blocksRaycasts = true;
+        LeanTween.value(loadingPanel.alpha, 1f, 0.5f).setOnUpdate((float alpha) => {
+            loadingPanel.alpha = alpha;
+        }).setOnComplete(()=>
+        {
+            LeanTween.value(loadingPanel.alpha, 0f, 0.5f).setOnUpdate((float alpha) =>
+            {
+                loadingPanel.alpha = alpha;
+            }).setDelay(2f);
+            loadingPanel.interactable = false;
+            loadingPanel.blocksRaycasts = false;
+            isLoading = true;
+        });
+         
     }
     private void OnLevelCompleted()
     {

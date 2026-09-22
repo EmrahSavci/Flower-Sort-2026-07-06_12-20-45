@@ -133,7 +133,10 @@ MonoBehaviour:
   cupImage: {fileID: 5686486066075662298}
   cupFrontImage: {fileID: 5950285831770693882}
   cupBackImage: {fileID: 8996008328666057087}
-  cupFlowerImage: {fileID: 5721353774520773225}
+  cupFlowerImage:
+  - {fileID: 5721353774520773225}
+  - {fileID: 7187083289280082755}
+  - {fileID: 5555532943299977792}
   Flowers: []
   firsFlowerCount: 0
   isEmptyColumn: 0
@@ -755,7 +758,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 5, y: 188}
+  m_AnchoredPosition: {x: 5, y: 272.2}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &5022480646967229626
@@ -986,7 +989,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -21, y: -1.250061}
+  m_AnchoredPosition: {x: 8.2, y: 24.5}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &6365507217939100061
@@ -1285,7 +1288,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.67002, y: 328.94998}
+  m_AnchoredPosition: {x: 10.2, y: 333.4}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &8072288965601838470
@@ -1422,7 +1425,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3486594467446689685, guid: 0fc731c7ad4f536459f4fea50f96a10e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 73
+      value: 50.6
       objectReference: {fileID: 0}
     - target: {fileID: 3486594467446689685, guid: 0fc731c7ad4f536459f4fea50f96a10e, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1459,6 +1462,10 @@ PrefabInstance:
     - target: {fileID: 3486594467446966669, guid: 0fc731c7ad4f536459f4fea50f96a10e, type: 3}
       propertyPath: m_Name
       value: ConfettiDirectionalRainbow
+      objectReference: {fileID: 0}
+    - target: {fileID: 3486594467466098769, guid: 0fc731c7ad4f536459f4fea50f96a10e, type: 3}
+      propertyPath: ShapeModule.angle
+      value: 43.3
       objectReference: {fileID: 0}
     - target: {fileID: 3486594467466159031, guid: 0fc731c7ad4f536459f4fea50f96a10e, type: 3}
       propertyPath: m_SortingLayer

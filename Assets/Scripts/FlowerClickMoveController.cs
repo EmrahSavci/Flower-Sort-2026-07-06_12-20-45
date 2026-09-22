@@ -60,7 +60,7 @@ public class FlowerClickMoveController : MonoBehaviour
     
     [Header("Cut Booster")]
     public bool isCutActive = false;
-
+    public bool isHaveEmptyColumn = false;
     private FlowerColumn cutSourceColumn;
     private List<FlowerItem> cutSelectedGroup;
 
@@ -174,6 +174,7 @@ public class FlowerClickMoveController : MonoBehaviour
             selectedItems.Add(flower);
         }
         SoundManager.Instance.PlayFlowerSelectSound();
+        Vibration.VibratePop();
     }
 
     //Çiçekleri geri alma işlemi
@@ -205,7 +206,7 @@ public class FlowerClickMoveController : MonoBehaviour
                 Debug.Log("Bu noktadan column kesilemez.");
 
                 // İstersen yanlış seçim sesi:
-                // SoundManager.Instance.PlayWrongColumnSound();
+                 SoundManager.Instance.PlayWrongColumnSound();
 
                 return;
             }
@@ -235,7 +236,7 @@ public class FlowerClickMoveController : MonoBehaviour
         {
             Debug.Log("Kesilen çiçekler sadece boş sarmaşığa taşınabilir.");
 
-            // SoundManager.Instance.PlayWrongColumnSound();
+             SoundManager.Instance.PlayWrongColumnSound();
         }
     }
     public void ActivateCutBooster()
@@ -547,6 +548,7 @@ public class FlowerClickMoveController : MonoBehaviour
         }
             //adımı geri alma butonunu aktif ediyoruz
         isAnimating = false;
+        LevelLoader.Instance.ControllEmptyColumn();
     }
 
     private IEnumerator CompleteColumnRoutine(FlowerColumn column)
@@ -580,6 +582,7 @@ public class FlowerClickMoveController : MonoBehaviour
         column.SetCompleted();
         yield return new WaitUntil(() => completedCount >= moveOrderTopToBottom.Count);
         LevelLoader.Instance.NotifyColumnCompleted(column);
+        LevelLoader.Instance.ControllEmptyColumn();
     }
 
     private IEnumerator MoveCompletedFlowerIntoCupRoutine(
@@ -710,6 +713,7 @@ public class FlowerClickMoveController : MonoBehaviour
         flower.CanvasGroup.blocksRaycasts = true;
 
         onComplete?.Invoke();
+        Vibration.VibratePop();
     }
 
     private IEnumerator MoveLocalLine(
@@ -858,6 +862,7 @@ public class FlowerClickMoveController : MonoBehaviour
 
         selectedGroup = null;
         selectedSourceColumn = null;
+        Vibration.VibratePop();
     }
 
     private void ClearSelectionVisual()
@@ -870,5 +875,6 @@ public class FlowerClickMoveController : MonoBehaviour
             if (flower != null)
                 flower.SetSelected(false);
         }
+        Vibration.VibratePop();
     }
 }

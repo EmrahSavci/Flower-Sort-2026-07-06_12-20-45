@@ -3,10 +3,10 @@ using UnityEngine.UI;
 
 public class BoosterAddColumn : BoosterBase,IBooster
 {
-    
+    [SerializeField] private BoosterCutColumn cutBooster;
     public void UseBooster()
     {
-        if(boosterCount<=0 || !isClickableButton) return;
+        if(boosterCount<=0 || !isClickableButton || LevelLoader.Instance == null || !LevelLoader.Instance.CanAddExtraColumn) return;
 
         
         boosterCount--;
@@ -17,6 +17,8 @@ public class BoosterAddColumn : BoosterBase,IBooster
         PlayerPrefs.SetInt(boosterDataKey, boosterCount);
 
         GetBoosterData();
+
+        cutBooster.ActiveCutBooster();
     }
 
     void Start()
@@ -29,8 +31,20 @@ public class BoosterAddColumn : BoosterBase,IBooster
     }
    public  void GetBoosterData()
     {
-       base.BoosterData();
+       BoosterData();
 
 
+    }
+
+    public override void BoosterData()
+    {
+        base.BoosterData();
+        bool hasSpace = LevelLoader.Instance == null || LevelLoader.Instance.CanAddExtraColumn;
+        if (boosterButton != null) boosterButton.interactable = hasSpace;
+        if (!hasSpace)
+        {
+            isClickableButton = false;
+            if (buttonImage != null) buttonImage.sprite = passiveSprite;
+        }
     }
 }

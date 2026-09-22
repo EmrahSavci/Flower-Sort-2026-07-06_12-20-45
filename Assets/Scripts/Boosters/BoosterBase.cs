@@ -32,7 +32,7 @@ public class BoosterBase : MonoBehaviour
     public BoosterBuyPanel purchasePanel;
     public string purchaseTitle;
     [TextArea] public string purchaseDescription;
-    bool isPurchased;
+    public bool isPurchased;
     // Returns true when this click is handled by the purchase flow.
     protected bool OpenPurchaseIfEmpty()
     {
@@ -67,7 +67,7 @@ public class BoosterBase : MonoBehaviour
         
         if (boosterCount <= 0)
         {
-            if (buttonImage != null) buttonImage.sprite = closeSprite;
+            if (buttonImage != null) buttonImage.sprite = passiveSprite;
             if (boosterCountTextArea != null) boosterCountTextArea.SetActive(false);
             if (boosterMoneyarea != null) boosterMoneyarea.SetActive(true);
             if (boosterOpenLevelArea != null) boosterOpenLevelArea.SetActive(false);

@@ -19,7 +19,8 @@ public class LevelLoader : MonoBehaviour
     [Header("UI")]
     [SerializeField] private TMPro.TextMeshProUGUI levelText;
     [SerializeField] private TMPro.TextMeshProUGUI movesText;
-
+    [SerializeField] private BoosterCutColumn cutBooster;
+    [SerializeField] private BoosterAddMove addMoveBooster;
 
     [SerializeField] private LevelData[] levels;
     [SerializeField] private bool loadOnStart = true;
@@ -98,7 +99,8 @@ public class LevelLoader : MonoBehaviour
         completionSent = false;
 
         currentMoves = currentLevelData.moveLimit;
-
+        addMoveBooster.maxMoveCount = currentMoves;
+        addMoveBooster.ControllBooster(currentMoves);
         if (levelText != null)
             levelText.text = $"Level {(CurrentLevelIndex > 0 ? CurrentLevelIndex : currentLevelData.levelNumber)}";
 
@@ -130,8 +132,12 @@ public class LevelLoader : MonoBehaviour
 
         Debug.Log($"Level yüklendi: {(CurrentLevelIndex > 0 ? CurrentLevelIndex : currentLevelData.levelNumber)}");
     }
+    public const int MaxColumnCount = 7;
+    public bool CanAddExtraColumn => currentLevelData != null && sceneColumns.Count < MaxColumnCount;
+
     public void AddExtraColumn()
     {
+        if (!CanAddExtraColumn) return;
         FlowerColumn column = Instantiate(currentLevelData.flowerColumn, columnsParent);
         // sceneColumns[i].gameObject.SetActive(true);
         sceneColumns.Add(column);
@@ -161,17 +167,46 @@ public class LevelLoader : MonoBehaviour
         currentLevelData = levelData;
         LoadCurrentLevel();
     }
-
+    public void ControllEmptyColumn()
+    {
+        FlowerClickMoveController.Instance.isHaveEmptyColumn = false;
+        foreach (var column in sceneColumns)
+        {
+            if (column == null) continue;
+            if (!column.IsCompleted && column.targetColor == FlowerColorId.Empty)
+            {
+                FlowerClickMoveController.Instance.isHaveEmptyColumn = true;
+            }
+        }
+        cutBooster.ActiveCutBooster();
+    }
     public void DecreaseMove(int moveCount)
     {
         currentMoves-=moveCount;
 
         if (movesText != null)
             movesText.text = currentMoves.ToString();
+        addMoveBooster.ControllBooster(currentMoves);
 
+        if (currentMoves<6)
+        {
+            LeanTween.scale(movesText.gameObject, Vector3.one * 1.2f, 0.2f).setLoopPingPong().setEaseInOutSine();
+        }
         if (currentMoves <= 0)
         {
             Debug.Log("Hamle bitti.");
+        }
+    }
+    public void AddMoved(int moveCount)
+    {
+        currentMoves += moveCount;
+        if (movesText != null)
+            movesText.text = currentMoves.ToString();
+        addMoveBooster.ControllBooster(currentMoves);
+        if (currentMoves >= 6)
+        {
+            LeanTween.cancel(movesText.gameObject);
+            movesText.transform.localScale = Vector3.one;
         }
     }
 }

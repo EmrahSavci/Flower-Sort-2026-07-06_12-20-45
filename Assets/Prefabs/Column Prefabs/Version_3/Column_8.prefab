@@ -151,7 +151,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.67002, y: 328.94998}
+  m_AnchoredPosition: {x: 11.2, y: 328.94998}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &701274341828430518
@@ -349,7 +349,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 5, y: 188}
+  m_AnchoredPosition: {x: 5, y: 281.2}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2787303498611123947
@@ -1108,7 +1108,10 @@ MonoBehaviour:
   cupImage: {fileID: 6147507252736023706}
   cupFrontImage: {fileID: 3174387023287180943}
   cupBackImage: {fileID: 646717670291201529}
-  cupFlowerImage: {fileID: 5725883151426087705}
+  cupFlowerImage:
+  - {fileID: 5725883151426087705}
+  - {fileID: 6808111247691182842}
+  - {fileID: 7510659411637120698}
   Flowers: []
   firsFlowerCount: 0
   isEmptyColumn: 0

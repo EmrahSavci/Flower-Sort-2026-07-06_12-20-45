@@ -30,6 +30,7 @@ public class SoundManager : MonoBehaviour
     {
         Instance = this;
         SetAudioMuted(!settings.SoundEnabled, !settings.MusicEnabled);
+        PlayBackgroundMusic();
     }
     public void SetAudioMuted(bool soundMuted, bool musicMuted)
     {

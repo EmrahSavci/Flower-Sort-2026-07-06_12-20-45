@@ -21,7 +21,7 @@ public class BoosterBackMove : BoosterBase,IBooster
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        boosterButton = GetComponent<UnityEngine.UI.Button>();
+        
         BoosterData();
         Clickable(false);
         boosterButton.onClick.AddListener(UseBooster);
@@ -29,12 +29,23 @@ public class BoosterBackMove : BoosterBase,IBooster
     public void Clickable(bool enable)
     {
         isClickable = enable;
-        if (!isClickableButton)
+        if (!isClickable)
+        {
             buttonImage.sprite = closeSprite;
+           isPurchased = false;
+            if (boosterCountTextArea != null) boosterCountTextArea.SetActive(false);
+            if (boosterMoneyarea != null) boosterMoneyarea.SetActive(false);
+            if (boosterOpenLevelArea != null) boosterOpenLevelArea.SetActive(false);
+        }
+            
         else if (boosterCount <= 0 || !isClickable)
             buttonImage.sprite = passiveSprite;
         else if (boosterCount >= 1 && isClickable)
+        {
             buttonImage.sprite = activeSprite;
+            if (boosterCountTextArea != null) boosterCountTextArea.SetActive(true);
+        }
+           
     }
     public override void BoosterData()
     {

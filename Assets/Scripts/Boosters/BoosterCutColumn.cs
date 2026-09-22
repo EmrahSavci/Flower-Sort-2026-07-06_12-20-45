@@ -21,7 +21,7 @@ public class BoosterCutColumn : BoosterBase, IBooster
 
     private void Start()
     {
-        boosterButton = GetComponent<UnityEngine.UI.Button>();
+       
 
         boosterButton.onClick.AddListener(UseBooster);
 
@@ -48,14 +48,42 @@ public class BoosterCutColumn : BoosterBase, IBooster
        
         
     }
+    public void CloseCutBooster()
+    {
+        if (infoPanel != null)
+            infoPanel.SetActive(false);
 
+        FlowerClickMoveController.Instance.isCutActive = false;
+    }
     public void GetBoosterData()
     {
+
+        CloseCutBooster();
         if (infoPanel != null)
             infoPanel.SetActive(false);
         boosterCount--;
 
         PlayerPrefs.SetInt(boosterDataKey, boosterCount);
         base.BoosterData();
+    }
+  
+    public void ActiveCutBooster()
+    {
+        base.BoosterData();
+
+        if(FlowerClickMoveController.Instance.isHaveEmptyColumn && boosterCount > 0)
+        {
+            isClickableButton = true;
+            if (buttonImage != null) buttonImage.sprite = activeSprite;
+            if (boosterCountTextArea != null) boosterCountTextArea.SetActive(true);
+        }
+        else
+        {
+            isClickableButton = false;
+            if (buttonImage != null) buttonImage.sprite = closeSprite;
+            if (boosterCountTextArea != null) boosterCountTextArea.SetActive(false);
+            if (boosterMoneyarea != null) boosterMoneyarea.SetActive(false);
+            if (boosterOpenLevelArea != null) boosterOpenLevelArea.SetActive(false);
+        }
     }
 }

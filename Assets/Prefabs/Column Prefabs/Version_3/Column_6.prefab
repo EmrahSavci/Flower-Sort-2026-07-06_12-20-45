@@ -539,7 +539,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -21, y: -1.250061}
+  m_AnchoredPosition: {x: 10.6, y: 14.2}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &4108746721511790674
@@ -724,7 +724,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 5, y: 188}
+  m_AnchoredPosition: {x: 5, y: 293}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &5112496530097851910
@@ -953,7 +953,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.67002, y: 328.94998}
+  m_AnchoredPosition: {x: 8, y: 338}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &7390294758981089884
@@ -1259,12 +1259,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FlowerColumn
   flowerContainer: {fileID: 3103335810707332903}
   slotsBottomToTop:
-  - {fileID: 2006848887246974801}
-  - {fileID: 8407735399510635377}
   - {fileID: 4845426546740361759}
   - {fileID: 4551161139319902096}
   - {fileID: 3555152333458298831}
   - {fileID: 2756189752414808895}
+  - {fileID: 8407735399510635377}
+  - {fileID: 2006848887246974801}
   movePoint: {fileID: 6175724049620561801}
   cupEnterPoint: {fileID: 5859149160218704026}
   cupInsidePoint: {fileID: 5295597767360193665}
@@ -1281,7 +1281,10 @@ MonoBehaviour:
   cupImage: {fileID: 4809705711592016106}
   cupFrontImage: {fileID: 9159769196206484960}
   cupBackImage: {fileID: 2847193232975787247}
-  cupFlowerImage: {fileID: 1721506914820436123}
+  cupFlowerImage:
+  - {fileID: 1721506914820436123}
+  - {fileID: 9000131179779781749}
+  - {fileID: 5897537306835024490}
   Flowers: []
   firsFlowerCount: 0
   isEmptyColumn: 0
