@@ -26,6 +26,7 @@ public class LevelLoader : MonoBehaviour
     [SerializeField] private bool loadOnStart = true;
     public int CurrentLevelIndex { get; private set; }
     public event Action LevelCompleted;
+    public event Action LevelFailed;
     private readonly HashSet<FlowerColumn> finishedColumns = new HashSet<FlowerColumn>();
     private bool completionSent;
     public bool HasLevel(int index) => levels != null && index > 0 && index <= levels.Length && levels[index - 1] != null;
@@ -105,7 +106,12 @@ public class LevelLoader : MonoBehaviour
             levelText.text = $"Level {(CurrentLevelIndex > 0 ? CurrentLevelIndex : currentLevelData.levelNumber)}";
 
         if (movesText != null)
+        {
             movesText.text = currentMoves.ToString();
+            LeanTween.cancel(movesText.gameObject);
+            movesText.transform.localScale = Vector3.one;
+        }
+            
 
         for (int i = 0; i < currentLevelData.columnCount; i++)
         {
@@ -195,6 +201,7 @@ public class LevelLoader : MonoBehaviour
         if (currentMoves <= 0)
         {
             Debug.Log("Hamle bitti.");
+            LevelFailed?.Invoke();
         }
     }
     public void AddMoved(int moveCount)

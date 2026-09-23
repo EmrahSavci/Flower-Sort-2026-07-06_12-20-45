@@ -116,12 +116,12 @@ TextureImporter:
       name: ChatGPT Image 18 Eyl 2026 21_27_49 (7)_0
       rect:
         serializedVersion: 2
-        x: 158
-        y: 43
-        width: 936
-        height: 1132
+        x: 147
+        y: 123
+        width: 963
+        height: 987
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

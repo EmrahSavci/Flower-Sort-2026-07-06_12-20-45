@@ -22,6 +22,12 @@ public static class GameData
         PlayerPrefs.SetInt(CoinKey, checked(Coin + amount));
         Save();
     }
+    public static void SpendCoins(int amount)
+    {
+        if (amount < 0) throw new ArgumentOutOfRangeException(nameof(amount));
+        PlayerPrefs.SetInt(CoinKey, Mathf.Max(0, Coin - amount));
+        Save();
+    }
     public static void SetLevel(int level)
     {
         PlayerPrefs.SetInt(LevelKey, Mathf.Max(1, level));

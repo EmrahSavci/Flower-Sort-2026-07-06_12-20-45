@@ -136,6 +136,7 @@ public class SoundManager : MonoBehaviour
         if (wrongColumnSoundClip != null)
         {
             sfxAudioSource.PlayOneShot(wrongColumnSoundClip);
+            Vibration.VibratePeek();
         }
     }
 }

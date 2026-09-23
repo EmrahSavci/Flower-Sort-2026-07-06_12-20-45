@@ -119,12 +119,12 @@ TextureImporter:
       name: ChatGPT Image 18 Eyl 2026 21_59_07 (3)_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 71
-        width: 1064
-        height: 1131
+        x: 147
+        y: 138
+        width: 963
+        height: 987
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -133,28 +133,6 @@ TextureImporter:
       bones: []
       spriteID: 7fff8229ffc779b60800000000000000
       internalID: 7752802720652263415
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ChatGPT Image 18 Eyl 2026 21_59_07 (3)_1
-      rect:
-        serializedVersion: 2
-        x: 137
-        y: 1116
-        width: 43
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 958e6baea3c5a6ca0800000000000000
-      internalID: -6022900143538902951
       vertices: []
       indices: 
       edges: []

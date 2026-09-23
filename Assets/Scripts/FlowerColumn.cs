@@ -386,6 +386,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
         if (clickedIndex != topIndex)
         {
             Debug.Log("Sadece en üstteki çiçek seçilebilir.");
+            SoundManager.Instance.PlayWrongColumnSound();
             return null;
         }
 
@@ -428,6 +429,8 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
         if (selectedGroup == null || selectedGroup.Count == 0)
             return 0;
 
+        if (IsCompleted || FreeSpace <= 0) return 0;
+
         FlowerColorId selectedColor = selectedGroup[0].colorId;
         if(selectedColor==FlowerColorId.Rainbow)
             return Mathf.Min(selectedGroup.Count, FreeSpace);
@@ -446,29 +449,15 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
 
     public bool IsFullAndSameColor(FlowerItem flowerItem)
     {
-        if (flowerItem.colorId!=cupTargetColor) 
+        if (isEmptyColumn || IsCompleted || Flowers.Count == 0 || Flowers.Count != Capacity)
             return false;
 
-        if (isEmptyColumn) 
-            return false;
-
-        if (IsCompleted)
-            return false;
-
-        if (Flowers.Count != Capacity)
-            return false;
-
-        if (Flowers.Count == 0)
-            return false;
-
-        FlowerColorId color = Flowers[0].colorId;
-
-        for (int i = 1; i < Flowers.Count; i++)
+        // Rainbow is a wildcard; every ordinary flower must match this pot's target.
+        foreach (FlowerItem flower in Flowers)
         {
-            if (Flowers[i].colorId != color)
+            if (flower.colorId != cupTargetColor && flower.colorId != FlowerColorId.Rainbow)
                 return false;
         }
-
         return true;
     }
 

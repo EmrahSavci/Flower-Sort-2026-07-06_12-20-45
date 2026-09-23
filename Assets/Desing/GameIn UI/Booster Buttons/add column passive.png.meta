@@ -122,59 +122,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ChatGPT Image 18 Eyl 2026 21_27_49 (8)_0
-      rect:
-        serializedVersion: 2
-        x: 285
-        y: 1219
-        width: 36
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b1a7641a612cd9e30800000000000000
-      internalID: 4511975804145924635
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ChatGPT Image 18 Eyl 2026 21_27_49 (8)_1
-      rect:
-        serializedVersion: 2
-        x: 424
-        y: 1222
-        width: 19
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6812a79f3b398ddf0800000000000000
-      internalID: -155211785950322298
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: ChatGPT Image 18 Eyl 2026 21_27_49 (8)_2
       rect:
         serializedVersion: 2
-        x: 159
-        y: 207
-        width: 905
-        height: 1009
+        x: 152
+        y: 140
+        width: 963
+        height: 987
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -183,28 +139,6 @@ TextureImporter:
       bones: []
       spriteID: 41fbde9af8a67b8c0800000000000000
       internalID: -3983598180122116332
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ChatGPT Image 18 Eyl 2026 21_27_49 (8)_3
-      rect:
-        serializedVersion: 2
-        x: 226
-        y: 1190
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 034f155da15a9f090800000000000000
-      internalID: -8000181728380324816
       vertices: []
       indices: 
       edges: []

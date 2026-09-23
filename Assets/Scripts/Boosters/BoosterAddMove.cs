@@ -39,7 +39,7 @@ public class BoosterAddMove : BoosterBase, IBooster
     }
     public void ControllBooster(int currentMoveCount)
     {
-        if (currentMoveCount <= (maxMoveCount - rewardMoveCount))
+        if (currentMoveCount <= 5)
 
         {
             isClickableButton = true;

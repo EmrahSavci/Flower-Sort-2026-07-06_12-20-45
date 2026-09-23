@@ -272,6 +272,7 @@ public class FlowerClickMoveController : MonoBehaviour
         if (targetColumn == cutSourceColumn)
         {
             Debug.Log("Aynı column hedef seçilemez.");
+            SoundManager.Instance.PlayWrongColumnSound();
             return;
         }
 
@@ -281,7 +282,7 @@ public class FlowerClickMoveController : MonoBehaviour
         {
             Debug.Log("Makas ile kesilen grup sadece boş column'a taşınabilir.");
 
-            // SoundManager.Instance.PlayWrongColumnSound();
+             SoundManager.Instance.PlayWrongColumnSound();
 
             return;
         }
@@ -291,7 +292,7 @@ public class FlowerClickMoveController : MonoBehaviour
         if (!targetColumn.isEmptyColumn)
         {
             Debug.Log("Bu column Cut Booster hedefi değil.");
-
+            SoundManager.Instance.PlayWrongColumnSound();
             return;
         }
 
@@ -303,7 +304,7 @@ public class FlowerClickMoveController : MonoBehaviour
                 $"Boş yer yetersiz. Gerekli: {cutSelectedGroup.Count}, " +
                 $"Mevcut: {targetColumn.FreeSpace}"
             );
-
+            SoundManager.Instance.PlayWrongColumnSound();
             return;
         }
 
@@ -456,6 +457,7 @@ public class FlowerClickMoveController : MonoBehaviour
         if (moveCount <= 0)
         {
             Debug.Log("Bu column'a çiçek taşınamaz.");
+            SoundManager.Instance.PlayWrongColumnSound();
             ClearSelection();
             return;
         }
@@ -574,7 +576,7 @@ public class FlowerClickMoveController : MonoBehaviour
             StartCoroutine(MoveCompletedFlowerIntoCupRoutine(
                 flower,
                 column,
-                () => {  completedCount++; }
+                () => {  completedCount++; Vibration.VibratePop(); SoundManager.Instance.PlayFlowerCollectSound(); }
             ));
 
             yield return new WaitForSeconds(completeDelayBetweenFlowers);
@@ -711,7 +713,7 @@ public class FlowerClickMoveController : MonoBehaviour
         flower.Rect.position = finalWorldPosition;
 
         flower.CanvasGroup.blocksRaycasts = true;
-
+        flower.SetSelected(false);
         onComplete?.Invoke();
         Vibration.VibratePop();
     }

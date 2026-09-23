@@ -1,4 +1,5 @@
 using Cysharp.Threading.Tasks;
+using System;
 using System.Collections;
 using System.Threading.Tasks;
 using TMPro;
@@ -12,17 +13,35 @@ public class LevelFlow : MonoBehaviour
     [SerializeField] private GameObject gameIn;
     [SerializeField] private GameObject[] legacyMenu;
     [SerializeField] private GameObject completePanel;
+    [SerializeField] private GameObject failedPanel;
     [SerializeField] private GameObject confettiRoot;
     [SerializeField] private CanvasGroup gameInput;
 
     [SerializeField] private CanvasGroup loadingPanel;
     [SerializeField] private TextMeshProUGUI menuCoinText;
+    [SerializeField] private TextMeshProUGUI gameInCoinText;
     [SerializeField] private TextMeshProUGUI menuLevelText;
     [SerializeField] private TextMeshProUGUI rewardText;
+    [SerializeField] private CoinEarnAnimation coinEarnAnimation;
+    [SerializeField] private RectTransform coinAnimationStartPos;
     [SerializeField] private Button nextButton;
     [SerializeField] private settings settingsPanel;
     [SerializeField] private BoosterBuyPanel boosterPanel;
     [SerializeField] private float confettiDelay = 2f;
+    [Header("Ads")]
+    [SerializeField] private AdMobController adController;
+    [SerializeField] private AdMobBanner bannerAds;
+    [SerializeField] private AdMobInterstitial interstitialAds;
+    [SerializeField] private AdMobRewarded rewardedAds;
+    [SerializeField] private Button doubleRewardButton;
+    [SerializeField] private TextMeshProUGUI doubleRewardLabel;
+    [SerializeField] private int levelRewardCoins = 100;
+
+    [SerializeField] private int rewardCoin;
+    private sealed class RewardClaim { public int amount; public bool claimed; public bool pending; }
+    private RewardClaim rewardClaim;
+    private bool startingLevel;
+    private int startRequest;
     private bool running;
     private bool isLoading;
     private bool completed;
@@ -30,23 +49,33 @@ public class LevelFlow : MonoBehaviour
     private void OnEnable()
     {
         loader.LevelCompleted += OnLevelCompleted;
+        loader.LevelFailed += OnLevelFailed;
         GameData.Changed += RefreshMenu;
+        if (rewardedAds != null) rewardedAds.AvailabilityChanged += RefreshRewardButton;
+        if (doubleRewardButton != null) doubleRewardButton.onClick.AddListener(WatchAdForDoubleReward);
     }
+
+   
     private void OnDisable()
     {
         loader.LevelCompleted -= OnLevelCompleted;
+        loader.LevelFailed -= OnLevelFailed;
         GameData.Changed -= RefreshMenu;
+        if (rewardedAds != null) rewardedAds.AvailabilityChanged -= RefreshRewardButton;
+        if (doubleRewardButton != null) doubleRewardButton.onClick.RemoveListener(WatchAdForDoubleReward);
     }
     private void Start() { ShowMenu(); }
     public void RefreshMenu()
     {
         menuCoinText.text = GameData.Coin.ToString();
+        if (gameInCoinText != null) gameInCoinText.text = GameData.Coin.ToString();
         menuLevelText.text = "Level " + GameData.LevelIndex;
     }
     private void ClearOverlays()
     {
         if (celebration != null) { StopCoroutine(celebration); celebration = null; }
         completePanel.SetActive(false);
+        failedPanel.SetActive(false);
         foreach (var p in confettiRoot.GetComponentsInChildren<ParticleSystem>(true))
             p.Stop(false, ParticleSystemStopBehavior.StopEmittingAndClear);
         confettiRoot.SetActive(false);
@@ -55,6 +84,10 @@ public class LevelFlow : MonoBehaviour
     }
     public void ShowMenu()
     {
+        if (adController != null && adController.FullScreenBusy) return;
+        startRequest++;
+        startingLevel = false;
+        if (bannerAds != null) bannerAds.Hide();
         running = false;
         ClearOverlays();
         if (FlowerClickMoveController.Instance != null) FlowerClickMoveController.Instance.ResetForLevel();
@@ -64,9 +97,15 @@ public class LevelFlow : MonoBehaviour
         RefreshMenu();
     }
     public async void PlaySavedLevel()
-    {   isLoading = false;
+    {
+        if (startingLevel || running || (adController != null && adController.FullScreenBusy) || !loader.HasLevel(GameData.LevelIndex)) return;
+        startingLevel = true;
+        int request = ++startRequest;
+        isLoading = false;
         ShowLoadingPanel();
         await UniTask.WaitWhile(() => !isLoading);
+        if (this == null || request != startRequest) return;
+        startingLevel = false;
         if (running || !loader.HasLevel(GameData.LevelIndex)) return;
         ClearOverlays();
         mainMenu.SetActive(false);
@@ -75,9 +114,12 @@ public class LevelFlow : MonoBehaviour
         gameInput.interactable = true;
         gameInput.blocksRaycasts = true;
         completed = false;
+        rewardClaim = null;
+        RefreshRewardButton();
         running = loader.LoadLevel(GameData.LevelIndex);
         foreach(var booster in gameIn.GetComponentsInChildren<BoosterBase>(true)) booster.BoosterData();
         if (!running) ShowMenu();
+        else if (bannerAds != null) bannerAds.Show();
         
     }
     void ShowLoadingPanel()
@@ -98,17 +140,31 @@ public class LevelFlow : MonoBehaviour
         });
          
     }
-    private void OnLevelCompleted()
+    public async void OnLevelCompleted()
     {
         if (!running || completed) return;
         completed = true;
         gameInput.interactable = false;
         gameInput.blocksRaycasts = false;
-        GameData.AddCoins(100);
-        rewardText.text = "100";
-        nextButton.interactable = loader.HasLevel(loader.CurrentLevelIndex + 1);
+        rewardClaim = new RewardClaim { amount = Mathf.Max(0, levelRewardCoins) };
+       
+        rewardText.text = rewardClaim.amount.ToString();
+        
         celebration = StartCoroutine(Celebrate());
+        
     }
+    private void OnLevelFailed()
+    {
+        if (!running || completed) return;
+        completed = true;
+        gameInput.interactable = false;
+        gameInput.blocksRaycasts = false;
+        failedPanel.transform.SetAsLastSibling();
+        failedPanel.SetActive(true);
+
+        SoundManager.Instance.PlayLoseSound();
+    }
+
     private IEnumerator Celebrate()
     {
         confettiRoot.SetActive(true);
@@ -120,21 +176,80 @@ public class LevelFlow : MonoBehaviour
         }
         if (SoundManager.Instance != null) SoundManager.Instance.PlayWinSound();
         yield return new WaitForSecondsRealtime(confettiDelay);
-        completePanel.transform.SetAsLastSibling();
+        bool adClosed = false;
+        if (interstitialAds != null && interstitialAds.TryShow(() => adClosed = true))
+            yield return new WaitUntil(() => adClosed);
+        if (!running || !completed) yield break;
+       // completePanel.transform.SetAsLastSibling();
         completePanel.SetActive(true);
+        RefreshRewardButton();
         celebration = null;
+        
+        coinEarnAnimation.Play(
+            rewardCoin,
+            coinAnimationStartPos,
+            () =>
+            {
+                GameData.AddCoins(rewardClaim.amount);
+
+            }
+        );
+       
+        RefreshRewardButton();
+        nextButton.interactable = loader.HasLevel(loader.CurrentLevelIndex + 1);
     }
     public void NextLevel()
     {
-        if (!completed || !completePanel.activeSelf || !loader.HasLevel(loader.CurrentLevelIndex + 1)) return;
+        if (startingLevel || (adController != null && adController.FullScreenBusy) || !completed || !completePanel.activeSelf || !loader.HasLevel(loader.CurrentLevelIndex + 1)) return;
         GameData.SetLevel(loader.CurrentLevelIndex + 1);
         running = false;
         PlaySavedLevel();
     }
     public void ReplayLevel()
     {
-        if (!completed || !completePanel.activeSelf) return;
+        if (startingLevel || (adController != null && adController.FullScreenBusy) || !completed || !completePanel.activeSelf) return;
         running = false;
         PlaySavedLevel();
+    }
+    private void RefreshRewardButton()
+    {
+        bool ready = rewardedAds != null && rewardedAds.IsReady;
+        bool available = completed && rewardClaim != null && !rewardClaim.claimed && !rewardClaim.pending;
+        if (doubleRewardButton != null) doubleRewardButton.interactable = available && ready;
+        if (doubleRewardLabel != null)
+            doubleRewardLabel.text = rewardClaim != null && rewardClaim.claimed ? "Reward Claimed" :
+                (rewardClaim != null && rewardClaim.pending ? "Please Wait" :
+                (ready ? "Get +" + (rewardClaim != null ? rewardClaim.amount : levelRewardCoins) + " Coins" : "Ad Unavailable"));
+    }
+    public void WatchAdForDoubleReward()
+    {
+        if (!completed || !completePanel.activeInHierarchy || rewardClaim == null || rewardClaim.claimed || rewardClaim.pending || rewardedAds == null || !rewardedAds.IsReady) return;
+        var claim = rewardClaim;
+        claim.pending = true;
+        bool started = rewardedAds.TryShow(() =>
+        {
+            if (claim.claimed) return;
+            claim.claimed = true;
+            coinEarnAnimation.Play(
+            rewardCoin,
+            coinAnimationStartPos,
+            () =>
+            {
+                GameData.AddCoins(rewardClaim.amount);
+               
+            }
+        );
+            if (this != null && ReferenceEquals(rewardClaim, claim))
+            {
+                rewardText.text = (claim.amount * 2).ToString();
+                RefreshRewardButton();
+            }
+        }, () =>
+        {
+            claim.pending = false;
+            if (this != null) RefreshRewardButton();
+        });
+        if (!started) claim.pending = false;
+        RefreshRewardButton();
     }
 }

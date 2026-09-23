@@ -6,7 +6,10 @@ public class BoosterAddColumn : BoosterBase,IBooster
     [SerializeField] private BoosterCutColumn cutBooster;
     public void UseBooster()
     {
-        if(boosterCount<=0 || !isClickableButton || LevelLoader.Instance == null || !LevelLoader.Instance.CanAddExtraColumn) return;
+        if (OpenPurchaseIfEmpty() || !isClickableButton)
+            return;
+
+        if (boosterCount<=0 || !isClickableButton || LevelLoader.Instance == null || !LevelLoader.Instance.CanAddExtraColumn) return;
 
         
         boosterCount--;
