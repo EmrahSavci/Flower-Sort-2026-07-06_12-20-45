@@ -39,6 +39,8 @@ public class BoosterAddMove : BoosterBase, IBooster
     }
     public void ControllBooster(int currentMoveCount)
     {
+        if (boosterOpenLevelIndex > GameData.LevelIndex) return;
+
         if (currentMoveCount <= 5)
 
         {

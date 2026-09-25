@@ -656,7 +656,7 @@ public class FlowerClickMoveController : MonoBehaviour
         Vector3 startScale = rect.localScale;
 
         LeanTween.scale(rect.gameObject, Vector3.zero, duration)
-            .setEaseInBack()
+            
             .setOnComplete(() =>
             {
                 completed = true;

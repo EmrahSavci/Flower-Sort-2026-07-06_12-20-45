@@ -70,9 +70,10 @@ public class BoosterCutColumn : BoosterBase, IBooster
     public void ActiveCutBooster()
     {
         base.BoosterData();
+
         if (boosterOpenLevelIndex > GameData.LevelIndex) return;
 
-        if (FlowerClickMoveController.Instance.isHaveEmptyColumn && boosterCount > 0)
+            if (FlowerClickMoveController.Instance.isHaveEmptyColumn && boosterCount > 0)
         {
             isClickableButton = true;
             if (buttonImage != null) buttonImage.sprite = activeSprite;

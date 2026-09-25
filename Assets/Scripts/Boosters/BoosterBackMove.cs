@@ -14,8 +14,14 @@ public class BoosterBackMove : BoosterBase,IBooster
         boosterCount--;
         PlayerPrefs.SetInt(boosterDataKey, boosterCount);
         FlowerClickMoveController.Instance.BackMoveFlower();
-
+      
         GetData();
+
+        buttonImage.sprite = closeSprite;
+        isPurchased = false;
+        if (boosterCountTextArea != null) boosterCountTextArea.SetActive(false);
+        if (boosterMoneyarea != null) boosterMoneyarea.SetActive(false);
+        if (boosterOpenLevelArea != null) boosterOpenLevelArea.SetActive(false);
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -39,10 +45,16 @@ public class BoosterBackMove : BoosterBase,IBooster
         }
             
         else if (boosterCount <= 0 || !isClickable)
+        {
             buttonImage.sprite = passiveSprite;
+            isPurchased = true;
+            if (boosterMoneyarea != null) boosterMoneyarea.SetActive(true);
+        }
+           
         else if (boosterCount >= 1 && isClickable)
         {
             buttonImage.sprite = activeSprite;
+            isPurchased = false;
             if (boosterCountTextArea != null) boosterCountTextArea.SetActive(true);
         }
            

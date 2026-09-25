@@ -4,6 +4,7 @@ using System.Drawing;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+using Color = UnityEngine.Color;
 
 public class FlowerColumn : MonoBehaviour, IPointerClickHandler
 {
@@ -11,7 +12,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
    
     [Header("Çiçeklerin durduğu parent")]
     [SerializeField] private RectTransform flowerContainer;
-
+    [SerializeField] private Image flowerIvyImage;
     [Header("Slot noktaları alttan üste doğru sıralı olmalı")]
     [SerializeField] private RectTransform[] slotsBottomToTop;
 
@@ -519,6 +520,11 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
         }
         SoundManager.Instance.PlayColumnCompleteSound();
         Vibration.VibratePeek();
+        LeanTween.value(flowerIvyImage.gameObject, 1f, 0f, 0.5f).setOnUpdate((float val) =>
+        {
+            flowerIvyImage.color = new Color(1f, 1f, 1f, val);
+        });
+        
     }
 
     public void Arrange(bool animated)

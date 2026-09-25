@@ -65,6 +65,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlowerColumn
   flowerContainer: {fileID: 8151550829388375642}
+  flowerIvyImage: {fileID: 274124823216689059}
   slotsBottomToTop:
   - {fileID: 6509198625853959361}
   - {fileID: 8873910183176531127}
