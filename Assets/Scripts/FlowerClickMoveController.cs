@@ -35,6 +35,7 @@ public class FlowerClickMoveController : MonoBehaviour
     private List<FlowerItem> selectedGroup;
    
     private bool isAnimating;
+    public bool IsAnimating => isAnimating;
 
 
     [Header("Flower Sprite Database")]
@@ -47,7 +48,7 @@ public class FlowerClickMoveController : MonoBehaviour
     [Header("Boosters Buttons")]
 
     [Header("Back Goto")]
-    [SerializeField] private BoosterBackMove backMoveButton;
+    public BoosterBackMove backMoveButton;
 
     [SerializeField] private List<FlowerItem> selectedItems;
     [SerializeField] private FlowerColumn previousColumn;
@@ -437,7 +438,8 @@ public class FlowerClickMoveController : MonoBehaviour
         // boş yardımcı sarmaşık olduğu için
         // completion kontrolüne gerek yok.
 
-
+        if (backMoveButton != null)
+            backMoveButton.Clickable(false);
         isAnimating = false;
     }
     #endregion

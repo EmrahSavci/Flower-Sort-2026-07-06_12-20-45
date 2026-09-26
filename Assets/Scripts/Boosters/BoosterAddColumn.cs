@@ -47,7 +47,11 @@ public class BoosterAddColumn : BoosterBase,IBooster
         if (!hasSpace)
         {
             isClickableButton = false;
-            if (buttonImage != null) buttonImage.sprite = passiveSprite;
+            if (buttonImage != null) buttonImage.sprite = closeSprite;
+            if (boosterCountTextArea != null) boosterCountTextArea.SetActive(false);
+            if (boosterMoneyarea != null) boosterMoneyarea.SetActive(false);
+            if (boosterOpenLevelArea != null) boosterOpenLevelArea.SetActive(false);
+
         }
     }
 }

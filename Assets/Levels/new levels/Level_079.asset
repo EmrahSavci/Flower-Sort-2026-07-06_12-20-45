@@ -24,6 +24,7 @@ MonoBehaviour:
     isEmptyColumn: 0
     targetCupColor: 5
     hiddenFlowerTargetColor: 5
+    hiddenFlowerColorsBottomToTop: 
     flowersBottomToTop: 05000000050000000500000005000000070000000900000009000000
   - rowIndex: 0
     columnIndex: 1
@@ -31,13 +32,15 @@ MonoBehaviour:
     isEmptyColumn: 0
     targetCupColor: 9
     hiddenFlowerTargetColor: 9
-    flowersBottomToTop: 07000000070000000700000008000000090000000100000007000000
+    hiddenFlowerColorsBottomToTop: 07000000070000000700000008000000090000000c0000000c000000
+    flowersBottomToTop: 0a0000000a0000000a0000000a0000000a0000000100000007000000
   - rowIndex: 0
     columnIndex: 2
     hasCup: 1
     isEmptyColumn: 0
     targetCupColor: 1
     hiddenFlowerTargetColor: 7
+    hiddenFlowerColorsBottomToTop: 0c0000000c0000000c000000070000000c0000000c0000000c000000
     flowersBottomToTop: 0100000001000000010000000a000000050000000100000009000000
   - rowIndex: 0
     columnIndex: 3
@@ -45,6 +48,7 @@ MonoBehaviour:
     isEmptyColumn: 0
     targetCupColor: 8
     hiddenFlowerTargetColor: 8
+    hiddenFlowerColorsBottomToTop: 0c0000000c000000080000000c0000000c0000000c0000000c000000
     flowersBottomToTop: 08000000080000000a00000003000000030000000800000009000000
   - rowIndex: 0
     columnIndex: 4
@@ -52,13 +56,15 @@ MonoBehaviour:
     isEmptyColumn: 0
     targetCupColor: 7
     hiddenFlowerTargetColor: 7
-    flowersBottomToTop: 01000000010000000500000003000000030000000900000008000000
+    hiddenFlowerColorsBottomToTop: 01000000010000000500000003000000030000000c0000000c000000
+    flowersBottomToTop: 0a0000000a0000000a0000000a0000000a0000000900000008000000
   - rowIndex: 0
     columnIndex: 5
     hasCup: 1
     isEmptyColumn: 0
     targetCupColor: 3
     hiddenFlowerTargetColor: 7
+    hiddenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c000000070000000c000000
     flowersBottomToTop: 03000000030000000300000008000000050000000a00000009000000
   - rowIndex: 0
     columnIndex: 6
@@ -66,4 +72,5 @@ MonoBehaviour:
     isEmptyColumn: 1
     targetCupColor: 12
     hiddenFlowerTargetColor: 12
+    hiddenFlowerColorsBottomToTop: 
     flowersBottomToTop: 

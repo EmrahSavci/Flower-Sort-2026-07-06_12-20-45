@@ -7,6 +7,8 @@ public class LevelLoader : MonoBehaviour
 {
     public static LevelLoader Instance { get; private set; }
     [Header("Oynatılacak Level")]
+    [SerializeField] private bool isTestLevel;
+    [SerializeField] private int testLevelIndex = 0;
     [SerializeField] private LevelData currentLevelData;
 
     [Header("Sahnedeki hazır columnlar")]
@@ -29,12 +31,23 @@ public class LevelLoader : MonoBehaviour
     public event Action LevelFailed;
     private readonly HashSet<FlowerColumn> finishedColumns = new HashSet<FlowerColumn>();
     private bool completionSent;
+    public System.Collections.Generic.IReadOnlyList<FlowerColumn> ActiveColumns => sceneColumns;
+    public void LoadTutorial(LevelData data) { CurrentLevelIndex = 0; currentLevelData = data; LoadCurrentLevel(); if (levelText != null) levelText.text = "Tutorial"; }
     public bool HasLevel(int index) => levels != null && index > 0 && index <= levels.Length && levels[index - 1] != null;
     public bool LoadLevel(int index)
     {
         if (!HasLevel(index)) return false;
-        CurrentLevelIndex = index;
-        currentLevelData = levels[index - 1];
+        if(isTestLevel)
+        {   GameData.SetLevel(testLevelIndex);
+            CurrentLevelIndex = testLevelIndex;
+            currentLevelData = levels[testLevelIndex - 1];
+        }
+        else
+        {
+            CurrentLevelIndex = index;
+            currentLevelData = levels[index - 1];
+        }
+        
         LoadCurrentLevel();
         return true;
     }
@@ -138,7 +151,7 @@ public class LevelLoader : MonoBehaviour
 
         Debug.Log($"Level yüklendi: {(CurrentLevelIndex > 0 ? CurrentLevelIndex : currentLevelData.levelNumber)}");
     }
-    public const int MaxColumnCount = 7;
+    public const int MaxColumnCount = 8;
     public bool CanAddExtraColumn => currentLevelData != null && sceneColumns.Count < MaxColumnCount;
 
     public void AddExtraColumn()

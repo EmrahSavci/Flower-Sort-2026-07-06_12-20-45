@@ -9,6 +9,7 @@ using UnityEngine.UI;
 public class LevelFlow : MonoBehaviour
 {
     [SerializeField] private LevelLoader loader;
+    [SerializeField] private FirstGameTutorial firstGameTutorial;
     [SerializeField] private GameObject mainMenu;
     [SerializeField] private GameObject gameIn;
     [SerializeField] private GameObject[] legacyMenu;
@@ -64,7 +65,7 @@ public class LevelFlow : MonoBehaviour
         if (rewardedAds != null) rewardedAds.AvailabilityChanged -= RefreshRewardButton;
         if (doubleRewardButton != null) doubleRewardButton.onClick.RemoveListener(WatchAdForDoubleReward);
     }
-    private void Start() { ShowMenu(); }
+    private void Start() { ShowMenu(); if (firstGameTutorial != null && firstGameTutorial.ShouldStart) PlaySavedLevel(); }
     public void RefreshMenu()
     {
         menuCoinText.text = GameData.Coin.ToString();
@@ -85,6 +86,7 @@ public class LevelFlow : MonoBehaviour
     public void ShowMenu()
     {
         if (adController != null && adController.FullScreenBusy) return;
+        if (firstGameTutorial != null) firstGameTutorial.Cancel();
         startRequest++;
         startingLevel = false;
         if (bannerAds != null) bannerAds.Hide();
@@ -116,11 +118,18 @@ public class LevelFlow : MonoBehaviour
         completed = false;
         rewardClaim = null;
         RefreshRewardButton();
-        running = loader.LoadLevel(GameData.LevelIndex);
+        bool tutorial = firstGameTutorial != null && firstGameTutorial.ShouldStart;
+        if (tutorial) { running = true; firstGameTutorial.Begin(loader, this); }
+        else running = loader.LoadLevel(GameData.LevelIndex);
         foreach(var booster in gameIn.GetComponentsInChildren<BoosterBase>(true)) booster.BoosterData();
         if (!running) ShowMenu();
-        else if (bannerAds != null) bannerAds.Show();
+        else if (!tutorial && bannerAds != null) bannerAds.Show();
         
+    }
+    public void FinishTutorial()
+    {
+        running = false;
+        PlaySavedLevel();
     }
     void ShowLoadingPanel()
     {
@@ -142,6 +151,7 @@ public class LevelFlow : MonoBehaviour
     }
     public async void OnLevelCompleted()
     {
+        if (firstGameTutorial != null && firstGameTutorial.IsActive) return;
         if (!running || completed) return;
         completed = true;
         gameInput.interactable = false;

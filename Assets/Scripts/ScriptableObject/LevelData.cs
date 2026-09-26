@@ -23,6 +23,18 @@ public class ColumnData
 
     public FlowerColorId targetCupColor;
     public FlowerColorId hiddenFlowerTargetColor;
+    [Tooltip("Per-slot hidden colors, bottom to top. Empty/missing entries use hiddenFlowerTargetColor for older levels.")]
+    public List<FlowerColorId> hiddenFlowerColorsBottomToTop = new List<FlowerColorId>();
+
+    public FlowerColorId GetHiddenFlowerColor(int slot)
+    {
+        if (hiddenFlowerColorsBottomToTop != null && slot >= 0 && slot < hiddenFlowerColorsBottomToTop.Count)
+        {
+            var color = hiddenFlowerColorsBottomToTop[slot];
+            if (color >= FlowerColorId.Blue && color <= FlowerColorId.Black) return color;
+        }
+        return hiddenFlowerTargetColor;
+    }
     [Tooltip("Alttan üste doğru sıralı renkler")]
     public List<FlowerColorId> flowersBottomToTop = new List<FlowerColorId>();
 }

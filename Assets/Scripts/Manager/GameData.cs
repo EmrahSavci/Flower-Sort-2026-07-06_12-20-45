@@ -8,8 +8,11 @@ public static class GameData
     public const string SoundKey = "Settings.SoundEnabled";
     public const string MusicKey = "Settings.MusicEnabled";
     public const string VibrationKey = "Settings.VibrationEnabled";
+    public const string TutorialCompletedKey = "Tutorial.FirstGame.Completed";
+    public static bool TutorialCompleted => PlayerPrefs.GetInt(TutorialCompletedKey, 0) == 1;
+    public static void CompleteTutorial() { PlayerPrefs.SetInt(TutorialCompletedKey, 1); PlayerPrefs.Save(); }
     public static event Action Changed;
-    public static int Coin => Mathf.Max(0, PlayerPrefs.GetInt(CoinKey, 0));
+    public static int Coin => Mathf.Max(0, PlayerPrefs.GetInt(CoinKey, 200));
     public static int LevelIndex => Mathf.Max(1, PlayerPrefs.GetInt(LevelKey, 1));
     public static bool SoundEnabled => GetSetting(SoundKey);
     public static bool MusicEnabled => GetSetting(MusicKey);

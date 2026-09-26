@@ -64,6 +64,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
     [SerializeField] private float mixDelay = 0.1f;
 
     private bool isMixing;
+    private FlowerSpriteDatabase loadedSpriteDatabase;
     public Vector3 MovePointWorldPosition
     {
         get
@@ -124,6 +125,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
     CupSpriteDataBase cupSpriteDataBase)
     {
         ClearColumn();
+        loadedSpriteDatabase = spriteDatabase;
 
         gameObject.SetActive(true);
 
@@ -140,7 +142,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
             flower.name = $"Flower_{colorId}_{i}";
             flower.colorId = colorId;
             flower.currentColumn = this;
-            flower.hiddenColorId = hiddenColorId;
+            flower.hiddenColorId = columnData.GetHiddenFlowerColor(i);
             Image image = flower.GetComponent<Image>();
 
             if (image != null && spriteDatabase != null)
@@ -315,7 +317,11 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
             Flowers[i].CanvasGroup.blocksRaycasts = true;
         }
 
+        var revealedTop = GetTopFlower();
+        if (revealedTop != null && revealedTop.colorId == FlowerColorId.Gray)
+            TryChangeTopGrayFlowerColor(revealedTop.hiddenColorId, loadedSpriteDatabase);
         isMixing = false;
+        FlowerClickMoveController.Instance.backMoveButton.Clickable(false);
     }
     private IEnumerator MoveMixedFlowerCurve(
     FlowerItem flower,
