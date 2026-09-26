@@ -171,8 +171,11 @@ public class FlowerClickMoveController : MonoBehaviour
         previousColumn = selectedSourceColumn;
         foreach (FlowerItem flower in selectedGroup)
         {
-            flower.SetSelected(true);
-            selectedItems.Add(flower);
+            if(selectedItems.Count<LevelLoader.Instance.currentMoves)
+            {
+                flower.SetSelected(true);
+                selectedItems.Add(flower);
+            }
         }
         SoundManager.Instance.PlayFlowerSelectSound();
         Vibration.VibratePop();
@@ -603,6 +606,7 @@ public class FlowerClickMoveController : MonoBehaviour
 
         flower.Rect.SetParent(dragLayer, true);
         flower.Rect.SetAsLastSibling();
+        flower.GetComponent<FlowerMotionTrail>()?.BeginTrail(dragLayer);
 
         Vector2 exitLocal = WorldToDragLayerLocal(column.MovePointWorldPosition);
         Vector2 cupEnterLocal = WorldToDragLayerLocal(column.CupEnterWorldPosition);
@@ -632,6 +636,7 @@ public class FlowerClickMoveController : MonoBehaviour
             LeanTweenType.easeInSine
         );
 
+        flower.GetComponent<FlowerMotionTrail>()?.EndTrail();
         flower.Rect.SetParent(column.CupInsideContainer, true);
         flower.Rect.position = column.CupInsideWorldPosition;
 
@@ -682,6 +687,7 @@ public class FlowerClickMoveController : MonoBehaviour
 
         flower.Rect.SetParent(dragLayer, true);
         flower.Rect.SetAsLastSibling();
+        flower.GetComponent<FlowerMotionTrail>()?.BeginTrail(dragLayer);
 
         Vector2 sourceExitLocal = WorldToDragLayerLocal(sourceExitWorldPosition);
         Vector2 targetEntryLocal = WorldToDragLayerLocal(targetEntryWorldPosition);
@@ -711,6 +717,7 @@ public class FlowerClickMoveController : MonoBehaviour
             LeanTweenType.easeInOutSine
         );
 
+        flower.GetComponent<FlowerMotionTrail>()?.EndTrail();
         targetColumn.AttachFlowerWithoutArrange(flower);
         flower.Rect.position = finalWorldPosition;
 
@@ -798,6 +805,8 @@ public class FlowerClickMoveController : MonoBehaviour
     float duration,
     float sideOffset)
     {
+        var motionTrail = rect.GetComponent<FlowerMotionTrail>();
+        motionTrail?.BeginTrail((RectTransform)rect.parent);
         bool completed = false;
 
         Vector2 startPosition = rect.anchoredPosition;
@@ -827,6 +836,7 @@ public class FlowerClickMoveController : MonoBehaviour
             });
 
         yield return new WaitUntil(() => completed);
+        motionTrail?.EndTrail();
     }
     private Vector2 WorldToDragLayerLocal(Vector3 worldPosition)
     {

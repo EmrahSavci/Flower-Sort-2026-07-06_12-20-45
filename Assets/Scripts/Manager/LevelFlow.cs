@@ -217,7 +217,7 @@ public class LevelFlow : MonoBehaviour
     }
     public void ReplayLevel()
     {
-        if (startingLevel || (adController != null && adController.FullScreenBusy) || !completed || !completePanel.activeSelf) return;
+        
         running = false;
         PlaySavedLevel();
     }

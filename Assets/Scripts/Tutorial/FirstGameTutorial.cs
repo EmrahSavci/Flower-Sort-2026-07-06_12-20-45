@@ -38,7 +38,7 @@ public sealed class FirstGameTutorial : MonoBehaviour
         Cancel(); loader = levelLoader; flow = levelFlow;
         IsActive = true; step = 0; choosingTarget = waiting = false;
         loader.LoadTutorial(tutorialLevel);
-        overlay.SetActive(true); overlay.transform.SetAsLastSibling();
+        overlay.SetActive(true); //overlay.transform.SetAsLastSibling();
         SetPrompt();
     }
     public void Cancel()

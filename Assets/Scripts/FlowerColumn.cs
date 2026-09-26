@@ -390,6 +390,8 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
 
         int topIndex = Flowers.Count - 1;
 
+        
+
         if (clickedIndex != topIndex)
         {
             Debug.Log("Sadece en üstteki çiçek seçilebilir.");

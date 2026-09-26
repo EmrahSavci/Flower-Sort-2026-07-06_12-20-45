@@ -1,5 +1,7 @@
+using Cysharp.Threading.Tasks;
 using System;
 using System.Collections.Generic;
+using System.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -66,7 +68,7 @@ public class LevelLoader : MonoBehaviour
         completionSent = true;
         LevelCompleted?.Invoke();
     }
-    private int currentMoves;
+    public int currentMoves;
 
     public Action<int> OnMove;
 
@@ -199,12 +201,11 @@ public class LevelLoader : MonoBehaviour
         }
         cutBooster.ActiveCutBooster();
     }
-    public void DecreaseMove(int moveCount)
+    public async void DecreaseMove(int moveCount)
     {
         currentMoves-=moveCount;
 
-        if (movesText != null)
-            movesText.text = currentMoves.ToString();
+       
         addMoveBooster.ControllBooster(currentMoves);
 
         if (currentMoves<6)
@@ -214,8 +215,12 @@ public class LevelLoader : MonoBehaviour
         if (currentMoves <= 0)
         {
             Debug.Log("Hamle bitti.");
+            currentMoves = 0;
+            await UniTask.Delay(2000);
             LevelFailed?.Invoke();
         }
+        if (movesText != null)
+            movesText.text = currentMoves.ToString();
     }
     public void AddMoved(int moveCount)
     {

@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 3188527929517160814}
   - component: {fileID: 7841836024132386641}
   - component: {fileID: 4486440953256794025}
+  - component: {fileID: 60195371486917255}
   m_Layer: 5
   m_Name: Flower_1
   m_TagString: Untagged
@@ -107,6 +108,23 @@ MonoBehaviour:
   currentColumn: {fileID: 0}
   selectedFrame: {fileID: 3342006418136804491}
   isSelectedFlower: 0
+--- !u!114 &60195371486917255
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1451578395327281478}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4787c7660d35cdb40982f1ca40920013, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlowerMotionTrail
+  glowTexture: {fileID: 2800000, guid: 75c822b01a637d547abc69e6f1f590b4, type: 3}
+  sparkleTexture: {fileID: 2800000, guid: 42c6cbafef4b45440b6e298646aa1ec5, type: 3}
+  trailMaterial: {fileID: 2100000, guid: a3706764c40746746934f5d22917b0a1, type: 2}
+  lifetime: 0.34
+  width: 150
 --- !u!1 &3342006418136804491
 GameObject:
   m_ObjectHideFlags: 0
