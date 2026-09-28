@@ -38,10 +38,16 @@ public class LevelFlow : MonoBehaviour
     [SerializeField] private TextMeshProUGUI doubleRewardLabel;
     [SerializeField] private int levelRewardCoins = 100;
 
+    [Header("Earn Coin Panel")]
+    [SerializeField] private GameObject earnCoinPanel;
+    [SerializeField] private TextMeshProUGUI earnCoinText;
+    [SerializeField] private RectTransform rewardCoinSpawnPos; 
+    [SerializeField] private Button earnCoinButton;
+    [SerializeField] private int earnCoinAmount;
     [SerializeField] private int rewardCoin;
     private sealed class RewardClaim { public int amount; public bool claimed; public bool pending; }
     private RewardClaim rewardClaim;
-    private bool startingLevel;
+    public bool startingLevel;
     private int startRequest;
     private bool running;
     private bool isLoading;
@@ -54,6 +60,7 @@ public class LevelFlow : MonoBehaviour
         GameData.Changed += RefreshMenu;
         if (rewardedAds != null) rewardedAds.AvailabilityChanged += RefreshRewardButton;
         if (doubleRewardButton != null) doubleRewardButton.onClick.AddListener(WatchAdForDoubleReward);
+        if(earnCoinButton != null) earnCoinButton.onClick.AddListener(WacthEarnCoinReward);
     }
 
    
@@ -64,6 +71,7 @@ public class LevelFlow : MonoBehaviour
         GameData.Changed -= RefreshMenu;
         if (rewardedAds != null) rewardedAds.AvailabilityChanged -= RefreshRewardButton;
         if (doubleRewardButton != null) doubleRewardButton.onClick.RemoveListener(WatchAdForDoubleReward);
+        if (earnCoinButton != null) earnCoinButton.onClick.RemoveListener(WacthEarnCoinReward);
     }
     private void Start() { ShowMenu(); if (firstGameTutorial != null && firstGameTutorial.ShouldStart) PlaySavedLevel(); }
     public void RefreshMenu()
@@ -107,7 +115,7 @@ public class LevelFlow : MonoBehaviour
         ShowLoadingPanel();
         await UniTask.WaitWhile(() => !isLoading);
         if (this == null || request != startRequest) return;
-        startingLevel = false;
+        //startingLevel = false;
         if (running || !loader.HasLevel(GameData.LevelIndex)) return;
         ClearOverlays();
         mainMenu.SetActive(false);
@@ -219,6 +227,7 @@ public class LevelFlow : MonoBehaviour
     {
         
         running = false;
+        startingLevel = false;
         PlaySavedLevel();
     }
     private void RefreshRewardButton()
@@ -261,5 +270,32 @@ public class LevelFlow : MonoBehaviour
         });
         if (!started) claim.pending = false;
         RefreshRewardButton();
+    }
+    public void WacthEarnCoinReward()
+    {
+        if (earnCoinButton != null) earnCoinButton.interactable = false;
+        if (rewardedAds != null && rewardedAds.IsReady)
+        {
+            rewardedAds.TryShow(() =>
+            {
+                coinEarnAnimation.Play(
+            rewardCoin,
+            rewardCoinSpawnPos,
+            () =>
+            {
+                GameData.AddCoins(earnCoinAmount);
+
+            });
+
+
+            }, () =>
+            {
+                if (earnCoinButton != null) earnCoinButton.interactable = true;
+            });
+        }
+        else
+        {
+            if (earnCoinButton != null) earnCoinButton.interactable = true;
+        }
     }
 }

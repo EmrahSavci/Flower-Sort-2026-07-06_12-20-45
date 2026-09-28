@@ -34,6 +34,6 @@ MonoBehaviour:
   - colorId: 9
     sprite: {fileID: 21300000, guid: d06149ee0bb58974fad74a902ac2b5a3, type: 3}
   - colorId: 10
-    sprite: {fileID: 21300000, guid: e78dcca8a478e7c45b5aca0fed132ac6, type: 3}
+    sprite: {fileID: 21300000, guid: 729d8ff44b9cfcb4e9cf2bab814e4d5f, type: 3}
   - colorId: 11
     sprite: {fileID: 21300000, guid: 27c95f295ac0f614b9e7fd643edf4c58, type: 3}

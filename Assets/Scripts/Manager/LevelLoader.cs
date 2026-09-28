@@ -212,7 +212,7 @@ public class LevelLoader : MonoBehaviour
         {
             LeanTween.scale(movesText.gameObject, Vector3.one * 1.2f, 0.2f).setLoopPingPong().setEaseInOutSine();
         }
-        if (currentMoves <= 0)
+        if (currentMoves < 0)
         {
             Debug.Log("Hamle bitti.");
             currentMoves = 0;

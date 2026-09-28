@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -26,12 +27,15 @@ public class settings : MonoBehaviour
         }
     }
 
+    [SerializeField] private LevelFlow LevelFlow;
     [SerializeField] private CanvasGroup panelGroup;
     [SerializeField] private SoundManager soundManager;
     [SerializeField] private SwitchView sound;
     [SerializeField] private SwitchView music;
     [SerializeField] private SwitchView vibration;
     [SerializeField] private Button closeButton;
+    [SerializeField] private Button homeButton;
+    [SerializeField] private Button restartButton;
 
     private void Awake()
     {
@@ -44,13 +48,20 @@ public class settings : MonoBehaviour
         music.toggle.onValueChanged.AddListener(SetMusic);
         vibration.toggle.onValueChanged.AddListener(SetVibration);
         closeButton.onClick.AddListener(Close);
+        homeButton.onClick.AddListener(Home);
+        restartButton.onClick.AddListener(Restart);
     }
+
+
+
     private void OnDisable()
     {
         sound.toggle.onValueChanged.RemoveListener(SetSound);
         music.toggle.onValueChanged.RemoveListener(SetMusic);
         vibration.toggle.onValueChanged.RemoveListener(SetVibration);
         closeButton.onClick.RemoveListener(Close);
+        homeButton.onClick.RemoveListener(Home);
+        restartButton.onClick.RemoveListener(Restart);
     }
     public void LoadSettings()
     {
@@ -67,6 +78,28 @@ public class settings : MonoBehaviour
         panelGroup.alpha = 1;
         panelGroup.interactable = true;
         panelGroup.blocksRaycasts = true;
+        
+        if (LevelFlow.startingLevel)
+        {
+            homeButton.gameObject.SetActive(true);
+            restartButton.gameObject.SetActive(true);
+        }
+        else
+        {
+            homeButton.gameObject.SetActive(false);
+            restartButton.gameObject.SetActive(false);
+        }
+    }
+    private void Restart()
+    {
+        LevelFlow.ReplayLevel();
+        Close();
+    }
+
+    private void Home()
+    {
+        LevelFlow.ShowMenu();
+        Close();
     }
     public void Close()
     {
