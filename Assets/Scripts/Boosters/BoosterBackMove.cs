@@ -35,6 +35,7 @@ public class BoosterBackMove : BoosterBase,IBooster
     public void Clickable(bool enable)
     {
         isClickable = enable;
+        if (boosterOpenLevelIndex > GameData.LevelIndex) return;
         if (!isClickable)
         {
             buttonImage.sprite = closeSprite;

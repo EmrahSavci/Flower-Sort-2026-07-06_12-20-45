@@ -147,7 +147,8 @@ public class LevelLoader : MonoBehaviour
                 currentLevelData.columns[i].hiddenFlowerTargetColor,
                 flowerPrefab,
                 flowerSpriteDatabase,
-                cupSpriteDataBase
+                cupSpriteDataBase,
+                currentLevelData.flowerScale
             );
         }
 
@@ -169,7 +170,8 @@ public class LevelLoader : MonoBehaviour
             extraColumn.hiddenFlowerTargetColor,
             flowerPrefab,
             flowerSpriteDatabase,
-            cupSpriteDataBase
+            cupSpriteDataBase,
+            currentLevelData.flowerScale
         );
     }
     private void ClearAllColumns()

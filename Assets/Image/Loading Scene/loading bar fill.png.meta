@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: edf36025581b7e0488c429c37084cbb4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3193652282752882831
+    second: loading bar fill_0
+  - first:
+      213: -8476352642789214927
+    second: loading bar fill_1
+  - first:
+      213: 7302386143622438258
+    second: loading bar fill_2
+  - first:
+      213: -5770558642485351676
+    second: loading bar fill_3
+  - first:
+      213: 5465985618767309563
+    second: loading bar fill_4
+  - first:
+      213: 9143041804033998513
+    second: loading bar fill_5
+  - first:
+      213: -3435186447829850891
+    second: loading bar fill_6
+  - first:
+      213: -8696709966378909089
+    second: loading bar fill_7
+  - first:
+      213: -4704344317664319531
+    second: loading bar fill_8
+  - first:
+      213: -1561420814402995445
+    second: loading bar fill_9
+  - first:
+      213: 8572983074130140243
+    second: loading bar fill_10
+  - first:
+      213: 652261085518227099
+    second: loading bar fill_11
+  - first:
+      213: 6430425472996993617
+    second: loading bar fill_12
+  - first:
+      213: 4920907226789639306
+    second: loading bar fill_13
+  - first:
+      213: -706160932570600599
+    second: loading bar fill_14
+  - first:
+      213: 3271325919369997131
+    second: loading bar fill_15
+  - first:
+      213: 263131644489105642
+    second: loading bar fill_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 285, y: 0, z: 307, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: loading bar fill_0
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 661
+        width: 100
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88d99994d1225c20800000000000000
+      internalID: 3193652282752882831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading bar fill_1
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 584
+        width: 259
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135fa975e22fd5a80800000000000000
+      internalID: -8476352642789214927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading bar fill_2
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 609
+        width: 115
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d99570289475560800000000000000
+      internalID: 7302386143622438258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading bar fill_3
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 606
+        width: 234
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ba9170d7bdaefa0800000000000000
+      internalID: -5770558642485351676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading bar fill_4
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 614
+        width: 82
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfae402d5f41bdb40800000000000000
+      internalID: 5465985618767309563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading bar fill_5
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 637
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be3eff241c92ee70800000000000000
+      internalID: 9143041804033998513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading bar fill_6
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 563
+        width: 512
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4add74024c350d0800000000000000
+      internalID: -3435186447829850891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading bar fill_7
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 596
+        width: 99
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52c26bdc541f4780800000000000000
+      internalID: -8696709966378909089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading bar fill_8
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 55
+        width: 2002
+        height: 502
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7ad7c84cfc6beb0800000000000000
+      internalID: -4704344317664319531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading bar fill_9
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 101
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0bbb94ca08b45ae0800000000000000
+      internalID: -1561420814402995445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading bar fill_10
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 101
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c96fe2faa59f670800000000000000
+      internalID: 8572983074130140243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading bar fill_11
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 74
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96ef1f500c4d0900800000000000000
+      internalID: 652261085518227099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading bar fill_12
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 97
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15aeb98d5e57d3950800000000000000
+      internalID: 6430425472996993617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading bar fill_13
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 79
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84f279fc039a4440800000000000000
+      internalID: 4920907226789639306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading bar fill_14
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96beedb8f563336f0800000000000000
+      internalID: -706160932570600599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading bar fill_15
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 104
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ba3986795166d20800000000000000
+      internalID: 3271325919369997131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loading bar fill_16
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 15
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae000f626d4d6a300800000000000000
+      internalID: 263131644489105642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      loading bar fill_0: 3193652282752882831
+      loading bar fill_1: -8476352642789214927
+      loading bar fill_10: 8572983074130140243
+      loading bar fill_11: 652261085518227099
+      loading bar fill_12: 6430425472996993617
+      loading bar fill_13: 4920907226789639306
+      loading bar fill_14: -706160932570600599
+      loading bar fill_15: 3271325919369997131
+      loading bar fill_16: 263131644489105642
+      loading bar fill_2: 7302386143622438258
+      loading bar fill_3: -5770558642485351676
+      loading bar fill_4: 5465985618767309563
+      loading bar fill_5: 9143041804033998513
+      loading bar fill_6: -3435186447829850891
+      loading bar fill_7: -8696709966378909089
+      loading bar fill_8: -4704344317664319531
+      loading bar fill_9: -1561420814402995445
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

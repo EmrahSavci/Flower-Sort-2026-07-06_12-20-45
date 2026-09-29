@@ -16,6 +16,7 @@ MonoBehaviour:
   moveLimit: 59
   columnCapacity: 7
   columnCount: 7
+  flowerScale: 110
   flowerColumn: {fileID: 7074915770186257925, guid: 158557b82056d6e4b97a4f89eb3849dd, type: 3}
   columns:
   - rowIndex: 0

@@ -44,6 +44,10 @@ public class LevelFlow : MonoBehaviour
     [SerializeField] private RectTransform rewardCoinSpawnPos; 
     [SerializeField] private Button earnCoinButton;
     [SerializeField] private int earnCoinAmount;
+    [Header("Loading Screen")]
+    [SerializeField] private CanvasGroup loadingSceneCanvas;
+    [SerializeField] private Slider loadingSlider;
+    [SerializeField] private float loadingSceneDuration = 2f;
     [SerializeField] private int rewardCoin;
     private sealed class RewardClaim { public int amount; public bool claimed; public bool pending; }
     private RewardClaim rewardClaim;
@@ -73,7 +77,39 @@ public class LevelFlow : MonoBehaviour
         if (doubleRewardButton != null) doubleRewardButton.onClick.RemoveListener(WatchAdForDoubleReward);
         if (earnCoinButton != null) earnCoinButton.onClick.RemoveListener(WacthEarnCoinReward);
     }
-    private void Start() { ShowMenu(); if (firstGameTutorial != null && firstGameTutorial.ShouldStart) PlaySavedLevel(); }
+    private void Start() { 
+       
+       LoadingScene();
+    }
+    async void LoadingScene()
+    {
+        if (loadingSceneCanvas != null)
+        {
+            loadingSceneCanvas.alpha = 1f;
+            loadingSceneCanvas.interactable = true;
+            loadingSceneCanvas.blocksRaycasts = true;
+        }
+        if (loadingSlider != null) loadingSlider.value = 0f;
+        LeanTween.value(0f, 1f, loadingSceneDuration).setOnUpdate((float value) =>
+        {
+            loadingSlider.value = value;
+        });
+        await UniTask.WaitUntil(() => loadingSlider.value >= 1f);
+        if (loadingSceneCanvas != null)
+        {
+            LeanTween.value(1f, 0f, 1f).setOnUpdate((float value) =>
+            {
+                loadingSceneCanvas.alpha =value;
+            }).setOnComplete(() =>
+            {
+                loadingSceneCanvas.interactable = false;
+                loadingSceneCanvas.blocksRaycasts = false;
+            });
+        }
+        ShowMenu();
+        if (firstGameTutorial != null && firstGameTutorial.ShouldStart)
+            PlaySavedLevel();
+    }
     public void RefreshMenu()
     {
         menuCoinText.text = GameData.Coin.ToString();
@@ -108,7 +144,7 @@ public class LevelFlow : MonoBehaviour
     }
     public async void PlaySavedLevel()
     {
-        if (startingLevel || running || (adController != null && adController.FullScreenBusy) || !loader.HasLevel(GameData.LevelIndex)) return;
+        if ( running || (adController != null && adController.FullScreenBusy) || !loader.HasLevel(GameData.LevelIndex)) return;
         startingLevel = true;
         int request = ++startRequest;
         isLoading = false;
@@ -165,7 +201,7 @@ public class LevelFlow : MonoBehaviour
         gameInput.interactable = false;
         gameInput.blocksRaycasts = false;
         rewardClaim = new RewardClaim { amount = Mathf.Max(0, levelRewardCoins) };
-       
+        startingLevel = false;
         rewardText.text = rewardClaim.amount.ToString();
         
         celebration = StartCoroutine(Celebrate());

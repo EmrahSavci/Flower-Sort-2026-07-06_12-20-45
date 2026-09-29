@@ -188,6 +188,7 @@ RectTransform:
   - {fileID: 1392240679812890371}
   - {fileID: 5421034020468646043}
   - {fileID: 2266156435171140610}
+  - {fileID: 4676980177347850014}
   m_Father: {fileID: 6560771845567604335}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -1100,6 +1101,7 @@ MonoBehaviour:
   completeEffect: {fileID: 4011513678711867627}
   hideFlowersAfterComplete: 1
   completeParticleEffect: {fileID: 3269553231775829078}
+  growthSpiralEffect: {fileID: 1861664077025453606}
   completeEffectScale: 1
   onlyAcceptTargetColor: 0
   targetColor: 0
@@ -1536,4 +1538,77 @@ ParticleSystem:
 Transform:
   m_CorrespondingSourceObject: {fileID: 3486594467446689685, guid: 0fc731c7ad4f536459f4fea50f96a10e, type: 3}
   m_PrefabInstance: {fileID: 2106864825590232071}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4108873259656654740
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 3333599799676885087}
+    m_Modifications:
+    - target: {fileID: 4451147160902617690, guid: 55b00c27716fa2142b0c5918cac1ccd5, type: 3}
+      propertyPath: m_Name
+      value: CupGrowthSpiral
+      objectReference: {fileID: 0}
+    - target: {fileID: 8782686422197010570, guid: 55b00c27716fa2142b0c5918cac1ccd5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8782686422197010570, guid: 55b00c27716fa2142b0c5918cac1ccd5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 8782686422197010570, guid: 55b00c27716fa2142b0c5918cac1ccd5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8782686422197010570, guid: 55b00c27716fa2142b0c5918cac1ccd5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8782686422197010570, guid: 55b00c27716fa2142b0c5918cac1ccd5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8782686422197010570, guid: 55b00c27716fa2142b0c5918cac1ccd5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8782686422197010570, guid: 55b00c27716fa2142b0c5918cac1ccd5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8782686422197010570, guid: 55b00c27716fa2142b0c5918cac1ccd5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8782686422197010570, guid: 55b00c27716fa2142b0c5918cac1ccd5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8782686422197010570, guid: 55b00c27716fa2142b0c5918cac1ccd5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 55b00c27716fa2142b0c5918cac1ccd5, type: 3}
+--- !u!114 &1861664077025453606 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2364482064274327986, guid: 55b00c27716fa2142b0c5918cac1ccd5, type: 3}
+  m_PrefabInstance: {fileID: 4108873259656654740}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2f87211ac6efcb48a07e29f3daa10c8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CupGrowthSpiral
+--- !u!4 &4676980177347850014 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8782686422197010570, guid: 55b00c27716fa2142b0c5918cac1ccd5, type: 3}
+  m_PrefabInstance: {fileID: 4108873259656654740}
   m_PrefabAsset: {fileID: 0}

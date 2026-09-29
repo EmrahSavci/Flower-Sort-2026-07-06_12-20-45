@@ -28,6 +28,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
     [SerializeField] private GameObject completeEffect;
     [SerializeField] private bool hideFlowersAfterComplete = true;
     [SerializeField] private ParticleSystem completeParticleEffect;
+    [SerializeField] private CupGrowthSpiral growthSpiralEffect;
     [SerializeField] private float completeEffectScale = 0.75f;
 
     [Header("İsteğe bağlı: sadece hedef renge izin ver")]
@@ -122,7 +123,8 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
     FlowerColorId hiddenColorId,
     FlowerItem flowerPrefab,
     FlowerSpriteDatabase spriteDatabase,
-    CupSpriteDataBase cupSpriteDataBase)
+    CupSpriteDataBase cupSpriteDataBase,
+    int flowerScale)
     {
         ClearColumn();
         loadedSpriteDatabase = spriteDatabase;
@@ -143,6 +145,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
             flower.colorId = colorId;
             flower.currentColumn = this;
             flower.hiddenColorId = columnData.GetHiddenFlowerColor(i);
+            flower.Rect.sizeDelta =Vector2.one* flowerScale;
             Image image = flower.GetComponent<Image>();
 
             if (image != null && spriteDatabase != null)
@@ -520,6 +523,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
 
         cupImage.gameObject.SetActive(false);
         completeParticleEffect.Play();
+        if (growthSpiralEffect != null) growthSpiralEffect.PlayEffect();
 
         if (completeEffect != null)
         {

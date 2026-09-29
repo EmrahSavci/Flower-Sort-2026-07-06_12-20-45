@@ -8,6 +8,8 @@ public class LevelData : ScriptableObject
     public int moveLimit = 20;
     public int columnCapacity = 6;
     public int columnCount = 5;
+
+    public int flowerScale = 130;
     public FlowerColumn flowerColumn;
     public List<ColumnData> columns = new List<ColumnData>();
 
