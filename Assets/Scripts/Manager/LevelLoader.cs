@@ -25,7 +25,7 @@ public class LevelLoader : MonoBehaviour
     [SerializeField] private TMPro.TextMeshProUGUI movesText;
     [SerializeField] private BoosterCutColumn cutBooster;
     [SerializeField] private BoosterAddMove addMoveBooster;
-
+    [SerializeField] private NewBoosterPanel newBoosterPanel;
     [SerializeField] private LevelData[] levels;
     [SerializeField] private bool loadOnStart = true;
     public int CurrentLevelIndex { get; private set; }
@@ -234,6 +234,14 @@ public class LevelLoader : MonoBehaviour
         {
             LeanTween.cancel(movesText.gameObject);
             movesText.transform.localScale = Vector3.one;
+        }
+    }
+    public void ShowNewBooster(Sprite image, string name)
+    {
+        if (newBoosterPanel != null)
+        {
+            newBoosterPanel.SetBoosterData(image, name);
+            newBoosterPanel.gameObject.SetActive(true);
         }
     }
 }

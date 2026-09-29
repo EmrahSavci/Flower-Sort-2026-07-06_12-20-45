@@ -31,6 +31,7 @@ public class BoosterAddColumn : BoosterBase,IBooster
         boosterButton.onClick.AddListener(UseBooster);
 
         GetBoosterData();
+        
     }
    public  void GetBoosterData()
     {

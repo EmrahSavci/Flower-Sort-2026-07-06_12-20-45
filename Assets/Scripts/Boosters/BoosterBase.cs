@@ -84,6 +84,7 @@ public class BoosterBase : MonoBehaviour
             isClickableButton = true;
             isPurchased = false;
         }
-           
+         if(boosterOpenLevelIndex==GameData.LevelIndex)
+            LevelLoader.Instance.ShowNewBooster(activeSprite, purchaseTitle);
     }
 }
