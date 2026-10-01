@@ -1,0 +1,851 @@
+fileFormatVersion: 2
+guid: 952ef48b7c21dd14991ff8a3b0eae744
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2550501502185245891
+    second: win animation_0
+  - first:
+      213: -4121381854296155620
+    second: win animation_1
+  - first:
+      213: -8649121687644962221
+    second: win animation_2
+  - first:
+      213: -6807537482817397185
+    second: win animation_3
+  - first:
+      213: -2323327101310737305
+    second: win animation_4
+  - first:
+      213: -2073673662009944358
+    second: win animation_5
+  - first:
+      213: -5845759791302821844
+    second: win animation_6
+  - first:
+      213: 8308830861540319411
+    second: win animation_7
+  - first:
+      213: -3445920686440906583
+    second: win animation_8
+  - first:
+      213: -8768684379277991602
+    second: win animation_9
+  - first:
+      213: -783458646922013267
+    second: win animation_10
+  - first:
+      213: 5439303863564457369
+    second: win animation_11
+  - first:
+      213: -2335789906627035752
+    second: win animation_12
+  - first:
+      213: 1299018833464459002
+    second: win animation_13
+  - first:
+      213: 4364830185176206913
+    second: win animation_14
+  - first:
+      213: 4469631042670073825
+    second: win animation_15
+  - first:
+      213: 2460516291442443506
+    second: win animation_16
+  - first:
+      213: 4509123299016624801
+    second: win animation_17
+  - first:
+      213: 2494352439454390096
+    second: win animation_18
+  - first:
+      213: -2651591997592954998
+    second: win animation_19
+  - first:
+      213: -5672296659300458393
+    second: win animation_20
+  - first:
+      213: 2655290943812637130
+    second: win animation_21
+  - first:
+      213: -2303289790697254080
+    second: win animation_22
+  - first:
+      213: -3161458097603336841
+    second: win animation_23
+  - first:
+      213: 2386112611926437979
+    second: win animation_24
+  - first:
+      213: -8516799838445172056
+    second: win animation_25
+  - first:
+      213: -2537385729648882365
+    second: win animation_26
+  - first:
+      213: -1587410111175811353
+    second: win animation_27
+  - first:
+      213: -2138325174620875659
+    second: win animation_28
+  - first:
+      213: -9174568004540816585
+    second: win animation_29
+  - first:
+      213: -3032594125025708751
+    second: win animation_30
+  - first:
+      213: 2943903026113952547
+    second: win animation_31
+  - first:
+      213: -8233658558956592698
+    second: win animation_32
+  - first:
+      213: 1593379544236017401
+    second: win animation_33
+  - first:
+      213: -2083335102648908006
+    second: win animation_34
+  - first:
+      213: -4415260235589731038
+    second: win animation_35
+  - first:
+      213: -8323948736870400106
+    second: win animation_36
+  - first:
+      213: 1373460786282020137
+    second: win animation_37
+  - first:
+      213: 506206746419992565
+    second: win animation_38
+  - first:
+      213: 935837224086100139
+    second: win animation_39
+  - first:
+      213: 7678515409693178156
+    second: win animation_40
+  - first:
+      213: 4057984892088517202
+    second: win animation_41
+  - first:
+      213: 6529292175558013288
+    second: win animation_42
+  - first:
+      213: -4382582711856338393
+    second: win animation_43
+  - first:
+      213: 4430333927248206807
+    second: win animation_44
+  - first:
+      213: 8943967639817340224
+    second: win animation_45
+  - first:
+      213: -8318578567233770158
+    second: win animation_46
+  - first:
+      213: 2602685091661413555
+    second: win animation_47
+  - first:
+      213: 3500815542180465468
+    second: win animation_48
+  - first:
+      213: 2940691760861390706
+    second: win animation_49
+  - first:
+      213: -6121729341767202354
+    second: win animation_50
+  - first:
+      213: 1132600486285895664
+    second: win animation_51
+  - first:
+      213: 7271140475369155348
+    second: win animation_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: win animation_0
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 553
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc0ad46a93356320800000000000000
+      internalID: 2550501502185245891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_1
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 556
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1adfee1a09edc6c0800000000000000
+      internalID: -4121381854296155620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_2
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 554
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3528bcc66a528f780800000000000000
+      internalID: -8649121687644962221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_3
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 554
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e138d2ab4c681a0800000000000000
+      internalID: -6807537482817397185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_4
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 297
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764e5559f42e1cfd0800000000000000
+      internalID: -2323327101310737305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_5
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 293
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad650db8ac4d833e0800000000000000
+      internalID: -2073673662009944358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_6
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 291
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2832252170bfdea0800000000000000
+      internalID: -5845759791302821844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_7
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 289
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0e9e085a5ee4370800000000000000
+      internalID: 8308830861540319411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_8
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 815
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a005889461ad20d0800000000000000
+      internalID: -3445920686440906583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_9
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 557
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e416e99f3006f4680800000000000000
+      internalID: -8768684379277991602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_10
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 813
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da55106f2889025f0800000000000000
+      internalID: -783458646922013267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_11
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 812
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9955b259b0a4c7b40800000000000000
+      internalID: 5439303863564457369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_12
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 810
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d7d89947b959fd0800000000000000
+      internalID: -2335789906627035752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_13
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 810
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afef03d1fba070210800000000000000
+      internalID: 1299018833464459002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_14
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 809
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e84547dedf29c30800000000000000
+      internalID: 4364830185176206913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_15
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 554
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7986f80c1570e30800000000000000
+      internalID: 4469631042670073825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_16
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 299
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f40d7bd782852220800000000000000
+      internalID: 2460516291442443506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_17
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 291
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aac25600cf939e30800000000000000
+      internalID: 4509123299016624801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_18
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 34
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057de4af358bd9220800000000000000
+      internalID: 2494352439454390096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_19
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 30
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87143e7027a33bd0800000000000000
+      internalID: -2651591997592954998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_20
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 32
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760e2c1dd34f741b0800000000000000
+      internalID: -5672296659300458393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_21
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 30
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac193498b0d79d420800000000000000
+      internalID: 2655290943812637130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_22
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 30
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043d4b283221900e0800000000000000
+      internalID: -2303289790697254080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: win animation_23
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 30
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77522104c9e3024d0800000000000000
+      internalID: -3161458097603336841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 65bea1304def7804a973991afbbc8d82
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":4.0},"gridSpriteSize":{"x":156.0,"y":313.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      win animation_0: 2550501502185245891
+      win animation_1: -4121381854296155620
+      win animation_10: -783458646922013267
+      win animation_11: 5439303863564457369
+      win animation_12: -2335789906627035752
+      win animation_13: 1299018833464459002
+      win animation_14: 4364830185176206913
+      win animation_15: 4469631042670073825
+      win animation_16: 2460516291442443506
+      win animation_17: 4509123299016624801
+      win animation_18: 2494352439454390096
+      win animation_19: -2651591997592954998
+      win animation_2: -8649121687644962221
+      win animation_20: -5672296659300458393
+      win animation_21: 2655290943812637130
+      win animation_22: -2303289790697254080
+      win animation_23: -3161458097603336841
+      win animation_24: 2386112611926437979
+      win animation_25: -8516799838445172056
+      win animation_26: -2537385729648882365
+      win animation_27: -1587410111175811353
+      win animation_28: -2138325174620875659
+      win animation_29: -9174568004540816585
+      win animation_3: -6807537482817397185
+      win animation_30: -3032594125025708751
+      win animation_31: 2943903026113952547
+      win animation_4: -2323327101310737305
+      win animation_5: -2073673662009944358
+      win animation_6: -5845759791302821844
+      win animation_7: 8308830861540319411
+      win animation_8: -3445920686440906583
+      win animation_9: -8768684379277991602
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

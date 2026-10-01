@@ -48,6 +48,8 @@ public class LevelFlow : MonoBehaviour
     [SerializeField] private CanvasGroup loadingSceneCanvas;
     [SerializeField] private Slider loadingSlider;
     [SerializeField] private float loadingSceneDuration = 2f;
+
+    [SerializeField] private GameObject levelInfoArea;
     [SerializeField] private int rewardCoin;
     private sealed class RewardClaim { public int amount; public bool claimed; public bool pending; }
     private RewardClaim rewardClaim;
@@ -138,6 +140,7 @@ public class LevelFlow : MonoBehaviour
         ClearOverlays();
         if (FlowerClickMoveController.Instance != null) FlowerClickMoveController.Instance.ResetForLevel();
         gameIn.SetActive(false);
+        levelInfoArea.SetActive(false);
         foreach (var old in legacyMenu) if(old != null) old.SetActive(false);
         mainMenu.SetActive(true);
         RefreshMenu();
@@ -161,6 +164,7 @@ public class LevelFlow : MonoBehaviour
         gameInput.blocksRaycasts = true;
         completed = false;
         rewardClaim = null;
+        levelInfoArea.SetActive(true);
         RefreshRewardButton();
         bool tutorial = firstGameTutorial != null && firstGameTutorial.ShouldStart;
         if (tutorial) { running = true; firstGameTutorial.Begin(loader, this); }
@@ -239,25 +243,27 @@ public class LevelFlow : MonoBehaviour
         RefreshRewardButton();
         celebration = null;
         
-        coinEarnAnimation.Play(
-            rewardCoin,
-            coinAnimationStartPos,
-            () =>
-            {
-                GameData.AddCoins(rewardClaim.amount);
-
-            }
-        );
+        
        
         RefreshRewardButton();
         nextButton.interactable = loader.HasLevel(loader.CurrentLevelIndex + 1);
     }
     public void NextLevel()
     {
-        if (startingLevel || (adController != null && adController.FullScreenBusy) || !completed || !completePanel.activeSelf || !loader.HasLevel(loader.CurrentLevelIndex + 1)) return;
-        GameData.SetLevel(loader.CurrentLevelIndex + 1);
-        running = false;
-        PlaySavedLevel();
+        coinEarnAnimation.Play(
+            rewardCoin,
+            coinAnimationStartPos,
+            async () =>
+            {
+                GameData.AddCoins(rewardClaim.amount);
+                await UniTask.Delay(1000);
+                if (startingLevel || (adController != null && adController.FullScreenBusy) || !completed || !completePanel.activeSelf || !loader.HasLevel(loader.CurrentLevelIndex + 1)) return;
+                GameData.SetLevel(loader.CurrentLevelIndex + 1);
+                running = false;
+                PlaySavedLevel();
+            }
+        );
+        
     }
     public void ReplayLevel()
     {

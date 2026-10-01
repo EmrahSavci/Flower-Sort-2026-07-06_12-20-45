@@ -81,7 +81,7 @@ public static class Vibration
 #if UNITY_IOS
         _VibratePop ();
 #elif UNITY_ANDROID
-            Vibrate ( 10 );
+            Vibrate ( 20 );
 #endif
         }
     }
@@ -96,7 +96,7 @@ public static class Vibration
 #if UNITY_IOS
         _VibratePeek ();
 #elif UNITY_ANDROID
-            Vibrate ( 15 );
+            Vibrate ( 30 );
 #endif
         }
     }
