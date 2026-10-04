@@ -23,7 +23,7 @@ public class settings : MonoBehaviour
             toggle.SetIsOnWithoutNotify(enabled);
             onArtwork.SetActive(enabled);
             offArtwork.SetActive(!enabled);
-            knob.anchoredPosition = new Vector2(enabled ? 51f : -51f, 0f);
+            if (knob != null) knob.anchoredPosition = new Vector2(enabled ? 51f : -51f, 0f);
         }
     }
 
@@ -79,16 +79,10 @@ public class settings : MonoBehaviour
         panelGroup.interactable = true;
         panelGroup.blocksRaycasts = true;
         
-        if (LevelFlow.startingLevel)
-        {
-            homeButton.gameObject.SetActive(true);
-            restartButton.gameObject.SetActive(true);
-        }
-        else
-        {
-            homeButton.gameObject.SetActive(false);
-            restartButton.gameObject.SetActive(false);
-        }
+       
+        homeButton.gameObject.SetActive(LevelFlow.startingLevel);
+        
+        restartButton.gameObject.SetActive(LevelFlow.startingLevel);
     }
     private void Restart()
     {
@@ -128,3 +122,4 @@ public class settings : MonoBehaviour
         GameData.SetSetting(key, enabled);
     }
 }
+

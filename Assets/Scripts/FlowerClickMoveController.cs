@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
@@ -138,14 +138,30 @@ public class FlowerClickMoveController : MonoBehaviour
 
             return;
         }
+        // Normal seçimde column'un herhangi bir yerine basmak üstteki renk grubunu seçer.
+        // Grup zaten seçiliyse mevcut hedefe taşıma davranışı aynen devam eder.
         if (selectedGroup == null || selectedSourceColumn == null)
+        {
+            SelectFlowerGroup(clickedColumn.GetTopFlower());
             return;
+        }
         previousColumn = clickedColumn;
         TryMoveSelectedGroupTo(clickedColumn);
     }
 
     private void SelectFlowerGroup(FlowerItem clickedFlower)
     {
+        // Alt çiçeğe tıklansa da normal seçim daima column'un en üstünden başlar.
+        // Makas kendi HandleCutFlowerClick akışını kullandığı için kesim noktası değişmez.
+        // Başarılı taşıma başladıysa hedefte ikinci bir seçim oluşturmamayı da sağlar.
+        if (isAnimating || clickedFlower == null || clickedFlower.currentColumn == null
+            || clickedFlower.currentColumn.IsCompleted)
+            return;
+
+        clickedFlower = clickedFlower.currentColumn.GetTopFlower();
+        if (clickedFlower == null)
+            return;
+
         selectedItems.Clear();
         previousColumn = null;
         //Seçili çiçek tekrar tıklanırsa seçim iptal edilir.

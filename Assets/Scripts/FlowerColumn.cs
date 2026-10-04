@@ -393,7 +393,7 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
 
         int topIndex = Flowers.Count - 1;
 
-        
+
 
         if (clickedIndex != topIndex)
         {

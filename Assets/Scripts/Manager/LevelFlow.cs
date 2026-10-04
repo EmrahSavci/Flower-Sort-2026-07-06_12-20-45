@@ -19,6 +19,7 @@ public class LevelFlow : MonoBehaviour
     [SerializeField] private CanvasGroup gameInput;
 
     [SerializeField] private CanvasGroup loadingPanel;
+    [SerializeField] private LoadingText loadingPanelText;
     [SerializeField] private TextMeshProUGUI menuCoinText;
     [SerializeField] private TextMeshProUGUI gameInCoinText;
     [SerializeField] private TextMeshProUGUI menuLevelText;
@@ -48,8 +49,9 @@ public class LevelFlow : MonoBehaviour
     [SerializeField] private CanvasGroup loadingSceneCanvas;
     [SerializeField] private Slider loadingSlider;
     [SerializeField] private float loadingSceneDuration = 2f;
-
+    [SerializeField] private LoadingText loadingText;
     [SerializeField] private GameObject levelInfoArea;
+    [SerializeField] private GameObject topPanel;
     [SerializeField] private int rewardCoin;
     private sealed class RewardClaim { public int amount; public bool claimed; public bool pending; }
     private RewardClaim rewardClaim;
@@ -85,6 +87,7 @@ public class LevelFlow : MonoBehaviour
     }
     async void LoadingScene()
     {
+        loadingText.AnimateLoadingText();
         if (loadingSceneCanvas != null)
         {
             loadingSceneCanvas.alpha = 1f;
@@ -143,6 +146,7 @@ public class LevelFlow : MonoBehaviour
         levelInfoArea.SetActive(false);
         foreach (var old in legacyMenu) if(old != null) old.SetActive(false);
         mainMenu.SetActive(true);
+        topPanel.SetActive(true);
         RefreshMenu();
     }
     public async void PlaySavedLevel()
@@ -164,7 +168,7 @@ public class LevelFlow : MonoBehaviour
         gameInput.blocksRaycasts = true;
         completed = false;
         rewardClaim = null;
-        levelInfoArea.SetActive(true);
+        
         RefreshRewardButton();
         bool tutorial = firstGameTutorial != null && firstGameTutorial.ShouldStart;
         if (tutorial) { running = true; firstGameTutorial.Begin(loader, this); }
@@ -183,6 +187,7 @@ public class LevelFlow : MonoBehaviour
     {
         loadingPanel.interactable = true;
         loadingPanel.blocksRaycasts = true;
+        loadingPanelText.AnimateLoadingText();
         LeanTween.value(loadingPanel.alpha, 1f, 0.5f).setOnUpdate((float alpha) => {
             loadingPanel.alpha = alpha;
         }).setOnComplete(()=>
@@ -194,6 +199,8 @@ public class LevelFlow : MonoBehaviour
             loadingPanel.interactable = false;
             loadingPanel.blocksRaycasts = false;
             isLoading = true;
+            levelInfoArea.SetActive(true);
+            topPanel.SetActive(true);
         });
          
     }
@@ -207,7 +214,7 @@ public class LevelFlow : MonoBehaviour
         rewardClaim = new RewardClaim { amount = Mathf.Max(0, levelRewardCoins) };
         startingLevel = false;
         rewardText.text = rewardClaim.amount.ToString();
-        
+        topPanel.SetActive(false);
         celebration = StartCoroutine(Celebrate());
         
     }

@@ -24,7 +24,7 @@ public class BoosterBase : MonoBehaviour
     public int boosterCount;
     public int boosterBuyMoneyAmount = 100;
     public int boosterOpenLevelIndex = 1;
-    
+    public bool isBoosterOpen = false;
     public string boosterDataKey;
 
    
@@ -51,7 +51,7 @@ public class BoosterBase : MonoBehaviour
 
     public virtual void BoosterData()
     {
-        boosterCount = PlayerPrefs.GetInt(boosterDataKey, 1);
+        boosterCount = PlayerPrefs.GetInt(boosterDataKey, boosterCount);
         if (boosterCountText != null) boosterCountText.text = boosterCount.ToString();
         if(boosterOpenLevelIndex>GameData.LevelIndex)
         {
@@ -84,7 +84,11 @@ public class BoosterBase : MonoBehaviour
             isClickableButton = true;
             isPurchased = false;
         }
-         if(boosterOpenLevelIndex==GameData.LevelIndex)
+         if(boosterOpenLevelIndex==GameData.LevelIndex && !isBoosterOpen)
+        {
+            isBoosterOpen = true;
             LevelLoader.Instance.ShowNewBooster(activeSprite, purchaseTitle);
+        }
+            
     }
 }

@@ -153,6 +153,8 @@ public class LevelLoader : MonoBehaviour
         }
 
         Debug.Log($"Level yüklendi: {(CurrentLevelIndex > 0 ? CurrentLevelIndex : currentLevelData.levelNumber)}");
+
+        FlowerClickMoveController.Instance.backMoveButton.Clickable(false);
     }
     public const int MaxColumnCount = 8;
     public bool CanAddExtraColumn => currentLevelData != null && sceneColumns.Count < MaxColumnCount;
