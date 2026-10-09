@@ -1,4 +1,4 @@
-using Cysharp.Threading.Tasks;
+﻿using Cysharp.Threading.Tasks;
 using System;
 using System.Collections;
 using System.Threading.Tasks;
@@ -135,6 +135,8 @@ public class LevelFlow : MonoBehaviour
     public void ShowMenu()
     {
         if (adController != null && adController.FullScreenBusy) return;
+        // Menüye dönmek başarısızlık değildir; yalnızca analitik denemesini kapat.
+        LevelProgressionAnalytics.Abandon();
         if (firstGameTutorial != null) firstGameTutorial.Cancel();
         startRequest++;
         startingLevel = false;

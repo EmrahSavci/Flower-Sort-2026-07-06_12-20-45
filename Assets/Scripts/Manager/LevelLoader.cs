@@ -1,4 +1,4 @@
-using Cysharp.Threading.Tasks;
+﻿using Cysharp.Threading.Tasks;
 using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
@@ -33,12 +33,15 @@ public class LevelLoader : MonoBehaviour
     public event Action LevelFailed;
     private readonly HashSet<FlowerColumn> finishedColumns = new HashSet<FlowerColumn>();
     private bool completionSent;
+    // Tutorial raporlarını kampanya levellarından ayrı tutar.
+    private bool analyticsTutorial;
     public System.Collections.Generic.IReadOnlyList<FlowerColumn> ActiveColumns => sceneColumns;
-    public void LoadTutorial(LevelData data) { CurrentLevelIndex = 0; currentLevelData = data; LoadCurrentLevel(); if (levelText != null) levelText.text = "Tutorial"; }
+    public void LoadTutorial(LevelData data) { analyticsTutorial = true; CurrentLevelIndex = 0; currentLevelData = data; LoadCurrentLevel(); if (levelText != null) levelText.text = "Tutorial"; }
     public bool HasLevel(int index) => levels != null && index > 0 && index <= levels.Length && levels[index - 1] != null;
     public bool LoadLevel(int index)
     {
         if (!HasLevel(index)) return false;
+        analyticsTutorial = false;
         if(isTestLevel)
         {   GameData.SetLevel(testLevelIndex);
             CurrentLevelIndex = testLevelIndex;
@@ -66,6 +69,8 @@ public class LevelLoader : MonoBehaviour
         }
         if (targets == 0) return;
         completionSent = true;
+        // Ödül/reklam akışından önce bu denemenin başarılı sonucunu raporla.
+        LevelProgressionAnalytics.Complete();
         LevelCompleted?.Invoke();
     }
     public int currentMoves;
@@ -155,6 +160,8 @@ public class LevelLoader : MonoBehaviour
         Debug.Log($"Level yüklendi: {(CurrentLevelIndex > 0 ? CurrentLevelIndex : currentLevelData.levelNumber)}");
 
         FlowerClickMoveController.Instance.backMoveButton.Clickable(false);
+        // Başarılı yükleme sonunda, gerçekten oynanan level numarasıyla Start gönder.
+        LevelProgressionAnalytics.Begin(CurrentLevelIndex > 0 ? CurrentLevelIndex : currentLevelData.levelNumber, analyticsTutorial);
     }
     public const int MaxColumnCount = 8;
     public bool CanAddExtraColumn => currentLevelData != null && sceneColumns.Count < MaxColumnCount;
@@ -189,6 +196,7 @@ public class LevelLoader : MonoBehaviour
 
     public void SetLevel(LevelData levelData)
     {
+        analyticsTutorial = false;
         currentLevelData = levelData;
         LoadCurrentLevel();
     }
@@ -220,7 +228,10 @@ public class LevelLoader : MonoBehaviour
         {
             Debug.Log("Hamle bitti.");
             currentMoves = 0;
+            // Bekleme sırasında yeni level açılırsa Fail eski denemeye ait kalır.
+            int analyticsAttempt = LevelProgressionAnalytics.AttemptToken;
             await UniTask.Delay(2000);
+            LevelProgressionAnalytics.Fail(analyticsAttempt);
             LevelFailed?.Invoke();
         }
         if (movesText != null)
