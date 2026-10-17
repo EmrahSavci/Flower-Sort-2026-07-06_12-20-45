@@ -1,0 +1,4030 @@
+fileFormatVersion: 2
+guid: c692e6187a9495b4da05dec4ce7c4255
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1475105740409528551
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_0"
+  - first:
+      213: -2232833821552361154
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_1"
+  - first:
+      213: -5590537842843156349
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_2"
+  - first:
+      213: 2946658367834885172
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_3"
+  - first:
+      213: -2579882388431093532
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_4"
+  - first:
+      213: -7520873582189875008
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_5"
+  - first:
+      213: -5637872443499467693
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_6"
+  - first:
+      213: 584763119899932902
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_7"
+  - first:
+      213: 1759603343955330104
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_8"
+  - first:
+      213: 4487019212594811190
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_9"
+  - first:
+      213: 6876074231290567347
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_10"
+  - first:
+      213: -8633875919507777206
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_11"
+  - first:
+      213: 7670698315792231168
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_12"
+  - first:
+      213: 1203068219139088462
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_13"
+  - first:
+      213: 3923602822076608117
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_14"
+  - first:
+      213: 4982634185093724310
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_15"
+  - first:
+      213: -786560924419499775
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_16"
+  - first:
+      213: 7205239794197417145
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_17"
+  - first:
+      213: -964583119169999574
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_18"
+  - first:
+      213: 3323802419941182338
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_19"
+  - first:
+      213: -2576566870333074474
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_20"
+  - first:
+      213: 6138717483656215105
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_21"
+  - first:
+      213: -3080848274061379945
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_22"
+  - first:
+      213: -485500045339046662
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_23"
+  - first:
+      213: 1062129490238786078
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_24"
+  - first:
+      213: -630269678007672542
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_25"
+  - first:
+      213: 5282484029517168996
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_26"
+  - first:
+      213: 2439855666573088668
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_27"
+  - first:
+      213: -1591564152520803295
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_28"
+  - first:
+      213: 8558546671590394119
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_29"
+  - first:
+      213: -1999816452736053903
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_30"
+  - first:
+      213: 7864198844534475527
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_31"
+  - first:
+      213: 1307455956019748774
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_32"
+  - first:
+      213: 9146562580268645656
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_33"
+  - first:
+      213: 5126166982302962167
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_34"
+  - first:
+      213: -5130031481421401683
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_35"
+  - first:
+      213: 3933777946355914030
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_36"
+  - first:
+      213: 912135953200701783
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_37"
+  - first:
+      213: -8210900888077161988
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_38"
+  - first:
+      213: 7013460987272920490
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_39"
+  - first:
+      213: 7244198521889628858
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_40"
+  - first:
+      213: 2662738995907843268
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_41"
+  - first:
+      213: -1232186042713509939
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_42"
+  - first:
+      213: 7259020069224816107
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_43"
+  - first:
+      213: -5812403670985230467
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_44"
+  - first:
+      213: -1787666379472699594
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_45"
+  - first:
+      213: 5503640493762554680
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_46"
+  - first:
+      213: -6029177892827586364
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_47"
+  - first:
+      213: -6486158392112781118
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_48"
+  - first:
+      213: 6200330507523688209
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_49"
+  - first:
+      213: 2543147022092070521
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_50"
+  - first:
+      213: -7700666231432696531
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_51"
+  - first:
+      213: -3566110088810041603
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_52"
+  - first:
+      213: -5074183192447705595
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_53"
+  - first:
+      213: 2986077354228549609
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_54"
+  - first:
+      213: -1308700648991589362
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_55"
+  - first:
+      213: 8299562613430163742
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_56"
+  - first:
+      213: 120417124287028392
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_57"
+  - first:
+      213: 4687327358784722122
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_58"
+  - first:
+      213: -1201701143955539198
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_59"
+  - first:
+      213: -5128888649672370579
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_60"
+  - first:
+      213: -8257114194123709114
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_61"
+  - first:
+      213: -7692644917861036995
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_62"
+  - first:
+      213: 3126984331362893000
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_63"
+  - first:
+      213: -3728143296973978529
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_64"
+  - first:
+      213: -562122671922962356
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_65"
+  - first:
+      213: -4871594684183105738
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_66"
+  - first:
+      213: -8606116651411303363
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_67"
+  - first:
+      213: 3471526386230760885
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_68"
+  - first:
+      213: -1350549477579605353
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_69"
+  - first:
+      213: 7995378030773774768
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_70"
+  - first:
+      213: 7877235796614085908
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_71"
+  - first:
+      213: -958389810749966270
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_72"
+  - first:
+      213: 6098948397245939474
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_73"
+  - first:
+      213: -1483915594909530901
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_74"
+  - first:
+      213: -1898038768044639013
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_75"
+  - first:
+      213: -5381588821346591350
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_76"
+  - first:
+      213: 2925681091609255829
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_77"
+  - first:
+      213: -9046906898145959326
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_78"
+  - first:
+      213: -3322838963105456526
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_79"
+  - first:
+      213: -8548839969881451195
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_80"
+  - first:
+      213: 1886737210795771433
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_81"
+  - first:
+      213: -4874369289984903588
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_82"
+  - first:
+      213: -8435934850295586372
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_83"
+  - first:
+      213: 8303910139961035380
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_84"
+  - first:
+      213: -8942334026478438891
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_85"
+  - first:
+      213: 2253277132387156892
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_86"
+  - first:
+      213: 2826478586111652962
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_87"
+  - first:
+      213: -8602496454277469866
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_88"
+  - first:
+      213: 89437991982269025
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_89"
+  - first:
+      213: 6075946176477546170
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_90"
+  - first:
+      213: -8633124777187190668
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_91"
+  - first:
+      213: -5307484254099434206
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_92"
+  - first:
+      213: -5140420961707791428
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_93"
+  - first:
+      213: 4436966771600998830
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_94"
+  - first:
+      213: 8256434710835561483
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_95"
+  - first:
+      213: -8815290513582185334
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_96"
+  - first:
+      213: -6827466074683237636
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_97"
+  - first:
+      213: 9045013061665667426
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_98"
+  - first:
+      213: -5973862690528343614
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_99"
+  - first:
+      213: 5543529636321021704
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_100"
+  - first:
+      213: 8238715440438611715
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_101"
+  - first:
+      213: 3504794812724723989
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_102"
+  - first:
+      213: 1606237178745341803
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_103"
+  - first:
+      213: 1258901371673663785
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_104"
+  - first:
+      213: 2431998406955482143
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_105"
+  - first:
+      213: -6898214222973219060
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_106"
+  - first:
+      213: -6058937014630970657
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_107"
+  - first:
+      213: 2659560554286410784
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_108"
+  - first:
+      213: -8530688873961027380
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_109"
+  - first:
+      213: -4109408475450236829
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_110"
+  - first:
+      213: -4328973511844453360
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_111"
+  - first:
+      213: 7747065160869437712
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_112"
+  - first:
+      213: 6848068084743265771
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_113"
+  - first:
+      213: 3357325838522801256
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_114"
+  - first:
+      213: 3864737616928443989
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_115"
+  - first:
+      213: -2562003867526662046
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_116"
+  - first:
+      213: -1453508975130451950
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_117"
+  - first:
+      213: -8298039350978875747
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_118"
+  - first:
+      213: -5131157630524982843
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_119"
+  - first:
+      213: 8003788220159842252
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_120"
+  - first:
+      213: -4409559171070459154
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_121"
+  - first:
+      213: -7597231788159504503
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_122"
+  - first:
+      213: 376827097869872246
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_123"
+  - first:
+      213: -9208638625257315797
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_124"
+  - first:
+      213: 5487686089843538777
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_125"
+  - first:
+      213: -5447052245957454965
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_126"
+  - first:
+      213: 458128498452168588
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_127"
+  - first:
+      213: 7922828623756459339
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_128"
+  - first:
+      213: 2735385009530974600
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_129"
+  - first:
+      213: -6975779796829547726
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_130"
+  - first:
+      213: -6477039461020038819
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_131"
+  - first:
+      213: -861491702741135065
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_132"
+  - first:
+      213: -4870157484662406203
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_133"
+  - first:
+      213: 2210813510218840826
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_134"
+  - first:
+      213: -3004241804453413569
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_135"
+  - first:
+      213: -397190760803037281
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_136"
+  - first:
+      213: 1544059422684738270
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_137"
+  - first:
+      213: 4027366445846337807
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_138"
+  - first:
+      213: 5307155182706943649
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_139"
+  - first:
+      213: -1348482719879532994
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_140"
+  - first:
+      213: 6151659656709054516
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_141"
+  - first:
+      213: 4149163860428558228
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_142"
+  - first:
+      213: 6540537942747550883
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_143"
+  - first:
+      213: 3315537874026084611
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_144"
+  - first:
+      213: 1745011405465544198
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_145"
+  - first:
+      213: 8429132867681729663
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_146"
+  - first:
+      213: 155403824767601109
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_147"
+  - first:
+      213: -5220686814237340668
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_148"
+  - first:
+      213: 1320338684868988395
+    second: "Parlak Buz K\xFCp\xFC \u0130konu_149"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_0"
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 1212
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0ef3ffad0a87410800000000000000
+      internalID: 1475105740409528551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_1"
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 1239
+        width: 33
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31c4e728716301e0800000000000000
+      internalID: -2232833821552361154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_2"
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1221
+        width: 50
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38084fda37b6a62b0800000000000000
+      internalID: -5590537842843156349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_3"
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1245
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c0b396c22a4e820800000000000000
+      internalID: 2946658367834885172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_4"
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1242
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e04743f2aa623cd0800000000000000
+      internalID: -2579882388431093532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_5"
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 1221
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0f3f4035d70a790800000000000000
+      internalID: -7520873582189875008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_6"
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1175
+        width: 29
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c204422e042c1b0800000000000000
+      internalID: -5637872443499467693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_7"
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1231
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8726795fe7d1800800000000000000
+      internalID: 584763119899932902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_8"
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 1239
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8340c062bed5b6810800000000000000
+      internalID: 1759603343955330104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_9"
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 1217
+        width: 59
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631111b5338154e30800000000000000
+      internalID: 4487019212594811190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_10"
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1194
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba9a451519bc6f50800000000000000
+      internalID: 6876074231290567347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_11"
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1205
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4990fe689f4e2880800000000000000
+      internalID: -8633875919507777206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_12"
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 1215
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00babf32a7bc37a60800000000000000
+      internalID: 7670698315792231168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_13"
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 1221
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40e852db2822b010800000000000000
+      internalID: 1203068219139088462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_14"
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1205
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ea8918aff637630800000000000000
+      internalID: 3923602822076608117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_15"
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 1195
+        width: 42
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698ba38646fd52540800000000000000
+      internalID: 4982634185093724310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_16"
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 1221
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109d5c1b1039515f0800000000000000
+      internalID: -786560924419499775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_17"
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 1195
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc45a6fa672ef360800000000000000
+      internalID: 7205239794197417145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_18"
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 1114
+        width: 81
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2da88183cc1d92f0800000000000000
+      internalID: -964583119169999574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_19"
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1213
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b8d20d0b4802e20800000000000000
+      internalID: 3323802419941182338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_20"
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1215
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3d1c925123e3cd0800000000000000
+      internalID: -2576566870333074474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_21"
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 1155
+        width: 40
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14afecde60b113550800000000000000
+      internalID: 6138717483656215105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_22"
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1213
+        width: 78
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79632b951d0ae35d0800000000000000
+      internalID: -3080848274061379945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_23"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1058
+        width: 125
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc4123f7482349f0800000000000000
+      internalID: -485500045339046662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_24"
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 0
+        width: 1213
+        height: 1198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a462bd4217dbe00800000000000000
+      internalID: 1062129490238786078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_25"
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1164
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22127a13115d047f0800000000000000
+      internalID: -630269678007672542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_26"
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1195
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4618b0fac372f4940800000000000000
+      internalID: 5282484029517168996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_27"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1189
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9710554dcb1cd120800000000000000
+      internalID: 2439855666573088668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_28"
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1152
+        width: 70
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c70c3f5d0a9e9e0800000000000000
+      internalID: -1591564152520803295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_29"
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 1181
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7094fb94ad016c670800000000000000
+      internalID: 8558546671590394119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_30"
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1197
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d8fae18893f34e0800000000000000
+      internalID: -1999816452736053903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_31"
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1190
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70bc38bce2f332d60800000000000000
+      internalID: 7864198844534475527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_32"
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1194
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af960ac344052210800000000000000
+      internalID: 1307455956019748774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_33"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1191
+        width: 32
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81dfac8c43e1fee70800000000000000
+      internalID: 9146562580268645656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_34"
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1195
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f11187f5bdc32740800000000000000
+      internalID: 5126166982302962167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_35"
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 1171
+        width: 50
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da17e473c877ec8b0800000000000000
+      internalID: -5130031481421401683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_36"
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 1187
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e255fcd3336979630800000000000000
+      internalID: 3933777946355914030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_37"
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 1132
+        width: 32
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751e36511de88ac00800000000000000
+      internalID: 912135953200701783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_38"
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1183
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9a83045250d0e80800000000000000
+      internalID: -8210900888077161988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_39"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1157
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad7678eb91d45160800000000000000
+      internalID: 7013460987272920490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_40"
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 1171
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab224ab9c20988460800000000000000
+      internalID: 7244198521889628858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_41"
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1179
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4daac4203f3f420800000000000000
+      internalID: 2662738995907843268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_42"
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 1181
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfedd2925566eee0800000000000000
+      internalID: -1232186042713509939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_43"
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1183
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed93930b483db460800000000000000
+      internalID: 7259020069224816107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_44"
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 1170
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77bfbb18a1365fa0800000000000000
+      internalID: -5812403670985230467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_45"
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 1177
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ffe9a36eee037e0800000000000000
+      internalID: -1787666379472699594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_46"
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1156
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b2c2a9edbd06c40800000000000000
+      internalID: 5503640493762554680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_47"
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 1172
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0af5286ae045ca0800000000000000
+      internalID: -6029177892827586364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_48"
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1183
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8e239be498cf5a0800000000000000
+      internalID: -6486158392112781118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_49"
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 1173
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11787feeebffb0650800000000000000
+      internalID: 6200330507523688209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_50"
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 1118
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ee36f0eb21b4320800000000000000
+      internalID: 2543147022092070521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_51"
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 1150
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2dab95ccdcb12590800000000000000
+      internalID: -7700666231432696531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_52"
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 1130
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe6a8ea4c1a28ec0800000000000000
+      internalID: -3566110088810041603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_53"
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 1106
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e95e84541e499b0800000000000000
+      internalID: -5074183192447705595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_54"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1123
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e781a2688da07920800000000000000
+      internalID: 2986077354228549609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_55"
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1130
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c788b81bf86dde0800000000000000
+      internalID: -1308700648991589362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_56"
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 1126
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e191e945938fd2370800000000000000
+      internalID: 8299562613430163742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_57"
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1100
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac900e8cbecba100800000000000000
+      internalID: 120417124287028392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_58"
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1092
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac45556f56bbc0140800000000000000
+      internalID: 4687327358784722122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_59"
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 949
+        width: 90
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b795c2d23b25fe0800000000000000
+      internalID: -1201701143955539198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_60"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1057
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66deb772f682d8b0800000000000000
+      internalID: -5128888649672370579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_61"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1005
+        width: 23
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645ab657366d86d80800000000000000
+      internalID: -8257114194123709114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_62"
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1038
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ccdaf543c3e3590800000000000000
+      internalID: -7692644917861036995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_63"
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1010
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccf8119ea7456b20800000000000000
+      internalID: 3126984331362893000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_64"
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1034
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54cc188c69f24cc0800000000000000
+      internalID: -3728143296973978529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_65"
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1019
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40a6db7860f238f0800000000000000
+      internalID: -562122671922962356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_66"
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 1046
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fa59f027e946cb0800000000000000
+      internalID: -4871594684183105738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_67"
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 899
+        width: 45
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d341e01b08ee09880800000000000000
+      internalID: -8606116651411303363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_68"
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 996
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b51ea7fad65d2030800000000000000
+      internalID: 3471526386230760885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_69"
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1004
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a3749d762e14de0800000000000000
+      internalID: -1350549477579605353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_70"
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 1000
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9ab3925f945fe60800000000000000
+      internalID: 7995378030773774768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_71"
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 998
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d7c2db830915d60800000000000000
+      internalID: 7877235796614085908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_72"
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 964
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248f4ed7b8d13b2f0800000000000000
+      internalID: -958389810749966270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_73"
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 857
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f3841f041d3a450800000000000000
+      internalID: 6098948397245939474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_74"
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 873
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be441c8e0a2186be0800000000000000
+      internalID: -1483915594909530901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_75"
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 859
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc77c4fbcfc8a5e0800000000000000
+      internalID: -1898038768044639013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_76"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 769
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d5c68da71c055b0800000000000000
+      internalID: -5381588821346591350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_77"
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 789
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f527fa37b1a9820800000000000000
+      internalID: 2925681091609255829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_78"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 740
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262aaf3db1ee27280800000000000000
+      internalID: -9046906898145959326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_79"
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 755
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e95467197e2e1d0800000000000000
+      internalID: -3322838963105456526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_80"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 714
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5451e81575b6c5980800000000000000
+      internalID: -8548839969881451195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_81"
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 722
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9264ef13f790f2a10800000000000000
+      internalID: 1886737210795771433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_82"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 628
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56706ec4f2ca5cb0800000000000000
+      internalID: -4874369289984903588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_83"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 562
+        width: 57
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb12bcbf2f98dea80800000000000000
+      internalID: -8435934850295586372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_84"
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 537
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a442bb64a6d3370800000000000000
+      internalID: 8303910139961035380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_85"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 519
+        width: 47
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5163dd8d49276e380800000000000000
+      internalID: -8942334026478438891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_86"
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 518
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9382701d9f354f10800000000000000
+      internalID: 2253277132387156892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_87"
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 477
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264fe6a7c4ba93720800000000000000
+      internalID: 2826478586111652962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_88"
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 489
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659eb358d0bcd9880800000000000000
+      internalID: -8602496454277469866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_89"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 435
+        width: 65
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162078d316fbd3100800000000000000
+      internalID: 89437991982269025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_90"
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 355
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab646531bd8125450800000000000000
+      internalID: 6075946176477546170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_91"
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 355
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478522261caf03880800000000000000
+      internalID: -8633124777187190668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_92"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 214
+        width: 71
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2259c6fe0370856b0800000000000000
+      internalID: -5307484254099434206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_93"
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 178
+        width: 33
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb6f65de5e89a8b0800000000000000
+      internalID: -5140420961707791428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_94"
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 198
+        width: 42
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea14d7d45c5439d30800000000000000
+      internalID: 4436966771600998830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_95"
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 227
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b040f8200afb49270800000000000000
+      internalID: 8256434710835561483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_96"
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 215
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84201abbfbc9a580800000000000000
+      internalID: -8815290513582185334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_97"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 183
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa997e47c7ff31a0800000000000000
+      internalID: -6827466074683237636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_98"
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 191
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269b9510577568d70800000000000000
+      internalID: 9045013061665667426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_99"
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 143
+        width: 41
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9491aa883981da0800000000000000
+      internalID: -5973862690528343614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_100"
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 184
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fc3c655d29eec40800000000000000
+      internalID: 5543529636321021704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_101"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 160
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f8ed0ea0cc55270800000000000000
+      internalID: 8238715440438611715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_102"
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 152
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511c61f105883a030800000000000000
+      internalID: 3504794812724723989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_103"
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 175
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67442034308a4610800000000000000
+      internalID: 1606237178745341803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_104"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 144
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9295cd9a024887110800000000000000
+      internalID: 1258901371673663785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_105"
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 144
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1cb5e47aa130c120800000000000000
+      internalID: 2431998406955482143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_106"
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 152
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f422766be9440a0800000000000000
+      internalID: -6898214222973219060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_107"
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 152
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda847603e45aeba0800000000000000
+      internalID: -6058937014630970657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_108"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ce1e0bb38a8e420800000000000000
+      internalID: 2659560554286410784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_109"
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 109
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc80d2aaaa7ec9980800000000000000
+      internalID: -8530688873961027380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_110"
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 90
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3602fcf93c278f6c0800000000000000
+      internalID: -4109408475450236829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_111"
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 118
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014af60e6856ce3c0800000000000000
+      internalID: -4328973511844453360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_112"
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 109
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0116d65d7ba138b60800000000000000
+      internalID: 7747065160869437712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_113"
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 110
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beddfc4f3a9390f50800000000000000
+      internalID: 6848068084743265771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_114"
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 110
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c5460ff0e979e20800000000000000
+      internalID: 3357325838522801256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_115"
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 117
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e0c17e26e42a530800000000000000
+      internalID: 3864737616928443989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_116"
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 15
+        width: 120
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26875ea7e0fe17cd0800000000000000
+      internalID: -2562003867526662046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_117"
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 92
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210e183c94914dbe0800000000000000
+      internalID: -1453508975130451950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_118"
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 83
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ee0b8dc2177dc80800000000000000
+      internalID: -8298039350978875747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_119"
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 39
+        width: 66
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9f50232577ac8b0800000000000000
+      internalID: -5131157630524982843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_120"
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 85
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc75518fafa231f60800000000000000
+      internalID: 8003788220159842252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_121"
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 85
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee28748fb491ec2c0800000000000000
+      internalID: -4409559171070459154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_122"
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 87
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f6276c0f5319690800000000000000
+      internalID: -7597231788159504503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_123"
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 87
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c664ebf32ca3500800000000000000
+      internalID: 376827097869872246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_124"
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 24
+        width: 21
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22a894b5f7543080800000000000000
+      internalID: -9208638625257315797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_125"
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 79
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95bf9f77c6d282c40800000000000000
+      internalID: 5487686089843538777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_126"
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 53
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8356be87de2864b0800000000000000
+      internalID: -5447052245957454965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_127"
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 75
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f79bb21799b5600800000000000000
+      internalID: 458128498452168588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_128"
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 79
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4dfc4708aa83fd60800000000000000
+      internalID: 7922828623756459339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_129"
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 49
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881b5096c2a06f520800000000000000
+      internalID: 2735385009530974600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_130"
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 54
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233d0aaeb3d013f90800000000000000
+      internalID: -6975779796829547726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_131"
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 49
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5986b15deeec16a0800000000000000
+      internalID: -6477039461020038819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_132"
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 56
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7211b295cdd5b04f0800000000000000
+      internalID: -861491702741135065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_133"
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 49
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3cc762299b96cb0800000000000000
+      internalID: -4870157484662406203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_134"
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 63
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa7a359c236eae10800000000000000
+      internalID: 2210813510218840826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_135"
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 49
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3dfc2afef9ce46d0800000000000000
+      internalID: -3004241804453413569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_136"
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 15
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f84428b15ec7af0800000000000000
+      internalID: -397190760803037281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_137"
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 29
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2f7393dd99d6510800000000000000
+      internalID: 1544059422684738270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_138"
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 30
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f099ff0d17414e730800000000000000
+      internalID: 4027366445846337807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_139"
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 38
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6ee19258dc6a940800000000000000
+      internalID: 5307155182706943649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_140"
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 33
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ee3df5c1a394de0800000000000000
+      internalID: -1348482719879532994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_141"
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 29
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430ae396dd51f5550800000000000000
+      internalID: 6151659656709054516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_142"
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 29
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f8bbf3c8ac49930800000000000000
+      internalID: 4149163860428558228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_143"
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 7
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a49e6d0b98a4ca50800000000000000
+      internalID: 6540537942747550883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_144"
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 21
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309bda44128230e20800000000000000
+      internalID: 3315537874026084611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_145"
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 15
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60667c7b0a6873810800000000000000
+      internalID: 1745011405465544198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_146"
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 17
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c3db60fab4af470800000000000000
+      internalID: 8429132867681729663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_147"
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 15
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9820c84fa182200800000000000000
+      internalID: 155403824767601109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_148"
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 6
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c41d9b0056c87b0800000000000000
+      internalID: -5220686814237340668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Buz K\xFCp\xFC \u0130konu_149"
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 0
+        width: 47
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed82d6d909c25210800000000000000
+      internalID: 1320338684868988395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Parlak Buz K\xFCp\xFC \u0130konu_0": 1475105740409528551
+      "Parlak Buz K\xFCp\xFC \u0130konu_1": -2232833821552361154
+      "Parlak Buz K\xFCp\xFC \u0130konu_10": 6876074231290567347
+      "Parlak Buz K\xFCp\xFC \u0130konu_100": 5543529636321021704
+      "Parlak Buz K\xFCp\xFC \u0130konu_101": 8238715440438611715
+      "Parlak Buz K\xFCp\xFC \u0130konu_102": 3504794812724723989
+      "Parlak Buz K\xFCp\xFC \u0130konu_103": 1606237178745341803
+      "Parlak Buz K\xFCp\xFC \u0130konu_104": 1258901371673663785
+      "Parlak Buz K\xFCp\xFC \u0130konu_105": 2431998406955482143
+      "Parlak Buz K\xFCp\xFC \u0130konu_106": -6898214222973219060
+      "Parlak Buz K\xFCp\xFC \u0130konu_107": -6058937014630970657
+      "Parlak Buz K\xFCp\xFC \u0130konu_108": 2659560554286410784
+      "Parlak Buz K\xFCp\xFC \u0130konu_109": -8530688873961027380
+      "Parlak Buz K\xFCp\xFC \u0130konu_11": -8633875919507777206
+      "Parlak Buz K\xFCp\xFC \u0130konu_110": -4109408475450236829
+      "Parlak Buz K\xFCp\xFC \u0130konu_111": -4328973511844453360
+      "Parlak Buz K\xFCp\xFC \u0130konu_112": 7747065160869437712
+      "Parlak Buz K\xFCp\xFC \u0130konu_113": 6848068084743265771
+      "Parlak Buz K\xFCp\xFC \u0130konu_114": 3357325838522801256
+      "Parlak Buz K\xFCp\xFC \u0130konu_115": 3864737616928443989
+      "Parlak Buz K\xFCp\xFC \u0130konu_116": -2562003867526662046
+      "Parlak Buz K\xFCp\xFC \u0130konu_117": -1453508975130451950
+      "Parlak Buz K\xFCp\xFC \u0130konu_118": -8298039350978875747
+      "Parlak Buz K\xFCp\xFC \u0130konu_119": -5131157630524982843
+      "Parlak Buz K\xFCp\xFC \u0130konu_12": 7670698315792231168
+      "Parlak Buz K\xFCp\xFC \u0130konu_120": 8003788220159842252
+      "Parlak Buz K\xFCp\xFC \u0130konu_121": -4409559171070459154
+      "Parlak Buz K\xFCp\xFC \u0130konu_122": -7597231788159504503
+      "Parlak Buz K\xFCp\xFC \u0130konu_123": 376827097869872246
+      "Parlak Buz K\xFCp\xFC \u0130konu_124": -9208638625257315797
+      "Parlak Buz K\xFCp\xFC \u0130konu_125": 5487686089843538777
+      "Parlak Buz K\xFCp\xFC \u0130konu_126": -5447052245957454965
+      "Parlak Buz K\xFCp\xFC \u0130konu_127": 458128498452168588
+      "Parlak Buz K\xFCp\xFC \u0130konu_128": 7922828623756459339
+      "Parlak Buz K\xFCp\xFC \u0130konu_129": 2735385009530974600
+      "Parlak Buz K\xFCp\xFC \u0130konu_13": 1203068219139088462
+      "Parlak Buz K\xFCp\xFC \u0130konu_130": -6975779796829547726
+      "Parlak Buz K\xFCp\xFC \u0130konu_131": -6477039461020038819
+      "Parlak Buz K\xFCp\xFC \u0130konu_132": -861491702741135065
+      "Parlak Buz K\xFCp\xFC \u0130konu_133": -4870157484662406203
+      "Parlak Buz K\xFCp\xFC \u0130konu_134": 2210813510218840826
+      "Parlak Buz K\xFCp\xFC \u0130konu_135": -3004241804453413569
+      "Parlak Buz K\xFCp\xFC \u0130konu_136": -397190760803037281
+      "Parlak Buz K\xFCp\xFC \u0130konu_137": 1544059422684738270
+      "Parlak Buz K\xFCp\xFC \u0130konu_138": 4027366445846337807
+      "Parlak Buz K\xFCp\xFC \u0130konu_139": 5307155182706943649
+      "Parlak Buz K\xFCp\xFC \u0130konu_14": 3923602822076608117
+      "Parlak Buz K\xFCp\xFC \u0130konu_140": -1348482719879532994
+      "Parlak Buz K\xFCp\xFC \u0130konu_141": 6151659656709054516
+      "Parlak Buz K\xFCp\xFC \u0130konu_142": 4149163860428558228
+      "Parlak Buz K\xFCp\xFC \u0130konu_143": 6540537942747550883
+      "Parlak Buz K\xFCp\xFC \u0130konu_144": 3315537874026084611
+      "Parlak Buz K\xFCp\xFC \u0130konu_145": 1745011405465544198
+      "Parlak Buz K\xFCp\xFC \u0130konu_146": 8429132867681729663
+      "Parlak Buz K\xFCp\xFC \u0130konu_147": 155403824767601109
+      "Parlak Buz K\xFCp\xFC \u0130konu_148": -5220686814237340668
+      "Parlak Buz K\xFCp\xFC \u0130konu_149": 1320338684868988395
+      "Parlak Buz K\xFCp\xFC \u0130konu_15": 4982634185093724310
+      "Parlak Buz K\xFCp\xFC \u0130konu_16": -786560924419499775
+      "Parlak Buz K\xFCp\xFC \u0130konu_17": 7205239794197417145
+      "Parlak Buz K\xFCp\xFC \u0130konu_18": -964583119169999574
+      "Parlak Buz K\xFCp\xFC \u0130konu_19": 3323802419941182338
+      "Parlak Buz K\xFCp\xFC \u0130konu_2": -5590537842843156349
+      "Parlak Buz K\xFCp\xFC \u0130konu_20": -2576566870333074474
+      "Parlak Buz K\xFCp\xFC \u0130konu_21": 6138717483656215105
+      "Parlak Buz K\xFCp\xFC \u0130konu_22": -3080848274061379945
+      "Parlak Buz K\xFCp\xFC \u0130konu_23": -485500045339046662
+      "Parlak Buz K\xFCp\xFC \u0130konu_24": 1062129490238786078
+      "Parlak Buz K\xFCp\xFC \u0130konu_25": -630269678007672542
+      "Parlak Buz K\xFCp\xFC \u0130konu_26": 5282484029517168996
+      "Parlak Buz K\xFCp\xFC \u0130konu_27": 2439855666573088668
+      "Parlak Buz K\xFCp\xFC \u0130konu_28": -1591564152520803295
+      "Parlak Buz K\xFCp\xFC \u0130konu_29": 8558546671590394119
+      "Parlak Buz K\xFCp\xFC \u0130konu_3": 2946658367834885172
+      "Parlak Buz K\xFCp\xFC \u0130konu_30": -1999816452736053903
+      "Parlak Buz K\xFCp\xFC \u0130konu_31": 7864198844534475527
+      "Parlak Buz K\xFCp\xFC \u0130konu_32": 1307455956019748774
+      "Parlak Buz K\xFCp\xFC \u0130konu_33": 9146562580268645656
+      "Parlak Buz K\xFCp\xFC \u0130konu_34": 5126166982302962167
+      "Parlak Buz K\xFCp\xFC \u0130konu_35": -5130031481421401683
+      "Parlak Buz K\xFCp\xFC \u0130konu_36": 3933777946355914030
+      "Parlak Buz K\xFCp\xFC \u0130konu_37": 912135953200701783
+      "Parlak Buz K\xFCp\xFC \u0130konu_38": -8210900888077161988
+      "Parlak Buz K\xFCp\xFC \u0130konu_39": 7013460987272920490
+      "Parlak Buz K\xFCp\xFC \u0130konu_4": -2579882388431093532
+      "Parlak Buz K\xFCp\xFC \u0130konu_40": 7244198521889628858
+      "Parlak Buz K\xFCp\xFC \u0130konu_41": 2662738995907843268
+      "Parlak Buz K\xFCp\xFC \u0130konu_42": -1232186042713509939
+      "Parlak Buz K\xFCp\xFC \u0130konu_43": 7259020069224816107
+      "Parlak Buz K\xFCp\xFC \u0130konu_44": -5812403670985230467
+      "Parlak Buz K\xFCp\xFC \u0130konu_45": -1787666379472699594
+      "Parlak Buz K\xFCp\xFC \u0130konu_46": 5503640493762554680
+      "Parlak Buz K\xFCp\xFC \u0130konu_47": -6029177892827586364
+      "Parlak Buz K\xFCp\xFC \u0130konu_48": -6486158392112781118
+      "Parlak Buz K\xFCp\xFC \u0130konu_49": 6200330507523688209
+      "Parlak Buz K\xFCp\xFC \u0130konu_5": -7520873582189875008
+      "Parlak Buz K\xFCp\xFC \u0130konu_50": 2543147022092070521
+      "Parlak Buz K\xFCp\xFC \u0130konu_51": -7700666231432696531
+      "Parlak Buz K\xFCp\xFC \u0130konu_52": -3566110088810041603
+      "Parlak Buz K\xFCp\xFC \u0130konu_53": -5074183192447705595
+      "Parlak Buz K\xFCp\xFC \u0130konu_54": 2986077354228549609
+      "Parlak Buz K\xFCp\xFC \u0130konu_55": -1308700648991589362
+      "Parlak Buz K\xFCp\xFC \u0130konu_56": 8299562613430163742
+      "Parlak Buz K\xFCp\xFC \u0130konu_57": 120417124287028392
+      "Parlak Buz K\xFCp\xFC \u0130konu_58": 4687327358784722122
+      "Parlak Buz K\xFCp\xFC \u0130konu_59": -1201701143955539198
+      "Parlak Buz K\xFCp\xFC \u0130konu_6": -5637872443499467693
+      "Parlak Buz K\xFCp\xFC \u0130konu_60": -5128888649672370579
+      "Parlak Buz K\xFCp\xFC \u0130konu_61": -8257114194123709114
+      "Parlak Buz K\xFCp\xFC \u0130konu_62": -7692644917861036995
+      "Parlak Buz K\xFCp\xFC \u0130konu_63": 3126984331362893000
+      "Parlak Buz K\xFCp\xFC \u0130konu_64": -3728143296973978529
+      "Parlak Buz K\xFCp\xFC \u0130konu_65": -562122671922962356
+      "Parlak Buz K\xFCp\xFC \u0130konu_66": -4871594684183105738
+      "Parlak Buz K\xFCp\xFC \u0130konu_67": -8606116651411303363
+      "Parlak Buz K\xFCp\xFC \u0130konu_68": 3471526386230760885
+      "Parlak Buz K\xFCp\xFC \u0130konu_69": -1350549477579605353
+      "Parlak Buz K\xFCp\xFC \u0130konu_7": 584763119899932902
+      "Parlak Buz K\xFCp\xFC \u0130konu_70": 7995378030773774768
+      "Parlak Buz K\xFCp\xFC \u0130konu_71": 7877235796614085908
+      "Parlak Buz K\xFCp\xFC \u0130konu_72": -958389810749966270
+      "Parlak Buz K\xFCp\xFC \u0130konu_73": 6098948397245939474
+      "Parlak Buz K\xFCp\xFC \u0130konu_74": -1483915594909530901
+      "Parlak Buz K\xFCp\xFC \u0130konu_75": -1898038768044639013
+      "Parlak Buz K\xFCp\xFC \u0130konu_76": -5381588821346591350
+      "Parlak Buz K\xFCp\xFC \u0130konu_77": 2925681091609255829
+      "Parlak Buz K\xFCp\xFC \u0130konu_78": -9046906898145959326
+      "Parlak Buz K\xFCp\xFC \u0130konu_79": -3322838963105456526
+      "Parlak Buz K\xFCp\xFC \u0130konu_8": 1759603343955330104
+      "Parlak Buz K\xFCp\xFC \u0130konu_80": -8548839969881451195
+      "Parlak Buz K\xFCp\xFC \u0130konu_81": 1886737210795771433
+      "Parlak Buz K\xFCp\xFC \u0130konu_82": -4874369289984903588
+      "Parlak Buz K\xFCp\xFC \u0130konu_83": -8435934850295586372
+      "Parlak Buz K\xFCp\xFC \u0130konu_84": 8303910139961035380
+      "Parlak Buz K\xFCp\xFC \u0130konu_85": -8942334026478438891
+      "Parlak Buz K\xFCp\xFC \u0130konu_86": 2253277132387156892
+      "Parlak Buz K\xFCp\xFC \u0130konu_87": 2826478586111652962
+      "Parlak Buz K\xFCp\xFC \u0130konu_88": -8602496454277469866
+      "Parlak Buz K\xFCp\xFC \u0130konu_89": 89437991982269025
+      "Parlak Buz K\xFCp\xFC \u0130konu_9": 4487019212594811190
+      "Parlak Buz K\xFCp\xFC \u0130konu_90": 6075946176477546170
+      "Parlak Buz K\xFCp\xFC \u0130konu_91": -8633124777187190668
+      "Parlak Buz K\xFCp\xFC \u0130konu_92": -5307484254099434206
+      "Parlak Buz K\xFCp\xFC \u0130konu_93": -5140420961707791428
+      "Parlak Buz K\xFCp\xFC \u0130konu_94": 4436966771600998830
+      "Parlak Buz K\xFCp\xFC \u0130konu_95": 8256434710835561483
+      "Parlak Buz K\xFCp\xFC \u0130konu_96": -8815290513582185334
+      "Parlak Buz K\xFCp\xFC \u0130konu_97": -6827466074683237636
+      "Parlak Buz K\xFCp\xFC \u0130konu_98": 9045013061665667426
+      "Parlak Buz K\xFCp\xFC \u0130konu_99": -5973862690528343614
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

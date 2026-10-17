@@ -1,0 +1,459 @@
+fileFormatVersion: 2
+guid: dc49f17f4731e084c9ea58d33ec2fc30
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8825377648931353665
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_0"
+  - first:
+      213: 5048688032973211862
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_1"
+  - first:
+      213: 8123135768281105920
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_2"
+  - first:
+      213: -2625808918864613948
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_3"
+  - first:
+      213: -3794197481633615187
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_4"
+  - first:
+      213: -5089368916302541847
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_5"
+  - first:
+      213: -3311912086923346605
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_6"
+  - first:
+      213: -105110381676027590
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_7"
+  - first:
+      213: 1408389504438895020
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_8"
+  - first:
+      213: -4683469891040461841
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_9"
+  - first:
+      213: 3715590106746447445
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_10"
+  - first:
+      213: 7735899306697324821
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_11"
+  - first:
+      213: -1772892688352197313
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_12"
+  - first:
+      213: -3150972298620335888
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_13"
+  - first:
+      213: -21849429861204306
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_14"
+  - first:
+      213: 781025996408564497
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_15"
+  - first:
+      213: 1900068639185704639
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_16"
+  - first:
+      213: 4243374489663925496
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_17"
+  - first:
+      213: -8528730927462844960
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_18"
+  - first:
+      213: -2489889822614275942
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_19"
+  - first:
+      213: 3994372427867874219
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_20"
+  - first:
+      213: -4677269252315388262
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_21"
+  - first:
+      213: 6907328786696591100
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_22"
+  - first:
+      213: 435674869958079069
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_23"
+  - first:
+      213: 3718904968390381234
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_24"
+  - first:
+      213: -2803970835266103333
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_25"
+  - first:
+      213: 1511943152281057281
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_26"
+  - first:
+      213: -7843740909460018294
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_27"
+  - first:
+      213: -7390279142471877482
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_28"
+  - first:
+      213: -4863976577962497049
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_29"
+  - first:
+      213: -2131988247858498896
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_30"
+  - first:
+      213: -2605464513165456190
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_31"
+  - first:
+      213: 368743262497362075
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_32"
+  - first:
+      213: -542834005349358117
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_33"
+  - first:
+      213: -2267568989329997027
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_34"
+  - first:
+      213: 5828437939980653670
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_35"
+  - first:
+      213: -8731987874584205570
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_36"
+  - first:
+      213: -7508940683587978983
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_37"
+  - first:
+      213: -2803761431195149883
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_38"
+  - first:
+      213: -5424238036625475853
+    second: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_39"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144b93d763a0a7a70800000000000000
+      internalID: 8825377648931353665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_1"
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d84223540b801640800000000000000
+      internalID: 5048688032973211862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_2"
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0064aaa61fc2bb070800000000000000
+      internalID: 8123135768281105920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_3"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cda50f43b04f8bd0800000000000000
+      internalID: -2625808918864613948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_4"
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2fb833e7d485bc0800000000000000
+      internalID: -3794197481633615187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_5"
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb4fdc6fedee59b0800000000000000
+      internalID: -5089368916302541847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_6"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d7c931189b902d0800000000000000
+      internalID: -3311912086923346605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_7"
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31aefd2aa29a8ef0800000000000000
+      internalID: -105110381676027590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_8"
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca10875daca9b8310800000000000000
+      internalID: 1408389504438895020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e01fd41157edb5047b1656f2babfc157
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":418.0,"y":418.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_0": 8825377648931353665
+      "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_1": 5048688032973211862
+      "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_2": 8123135768281105920
+      "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_3": -2625808918864613948
+      "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_4": -3794197481633615187
+      "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_5": -5089368916302541847
+      "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_6": -3311912086923346605
+      "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_7": -105110381676027590
+      "Buz K\xFCp\xFCn\xFCn Par\xE7alanma Animasyonu_8": 1408389504438895020
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -603,6 +603,7 @@ public class FlowerClickMoveController : MonoBehaviour
             yield return new WaitForSeconds(completeDelayBetweenFlowers);
         }
         column.SetCompleted();
+        backMoveButton.Clickable(false);
         yield return new WaitUntil(() => completedCount >= moveOrderTopToBottom.Count);
         LevelLoader.Instance.NotifyColumnCompleted(column);
         LevelLoader.Instance.ControllEmptyColumn();

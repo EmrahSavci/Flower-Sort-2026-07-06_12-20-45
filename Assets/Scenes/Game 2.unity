@@ -1439,6 +1439,7 @@ MonoBehaviour:
   coinEarnAnimation: {fileID: 90922378}
   coinAnimationStartPos: {fileID: 1802347979}
   nextButton: {fileID: 116486115}
+  levelEarnCoinText: {fileID: 501732463}
   settingsPanel: {fileID: 1620924250}
   boosterPanel: {fileID: 1568382054}
   confettiDelay: 2
@@ -1448,7 +1449,7 @@ MonoBehaviour:
   rewardedAds: {fileID: 1379075082}
   doubleRewardButton: {fileID: 256853308}
   doubleRewardLabel: {fileID: 211712532}
-  levelRewardCoins: 100
+  levelRewardCoins: 200
   earnCoinPanel: {fileID: 813918338}
   earnCoinText: {fileID: 1251432754}
   rewardCoinSpawnPos: {fileID: 1382463534}
@@ -2920,7 +2921,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &196382655
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3495,7 +3496,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &256853307
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3965,7 +3966,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &288755028
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6922,7 +6923,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &570388205
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6966,7 +6967,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 570388206}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1620924250}
+        m_TargetAssemblyTypeName: settings, Assembly-CSharp
+        m_MethodName: Privacy
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &570388206
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8463,7 +8476,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 14.5, y: -86.29999}
+  m_AnchoredPosition: {x: 14.5000305, y: -86.29999}
   m_SizeDelta: {x: 311.92, y: 120.59}
   m_Pivot: {x: 1, y: 1}
 --- !u!114 &688598548
@@ -10049,7 +10062,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -3.3000488, y: 0}
+  m_AnchoredPosition: {x: -3.3000793, y: 0}
   m_SizeDelta: {x: 40.6, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &813918338
@@ -12270,7 +12283,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -3.3000488, y: 0}
+  m_AnchoredPosition: {x: -3.3000793, y: 0}
   m_SizeDelta: {x: 40.6, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &987131370
@@ -12663,7 +12676,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.50462824, y: 0.100562476}
   m_AnchorMax: {x: 0.8756691, y: 0.21283342}
-  m_AnchoredPosition: {x: 5, y: -1.6400146}
+  m_AnchoredPosition: {x: 5, y: -1.6398926}
   m_SizeDelta: {x: 10.47998, y: 3.619995}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1049721059
@@ -14663,7 +14676,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.2528333, y: 0}
   m_AnchorMax: {x: 0.74, y: 0.16129275}
-  m_AnchoredPosition: {x: 0, y: 442.99997}
+  m_AnchoredPosition: {x: 0, y: 443}
   m_SizeDelta: {x: -102.69, y: -118.15}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1191291269
@@ -15705,8 +15718,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 163.29501, y: -84.685}
-  m_SizeDelta: {x: 326.59003, y: 169.37}
+  m_AnchoredPosition: {x: 343.89, y: -84.685}
+  m_SizeDelta: {x: 687.78, y: 169.37}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1267460020
 MonoBehaviour:
@@ -17342,7 +17355,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1379075082
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19828,6 +19841,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 097c163adad37ab4b83dfff9ff927edf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::settings
+  privacyPolicyUrl: https://sites.google.com/view/emrahsavci/ana-sayfa
   LevelFlow: {fileID: 90922375}
   panelGroup: {fileID: 1620924251}
   soundManager: {fileID: 1617527651}
@@ -20522,7 +20536,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.24614815, y: 0}
   m_AnchorMax: {x: 0.7397407, y: 0.61056805}
-  m_AnchoredPosition: {x: 0.7800293, y: -30.789978}
+  m_AnchoredPosition: {x: 0.7800293, y: -30.79004}
   m_SizeDelta: {x: 3.9799805, y: 61.21997}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1640287437
@@ -24216,7 +24230,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.09522766}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.00024414062, y: -91.41899}
+  m_AnchoredPosition: {x: -0.00024414062, y: -91.41901}
   m_SizeDelta: {x: 0, y: 182.84}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &2041617285
@@ -25493,7 +25507,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelLoader
   isTestLevel: 0
-  testLevelIndex: 175
+  testLevelIndex: 10
   currentLevelData: {fileID: 11400000, guid: 53ef53e8c2428a94ba813996349bf694, type: 2}
   sceneColumns: []
   columnsParent: {fileID: 1502507471}

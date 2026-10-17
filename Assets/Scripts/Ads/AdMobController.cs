@@ -25,6 +25,8 @@ public sealed class AdMobController : MonoBehaviour
         RefreshPrivacyButton();
         if (useTestAds || Application.isEditor) InitializeSdk();
         else RequestConsent();
+
+        
     }
 
     public void Post(Action callback) { if (!destroyed) callbacks.Enqueue(callback); }

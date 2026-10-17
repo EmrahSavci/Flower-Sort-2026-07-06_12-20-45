@@ -1,0 +1,543 @@
+fileFormatVersion: 2
+guid: e64034061a0895e4da08ba244610adf0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2287116342731027269
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_0"
+  - first:
+      213: -5038292277124371732
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_1"
+  - first:
+      213: -213017659762193169
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_2"
+  - first:
+      213: -458101392598583257
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_3"
+  - first:
+      213: 1609013897990129346
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_4"
+  - first:
+      213: 3210494115617178818
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_5"
+  - first:
+      213: 6275609815559901024
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_6"
+  - first:
+      213: -399964375689663378
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_7"
+  - first:
+      213: 4217206209923051657
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_8"
+  - first:
+      213: 7483577141721850199
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_9"
+  - first:
+      213: -771150999842899310
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_10"
+  - first:
+      213: 8419455797757102168
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_11"
+  - first:
+      213: -2822397588585948462
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_12"
+  - first:
+      213: -4158508298535437393
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_13"
+  - first:
+      213: -5355362292419075987
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_14"
+  - first:
+      213: -2022937821118825765
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_15"
+  - first:
+      213: 8041550325207649595
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_16"
+  - first:
+      213: -3316320091154581259
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_17"
+  - first:
+      213: -7845790428458282496
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_18"
+  - first:
+      213: 2419400880273812406
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_19"
+  - first:
+      213: -1678572836353870777
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_20"
+  - first:
+      213: -4463724057570923968
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_21"
+  - first:
+      213: 6869966179908192992
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_22"
+  - first:
+      213: 4589410095400155151
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_23"
+  - first:
+      213: -2437081104543881797
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_24"
+  - first:
+      213: 3727544967734879392
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_25"
+  - first:
+      213: 2437557495336107925
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_26"
+  - first:
+      213: 7843155321649895268
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_27"
+  - first:
+      213: 1343314789901098917
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_28"
+  - first:
+      213: 7137506970257074709
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_29"
+  - first:
+      213: 3945783381220838617
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_30"
+  - first:
+      213: -8370227125723022052
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_31"
+  - first:
+      213: -2242546538676193502
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_32"
+  - first:
+      213: -3797092425124689549
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_33"
+  - first:
+      213: 2392337691738959038
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_34"
+  - first:
+      213: 5663191196884548160
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_35"
+  - first:
+      213: -1232838772325838228
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_36"
+  - first:
+      213: -8389220256060391713
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_37"
+  - first:
+      213: -2867412400905517664
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_38"
+  - first:
+      213: 751589770810798352
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_39"
+  - first:
+      213: -6064391500458628181
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_40"
+  - first:
+      213: -5410413167531018237
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_41"
+  - first:
+      213: 4178340631581285149
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_42"
+  - first:
+      213: -8344108354687142262
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_43"
+  - first:
+      213: 5691513596867054950
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_44"
+  - first:
+      213: 4079528832288204531
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_45"
+  - first:
+      213: 4610022873054749625
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_46"
+  - first:
+      213: -7499546737194681466
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_47"
+  - first:
+      213: 4770592510651353571
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_48"
+  - first:
+      213: -4022303213838556118
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_49"
+  - first:
+      213: -1814428326017625570
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_50"
+  - first:
+      213: 8348703234462153360
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_51"
+  - first:
+      213: -7341289044088521201
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_52"
+  - first:
+      213: 4427541555185428517
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_53"
+  - first:
+      213: 436075577676377970
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_54"
+  - first:
+      213: 1052814526555586062
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_55"
+  - first:
+      213: 7088182480868795540
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_56"
+  - first:
+      213: 711318290947484608
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_57"
+  - first:
+      213: -8813476464932328718
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_58"
+  - first:
+      213: -7260618473264775590
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_59"
+  - first:
+      213: -8908297505965489950
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_60"
+  - first:
+      213: 7415357802401176899
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_61"
+  - first:
+      213: -7117858965236889744
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_62"
+  - first:
+      213: -7656265717164458934
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_63"
+  - first:
+      213: -5144403386509701131
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_64"
+  - first:
+      213: -4757257872354613062
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_65"
+  - first:
+      213: 3627644971525172223
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_66"
+  - first:
+      213: 4685674071972611452
+    second: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_67"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbcc68fcdc78240e0800000000000000
+      internalID: -2287116342731027269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_1"
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea68633ed3641ab0800000000000000
+      internalID: -5038292277124371732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_2"
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec4dfa21953b0df0800000000000000
+      internalID: -213017659762193169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_3"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728bc07e53f74a9f0800000000000000
+      internalID: -458101392598583257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_4"
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c64e548d9d545610800000000000000
+      internalID: 1609013897990129346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_5"
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c408d26367fd8c20800000000000000
+      internalID: 3210494115617178818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_6"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f076da0e1771750800000000000000
+      internalID: 6275609815559901024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_7"
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ce438f48a037af0800000000000000
+      internalID: -399964375689663378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dokuz Par\xE7al\u0131 Buz Kristali Seti_8"
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980f80744b6868a30800000000000000
+      internalID: 4217206209923051657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7e93f39b97228384d8f38783e50c347b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":418.0,"y":418.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "Dokuz Par\xE7al\u0131 Buz Kristali Seti_0": -2287116342731027269
+      "Dokuz Par\xE7al\u0131 Buz Kristali Seti_1": -5038292277124371732
+      "Dokuz Par\xE7al\u0131 Buz Kristali Seti_2": -213017659762193169
+      "Dokuz Par\xE7al\u0131 Buz Kristali Seti_3": -458101392598583257
+      "Dokuz Par\xE7al\u0131 Buz Kristali Seti_4": 1609013897990129346
+      "Dokuz Par\xE7al\u0131 Buz Kristali Seti_5": 3210494115617178818
+      "Dokuz Par\xE7al\u0131 Buz Kristali Seti_6": 6275609815559901024
+      "Dokuz Par\xE7al\u0131 Buz Kristali Seti_7": -399964375689663378
+      "Dokuz Par\xE7al\u0131 Buz Kristali Seti_8": 4217206209923051657
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

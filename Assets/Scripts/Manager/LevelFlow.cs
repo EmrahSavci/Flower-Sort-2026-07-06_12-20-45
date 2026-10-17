@@ -27,6 +27,7 @@ public class LevelFlow : MonoBehaviour
     [SerializeField] private CoinEarnAnimation coinEarnAnimation;
     [SerializeField] private RectTransform coinAnimationStartPos;
     [SerializeField] private Button nextButton;
+    [SerializeField] private TextMeshProUGUI levelEarnCoinText;
     [SerializeField] private settings settingsPanel;
     [SerializeField] private BoosterBuyPanel boosterPanel;
     [SerializeField] private float confettiDelay = 2f;
@@ -84,6 +85,7 @@ public class LevelFlow : MonoBehaviour
     private void Start() { 
        
        LoadingScene();
+        levelEarnCoinText.text =levelRewardCoins.ToString();
     }
     async void LoadingScene()
     {
@@ -177,7 +179,7 @@ public class LevelFlow : MonoBehaviour
         else running = loader.LoadLevel(GameData.LevelIndex);
         foreach(var booster in gameIn.GetComponentsInChildren<BoosterBase>(true)) booster.BoosterData();
         if (!running) ShowMenu();
-        else if (!tutorial && bannerAds != null) bannerAds.Show();
+      //  else if (!tutorial && bannerAds != null) bannerAds.Show();
         
     }
     public void FinishTutorial()
@@ -218,7 +220,7 @@ public class LevelFlow : MonoBehaviour
         rewardText.text = rewardClaim.amount.ToString();
         topPanel.SetActive(false);
         celebration = StartCoroutine(Celebrate());
-        
+        YsoCorp.GameUtils.YCManager.instance.OnGameFinished(true);
     }
     private void OnLevelFailed()
     {

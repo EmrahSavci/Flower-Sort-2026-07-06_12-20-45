@@ -1,4 +1,4 @@
-#if UNITY_IOS || UNITY_TVOS
+#if UNITY_IOS
 using System.Runtime.InteropServices;
 
 namespace GameAnalyticsSDK.iOS

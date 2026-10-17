@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 119e41a94683ffb498abe5fbbcc01ccc, type: 3}
+  m_Name: Level_001
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 1
+  moveLimit: 20
+  columnCapacity: 4
+  columnCount: 5
+  flowerScale: 130
+  flowerColumn: {fileID: 1134204297883151237, guid: fb0a0ac5f9107bc4b99b84c64c2a38a7, type: 3}
+  columns:
+  - rowIndex: 0
+    columnIndex: 0
+    hasCup: 1
+    isEmptyColumn: 0
+    targetCupColor: 3
+    hiddenFlowerTargetColor: 12
+    hiddenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c000000
+    flowersBottomToTop: 03000000030000000300000006000000
+  - rowIndex: 0
+    columnIndex: 1
+    hasCup: 1
+    isEmptyColumn: 0
+    targetCupColor: 8
+    hiddenFlowerTargetColor: 12
+    hiddenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c000000
+    flowersBottomToTop: 08000000080000000800000003000000
+  - rowIndex: 0
+    columnIndex: 2
+    hasCup: 1
+    isEmptyColumn: 0
+    targetCupColor: 7
+    hiddenFlowerTargetColor: 12
+    hiddenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c000000
+    flowersBottomToTop: 07000000070000000700000008000000
+  - rowIndex: 0
+    columnIndex: 3
+    hasCup: 1
+    isEmptyColumn: 0
+    targetCupColor: 6
+    hiddenFlowerTargetColor: 12
+    hiddenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c000000
+    flowersBottomToTop: 06000000060000000600000007000000
+  - rowIndex: 0
+    columnIndex: 4
+    hasCup: 0
+    isEmptyColumn: 1
+    targetCupColor: 12
+    hiddenFlowerTargetColor: 12
+    hiddenFlowerColorsBottomToTop: 
+    flowersBottomToTop: 

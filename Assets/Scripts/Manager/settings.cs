@@ -10,6 +10,7 @@ public class settings : MonoBehaviour
     public static bool SoundEnabled => GameData.SoundEnabled;
     public static bool MusicEnabled => GameData.MusicEnabled;
     public static bool VibrationEnabled => GameData.VibrationEnabled;
+    public string privacyPolicyUrl;
 
     [System.Serializable]
     public class SwitchView
@@ -120,6 +121,10 @@ public class settings : MonoBehaviour
     private static void Save(string key, bool enabled)
     {
         GameData.SetSetting(key, enabled);
+    }
+    public void Privacy()
+    {
+        Application.OpenURL(privacyPolicyUrl);
     }
 }
 

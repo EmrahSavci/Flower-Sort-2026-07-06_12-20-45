@@ -42,12 +42,12 @@ public class LevelCompletePanel : MonoBehaviour
         for (int i = 0; i < stars.Length; i++)
             LeanTween.scale(stars[i], Vector3.one, 0.5f).setEase(LeanTweenType.easeOutBack).setDelay(i * 0.4f);
             
-        LeanTween.scale(rewardButton, Vector3.one, 0.5f).setEase(LeanTweenType.easeOutBack).setDelay(1f).setOnComplete(()=>
-        {
-            LeanTween.scale(rewardButton, Vector3.one * 1.1f, 0.5f).setLoopPingPong();
-        });
+        //LeanTween.scale(rewardButton, Vector3.one, 0.5f).setEase(LeanTweenType.easeOutBack).setDelay(1f).setOnComplete(()=>
+        //{
+        //    LeanTween.scale(rewardButton, Vector3.one * 1.1f, 0.5f).setLoopPingPong();
+        //});
 
-        await UniTask.Delay(2000);
+        await UniTask.Delay(500);
         LeanTween.scale(mainMenuButton, Vector3.one, 0.5f).setEase(LeanTweenType.easeOutBack).setDelay(1.2f);
         LeanTween.scale(nextButton, Vector3.one, 0.5f).setEase(LeanTweenType.easeOutBack).setDelay(1.4f);
     }
