@@ -384,20 +384,6 @@ public class FlowerClickMoveController : MonoBehaviour
         sourceColumn.RemoveGroup(cutGroupBottomToTop);
 
 
-        // Kaynak column'da Gray çiçek ortaya çıktıysa aç.
-        FlowerItem sourceTopFlower =
-            sourceColumn.GetTopFlower();
-
-        if (sourceTopFlower != null &&
-            sourceTopFlower.colorId == FlowerColorId.Gray)
-        {
-            sourceColumn.TryChangeTopGrayFlowerColor(
-                sourceTopFlower.hiddenColorId,
-                flowerSpriteDatabase
-            );
-        }
-
-
         // Alt tarafta kalan çiçekleri yeniden diz.
         sourceColumn.Arrange(true);
 
@@ -452,6 +438,9 @@ public class FlowerClickMoveController : MonoBehaviour
             () => completedCount >= moveOrder.Count
         );
 
+
+        // YENI - Cicekler fiziksel olarak gittikten sonra buz animasyonunu bekle.
+        yield return sourceColumn.RevealExposedTop();
 
         // Hedef normal renkli column değil,
         // boş yardımcı sarmaşık olduğu için
@@ -512,24 +501,6 @@ public class FlowerClickMoveController : MonoBehaviour
 
         sourceColumn.RemoveGroup(moveGroupBottomToTop);
 
-        // Seçilen çiçekler kaynak column'dan çıktıktan sonra,
-        // kaynak column'da kalan en üst çiçeği kontrol ediyoruz.
-        FlowerItem sourceTopFlower = sourceColumn.GetTopFlower();
-
-        if (sourceTopFlower != null)
-        {
-            Debug.Log("Kaynak column yeni en üst çiçek: " + sourceTopFlower.colorId);
-
-            if (sourceTopFlower.colorId == FlowerColorId.Gray)
-            {
-                sourceColumn.TryChangeTopGrayFlowerColor(
-                    sourceTopFlower.hiddenColorId,
-                    flowerSpriteDatabase
-                );
-
-                Debug.Log("Gray çiçek açıldı ve rengi değiştirildi: " + grayUnlockColor);
-            }
-        }
         sourceColumn.Arrange(true);
 
         List<FlowerItem> moveOrderTopToBottom = new List<FlowerItem>(moveGroupBottomToTop);
@@ -559,6 +530,9 @@ public class FlowerClickMoveController : MonoBehaviour
         yield return new WaitUntil(() => completedCount >= moveOrderTopToBottom.Count);
 
        
+        // YENI - Buz kirilma animasyonu bitmeden oyuncuya sonraki hamleyi acma.
+        yield return sourceColumn.RevealExposedTop();
+
         // Hedef column tamamen dolduysa ve tek renk olduysa saksıya gönder.
         if (targetColumn.IsFullAndSameColor(moveGroupBottomToTop[0]))
         {

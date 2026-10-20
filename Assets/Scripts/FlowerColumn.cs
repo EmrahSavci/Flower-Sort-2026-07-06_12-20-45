@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using System.Collections.Generic;
 using System.Drawing;
 using UnityEngine;
@@ -117,6 +117,8 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
     {
 
         InitFromContainer();
+        // YENI - Level en ustte buzla baslarsa da secilemez bir column olusmasin.
+        StartCoroutine(RevealExposedTop());
     }
     public void LoadColumnData(
     ColumnData columnData,
@@ -142,7 +144,11 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
 
             FlowerItem flower = Instantiate(flowerPrefab, slotsBottomToTop[i].anchoredPosition,Quaternion.identity, flowerContainer);
             flower.name = $"Flower_{colorId}_{i}";
+            // YENI - Freeze bir renk degil kilittir; buz altinda asil renk/sprite gorunur.
+            bool frozen = colorId == FlowerColorId.Freeze;
+            colorId = frozen ? columnData.GetFrozenFlowerColor(i) : colorId;
             flower.colorId = colorId;
+            flower.ConfigureFreeze(frozen);
             flower.currentColumn = this;
             flower.hiddenColorId = columnData.GetHiddenFlowerColor(i);
             flower.Rect.sizeDelta =Vector2.one* flowerScale;
@@ -320,9 +326,8 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
             Flowers[i].CanvasGroup.blocksRaycasts = true;
         }
 
-        var revealedTop = GetTopFlower();
-        if (revealedTop != null && revealedTop.colorId == FlowerColorId.Gray)
-            TryChangeTopGrayFlowerColor(revealedTop.hiddenColorId, loadedSpriteDatabase);
+        // YENI - Karistirma sonrasinda aciga cikan gri/buzlu cicegi de cozer.
+        yield return RevealExposedTop();
         isMixing = false;
         FlowerClickMoveController.Instance.backMoveButton.Clickable(false);
     }
@@ -375,6 +380,9 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
         if (count <= 0)
             return null;
 
+        // YENI - Makas, uzeri hala buzlu bir cicegi tasiyarak kilidi atlayamaz.
+        for (int i = clickedIndex; i < Flowers.Count; i++)
+            if (Flowers[i].IsMoveLocked) return null;
         return Flowers.GetRange(clickedIndex, count);
     }
     #endregion
@@ -402,13 +410,16 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
             return null;
         }
 
+        // YENI - Buzlu ust cicek animasyon tamamlanana kadar secilemez.
+        if (clickedFlower.IsMoveLocked) return null;
         FlowerColorId selectedColor = clickedFlower.colorId;
 
         int startIndex = topIndex;
 
         for (int i = topIndex - 1; i >= 0; i--)
         {
-            if (Flowers[i].colorId == selectedColor )
+            // YENI - Ayni renkte olsa bile alttaki buzlu cicek gruba katilmaz.
+            if (!Flowers[i].IsMoveLocked && Flowers[i].colorId == selectedColor )
                 startIndex = i;
             else
                 break;
@@ -433,7 +444,8 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
 
         FlowerItem topFlower = Flowers[Flowers.Count - 1];
        
-        return topFlower.colorId == colorId || topFlower.colorId==FlowerColorId.Rainbow;
+        // YENI - Kirilmakta olan buzun ustune yeni cicek birakilmaz.
+        return !topFlower.IsMoveLocked && (topFlower.colorId == colorId || topFlower.colorId==FlowerColorId.Rainbow);
     }
 
     public int GetAcceptableMoveCount(List<FlowerItem> selectedGroup)
@@ -443,6 +455,8 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
 
         if (IsCompleted || FreeSpace <= 0) return 0;
 
+        // YENI - Programatik tasimada da buz kilidi korunur.
+        foreach (var item in selectedGroup) if (item == null || item.IsMoveLocked) return 0;
         FlowerColorId selectedColor = selectedGroup[0].colorId;
         if(selectedColor==FlowerColorId.Rainbow)
             return Mathf.Min(selectedGroup.Count, FreeSpace);
@@ -467,7 +481,8 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
         // Rainbow is a wildcard; every ordinary flower must match this pot's target.
         foreach (FlowerItem flower in Flowers)
         {
-            if (flower.colorId != cupTargetColor && flower.colorId != FlowerColorId.Rainbow)
+            // YENI - Buzlu cicek bulunan column tamamlanmis sayilmaz.
+            if (flower.IsMoveLocked || (flower.colorId != cupTargetColor && flower.colorId != FlowerColorId.Rainbow))
                 return false;
         }
         return true;
@@ -581,6 +596,16 @@ public class FlowerColumn : MonoBehaviour, IPointerClickHandler
         }
 
         rect.position = targetWorldPosition;
+    }
+
+    // YENI - Normal tasima, makas ve mix ayni gri/buz acilma akisini kullanir.
+    public IEnumerator RevealExposedTop()
+    {
+        var top = GetTopFlower();
+        if (top == null) yield break;
+        if (top.colorId == FlowerColorId.Gray)
+            TryChangeTopGrayFlowerColor(top.hiddenColorId, loadedSpriteDatabase);
+        if (top.IsFrozen) yield return top.BreakFreeze();
     }
 
     #region Gray Flower Color Change

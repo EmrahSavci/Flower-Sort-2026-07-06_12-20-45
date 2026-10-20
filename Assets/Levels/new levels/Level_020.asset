@@ -26,7 +26,8 @@ MonoBehaviour:
     targetCupColor: 2
     hiddenFlowerTargetColor: 2
     hiddenFlowerColorsBottomToTop: 0c000000020000000c00000003000000060000000c000000060000000c000000
-    flowersBottomToTop: 020000000a000000030000000a0000000a000000060000000a00000006000000
+    frozenFlowerColorsBottomToTop: 0c0000000c000000030000000c0000000c0000000c0000000c0000000c000000
+    flowersBottomToTop: 020000000a0000000d0000000a0000000a000000060000000a00000006000000
   - rowIndex: 0
     columnIndex: 1
     hasCup: 1
@@ -34,7 +35,8 @@ MonoBehaviour:
     targetCupColor: 6
     hiddenFlowerTargetColor: 6
     hiddenFlowerColorsBottomToTop: 0c00000006000000070000000c000000070000000c000000070000000c000000
-    flowersBottomToTop: 060000000a0000000a000000070000000a000000070000000a00000007000000
+    frozenFlowerColorsBottomToTop: 0c0000000c0000000c000000070000000c0000000c0000000c0000000c000000
+    flowersBottomToTop: 060000000a0000000a0000000d0000000a000000070000000a00000007000000
   - rowIndex: 0
     columnIndex: 2
     hasCup: 1
@@ -42,7 +44,8 @@ MonoBehaviour:
     targetCupColor: 7
     hiddenFlowerTargetColor: 7
     hiddenFlowerColorsBottomToTop: 0c00000007000000020000000c000000020000000c000000020000000c000000
-    flowersBottomToTop: 070000000a0000000a000000020000000a000000020000000a00000002000000
+    frozenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c000000020000000c0000000c000000
+    flowersBottomToTop: 070000000a0000000a000000020000000a0000000d0000000a00000002000000
   - rowIndex: 0
     columnIndex: 3
     hasCup: 1
@@ -50,6 +53,7 @@ MonoBehaviour:
     targetCupColor: 3
     hiddenFlowerTargetColor: 3
     hiddenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c00000003000000060000000c000000
+    frozenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c0000000c0000000c0000000c000000
     flowersBottomToTop: 03000000030000000300000003000000030000000a0000000a00000006000000
   - rowIndex: 0
     columnIndex: 4
@@ -58,4 +62,5 @@ MonoBehaviour:
     targetCupColor: 12
     hiddenFlowerTargetColor: 12
     hiddenFlowerColorsBottomToTop: 
+    frozenFlowerColorsBottomToTop: 
     flowersBottomToTop: 

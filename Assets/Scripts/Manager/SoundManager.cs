@@ -25,7 +25,7 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AudioClip flowerDropSoundClip;
     [SerializeField] private AudioClip columnCompleteSoundClip;
     [SerializeField] private AudioClip wrongColumnSoundClip;
-
+    [SerializeField] private AudioClip iceBreakSoundClip;
     private void Awake()
     {
         Instance = this;
@@ -129,6 +129,13 @@ public class SoundManager : MonoBehaviour
         if (columnCompleteSoundClip != null)
         {
             sfxAudioSource.PlayOneShot(columnCompleteSoundClip);
+        }
+    }
+    public void PlayIceBreakSound()
+    {
+        if (iceBreakSoundClip != null)
+        {
+            sfxAudioSource.PlayOneShot(iceBreakSoundClip);
         }
     }
     public void PlayWrongColumnSound()

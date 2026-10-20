@@ -26,6 +26,7 @@ MonoBehaviour:
     targetCupColor: 2
     hiddenFlowerTargetColor: 5
     hiddenFlowerColorsBottomToTop: 0c0000000c00000005000000020000000c000000
+    frozenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c000000
     flowersBottomToTop: 02000000020000000a0000000a00000004000000
   - rowIndex: 0
     columnIndex: 1
@@ -34,6 +35,7 @@ MonoBehaviour:
     targetCupColor: 7
     hiddenFlowerTargetColor: 7
     hiddenFlowerColorsBottomToTop: 0c000000070000000c000000000000000c000000
+    frozenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c000000
     flowersBottomToTop: 070000000a000000040000000a00000008000000
   - rowIndex: 0
     columnIndex: 2
@@ -42,7 +44,8 @@ MonoBehaviour:
     targetCupColor: 8
     hiddenFlowerTargetColor: 12
     hiddenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c000000
-    flowersBottomToTop: 0700000007000000020000000700000005000000
+    frozenFlowerColorsBottomToTop: 070000000c0000000c0000000c0000000c000000
+    flowersBottomToTop: 0d00000007000000020000000700000005000000
   - rowIndex: 0
     columnIndex: 3
     hasCup: 1
@@ -50,7 +53,8 @@ MonoBehaviour:
     targetCupColor: 4
     hiddenFlowerTargetColor: 4
     hiddenFlowerColorsBottomToTop: 0c0000000c000000040000000c0000000c000000
-    flowersBottomToTop: 04000000040000000a0000000800000000000000
+    frozenFlowerColorsBottomToTop: 0c0000000c0000000c000000080000000c000000
+    flowersBottomToTop: 04000000040000000a0000000d00000000000000
   - rowIndex: 0
     columnIndex: 4
     hasCup: 1
@@ -58,7 +62,8 @@ MonoBehaviour:
     targetCupColor: 5
     hiddenFlowerTargetColor: 12
     hiddenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c000000
-    flowersBottomToTop: 0500000005000000050000000800000008000000
+    frozenFlowerColorsBottomToTop: 0c0000000c000000050000000c0000000c000000
+    flowersBottomToTop: 05000000050000000d0000000800000008000000
   - rowIndex: 0
     columnIndex: 5
     hasCup: 1
@@ -66,7 +71,8 @@ MonoBehaviour:
     targetCupColor: 0
     hiddenFlowerTargetColor: 12
     hiddenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c000000
-    flowersBottomToTop: 0000000000000000000000000200000008000000
+    frozenFlowerColorsBottomToTop: 0c0000000c0000000c000000020000000c000000
+    flowersBottomToTop: 0000000000000000000000000d00000008000000
   - rowIndex: 0
     columnIndex: 6
     hasCup: 0
@@ -74,4 +80,5 @@ MonoBehaviour:
     targetCupColor: 12
     hiddenFlowerTargetColor: 12
     hiddenFlowerColorsBottomToTop: 
+    frozenFlowerColorsBottomToTop: 
     flowersBottomToTop: 

@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "LevelData", menuName = "Flower Sort/Level Data")]
@@ -27,6 +27,22 @@ public class ColumnData
     public FlowerColorId hiddenFlowerTargetColor;
     [Tooltip("Per-slot hidden colors, bottom to top. Empty/missing entries use hiddenFlowerTargetColor for older levels.")]
     public List<FlowerColorId> hiddenFlowerColorsBottomToTop = new List<FlowerColorId>();
+
+    // YENI - Freeze slotunun buz altinda gorunen gercek rengi (alttan uste).
+    [Tooltip("Freeze slotlari icin gorunur renk. Normal slotlara Empty yazin.")]
+    public List<FlowerColorId> frozenFlowerColorsBottomToTop = new List<FlowerColorId>();
+
+    public FlowerColorId GetFrozenFlowerColor(int slot)
+    {
+        // YENI - Eksik eski veride gecerli hedef rengini kullanarak kilitlenmeyi onler.
+        if (frozenFlowerColorsBottomToTop != null && slot >= 0 && slot < frozenFlowerColorsBottomToTop.Count)
+        {
+            var color = frozenFlowerColorsBottomToTop[slot];
+            if (color >= FlowerColorId.Blue && color <= FlowerColorId.Black) return color;
+        }
+        return targetCupColor >= FlowerColorId.Blue && targetCupColor <= FlowerColorId.Black
+            ? targetCupColor : FlowerColorId.Blue;
+    }
 
     public FlowerColorId GetHiddenFlowerColor(int slot)
     {

@@ -11,6 +11,8 @@ public class LevelLoader : MonoBehaviour
     [Header("Oynatılacak Level")]
     [SerializeField] private bool isTestLevel;
     [SerializeField] private int testLevelIndex = 0;
+    // YENI - Ayri freeze test asset'i; kampanyanin 250 level listesini degistirmez.
+    [SerializeField] private LevelData testLevelData;
     [SerializeField] private LevelData currentLevelData;
 
     [Header("Sahnedeki hazır columnlar")]
@@ -43,7 +45,16 @@ public class LevelLoader : MonoBehaviour
         if (!HasLevel(index)) return false;
         analyticsTutorial = false;
         if(isTestLevel)
-        {   GameData.SetLevel(testLevelIndex);
+        {
+            // YENI - Ozel test leveli kayitli level numarasini degistirmeden yuklenir.
+            if (testLevelData != null)
+            {
+                CurrentLevelIndex = 0;
+                currentLevelData = testLevelData;
+                LoadCurrentLevel();
+                return true;
+            }
+            GameData.SetLevel(testLevelIndex);
             CurrentLevelIndex = testLevelIndex;
             currentLevelData = levels[testLevelIndex - 1];
         }

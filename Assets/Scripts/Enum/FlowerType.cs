@@ -1,4 +1,4 @@
-public enum FlowerColorId
+﻿public enum FlowerColorId
 {
     Blue,
     Pink,
@@ -13,5 +13,7 @@ public enum FlowerColorId
 
     Gray,
     Rainbow,
-    Empty
+    // DEGISTI - Eski level dosyalarinda Empty=12; yeni enum bunu kaydirmamali.
+    Freeze = 13,
+    Empty = 12
 }
