@@ -1,4 +1,4 @@
-﻿using Cysharp.Threading.Tasks;
+using Cysharp.Threading.Tasks;
 using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
@@ -171,7 +171,6 @@ public class LevelLoader : MonoBehaviour
         Debug.Log($"Level yüklendi: {(CurrentLevelIndex > 0 ? CurrentLevelIndex : currentLevelData.levelNumber)}");
 
         FlowerClickMoveController.Instance.backMoveButton.Clickable(false);
-        YsoCorp.GameUtils.YCManager.instance.OnGameStarted(CurrentLevelIndex);
         // Başarılı yükleme sonunda, gerçekten oynanan level numarasıyla Start gönder.
         LevelProgressionAnalytics.Begin(CurrentLevelIndex > 0 ? CurrentLevelIndex : currentLevelData.levelNumber, analyticsTutorial);
     }
@@ -244,7 +243,6 @@ public class LevelLoader : MonoBehaviour
             int analyticsAttempt = LevelProgressionAnalytics.AttemptToken;
             await UniTask.Delay(2000);
             LevelFailed?.Invoke();
-            YsoCorp.GameUtils.YCManager.instance.OnGameFinished(false);
             LevelProgressionAnalytics.Fail(analyticsAttempt);
            
         }

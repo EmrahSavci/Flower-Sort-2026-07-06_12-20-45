@@ -1,4 +1,4 @@
-﻿using Cysharp.Threading.Tasks;
+using Cysharp.Threading.Tasks;
 using System;
 using System.Collections;
 using System.Threading.Tasks;
@@ -220,7 +220,6 @@ public class LevelFlow : MonoBehaviour
         rewardText.text = rewardClaim.amount.ToString();
         topPanel.SetActive(false);
         celebration = StartCoroutine(Celebrate());
-        YsoCorp.GameUtils.YCManager.instance.OnGameFinished(true);
     }
     private void OnLevelFailed()
     {
