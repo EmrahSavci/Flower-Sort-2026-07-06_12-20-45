@@ -16,9 +16,6 @@ namespace GameAnalyticsSDK.Wrapper
 #if gameanalytics_mopub_enabled
         private static readonly AndroidJavaClass MoPubClass = new AndroidJavaClass("com.mopub.unity.MoPubUnityPlugin");
 #endif
-#if gameanalytics_topon_enabled
-        private static readonly AndroidJavaClass TopOnClass = new AndroidJavaClass("com.anythink.core.api.ATSDK");
-#endif
 
         private static void configureAvailableCustomDimensions01(string list)
         {
@@ -142,6 +139,14 @@ namespace GameAnalyticsSDK.Wrapper
         private static void addBusinessEventWithReceipt(string currency, int amount, string itemType, string itemId, string cartType, string receipt, string store, string signature, string fields, bool mergeFields)
         {
             GA.CallStatic("addBusinessEvent", currency, amount, itemType, itemId, cartType, receipt, store, signature, fields, mergeFields);
+        }
+
+        private static void addBusinessEventWithReceiptInfo(string currency, int amount, string itemType, string itemId, string cartType, string store, string productId, string purchaseToken, string fields, bool mergeFields)
+        {
+            using (var receiptInfo = new AndroidJavaObject("com.gameanalytics.sdk.events.ReceiptInfo", store, productId, purchaseToken))
+            {
+                GA.CallStatic("addBusinessEvent", currency, amount, itemType, itemId, cartType, receiptInfo, fields, mergeFields);
+            }
         }
 
         private static void addResourceEvent(int flowType, string currency, float amount, string itemType, string itemId, string fields, bool mergeFields)

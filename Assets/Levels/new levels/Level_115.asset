@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Level_115
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelNumber: 115
-  moveLimit: 43
+  moveLimit: 72
   columnCapacity: 6
   columnCount: 7
   flowerScale: 120
@@ -24,49 +24,55 @@ MonoBehaviour:
     hasCup: 1
     isEmptyColumn: 0
     targetCupColor: 9
-    hiddenFlowerTargetColor: 9
-    hiddenFlowerColorsBottomToTop: 0c0000000c0000000c00000009000000030000000c000000
-    flowersBottomToTop: 0900000009000000090000000a0000000a00000001000000
+    hiddenFlowerTargetColor: 8
+    hiddenFlowerColorsBottomToTop: 0c0000000c0000000c000000080000000c0000000c000000
+    frozenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c0000000c000000
+    flowersBottomToTop: 0300000003000000060000000a0000000300000009000000
   - rowIndex: 0
     columnIndex: 1
     hasCup: 1
     isEmptyColumn: 0
-    targetCupColor: 2
+    targetCupColor: 8
     hiddenFlowerTargetColor: 8
-    hiddenFlowerColorsBottomToTop: 0c0000000c0000000c00000008000000010000000c000000
-    flowersBottomToTop: 0200000002000000090000000a0000000a00000008000000
+    hiddenFlowerColorsBottomToTop: 08000000010000000c0000000c0000000c0000000c000000
+    frozenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c0000000c000000
+    flowersBottomToTop: 0a0000000a00000008000000010000000900000002000000
   - rowIndex: 0
     columnIndex: 2
     hasCup: 1
     isEmptyColumn: 0
-    targetCupColor: 3
-    hiddenFlowerTargetColor: 2
-    hiddenFlowerColorsBottomToTop: 0c000000020000000c000000060000000c0000000c000000
-    flowersBottomToTop: 030000000a000000060000000a0000000200000008000000
+    targetCupColor: 1
+    hiddenFlowerTargetColor: 9
+    hiddenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c000000090000000c000000
+    frozenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c0000000c000000
+    flowersBottomToTop: 010000000100000001000000030000000a00000009000000
   - rowIndex: 0
     columnIndex: 3
     hasCup: 1
     isEmptyColumn: 0
-    targetCupColor: 8
-    hiddenFlowerTargetColor: 12
-    hiddenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c0000000c000000
-    flowersBottomToTop: 080000000800000008000000020000000100000001000000
+    targetCupColor: 3
+    hiddenFlowerTargetColor: 3
+    hiddenFlowerColorsBottomToTop: 030000000c0000000c0000000c0000000c0000000c000000
+    frozenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c0000000c000000
+    flowersBottomToTop: 0a0000000600000006000000080000000200000002000000
   - rowIndex: 0
     columnIndex: 4
     hasCup: 1
     isEmptyColumn: 0
-    targetCupColor: 1
-    hiddenFlowerTargetColor: 3
-    hiddenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c000000030000000c000000
-    flowersBottomToTop: 030000000300000003000000020000000a00000001000000
+    targetCupColor: 2
+    hiddenFlowerTargetColor: 2
+    hiddenFlowerColorsBottomToTop: 0c0000000c0000000c000000020000000c0000000c000000
+    frozenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c0000000c000000
+    flowersBottomToTop: 0200000002000000080000000a0000000800000009000000
   - rowIndex: 0
     columnIndex: 5
     hasCup: 1
     isEmptyColumn: 0
     targetCupColor: 6
-    hiddenFlowerTargetColor: 12
-    hiddenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c0000000c000000
-    flowersBottomToTop: 060000000600000006000000060000000900000001000000
+    hiddenFlowerTargetColor: 6
+    hiddenFlowerColorsBottomToTop: 0c0000000c000000060000000c0000000c0000000c000000
+    frozenFlowerColorsBottomToTop: 0c0000000c0000000c0000000c0000000c0000000c000000
+    flowersBottomToTop: 06000000060000000a000000010000000300000009000000
   - rowIndex: 0
     columnIndex: 6
     hasCup: 0
@@ -74,4 +80,5 @@ MonoBehaviour:
     targetCupColor: 12
     hiddenFlowerTargetColor: 12
     hiddenFlowerColorsBottomToTop: 
+    frozenFlowerColorsBottomToTop: 
     flowersBottomToTop: 

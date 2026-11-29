@@ -142,6 +142,7 @@ public class LevelFlow : MonoBehaviour
         if (firstGameTutorial != null) firstGameTutorial.Cancel();
         startRequest++;
         startingLevel = false;
+        // YENI: Ana menuye donuldugunde banner gizlenir.
         if (bannerAds != null) bannerAds.Hide();
         running = false;
         ClearOverlays();
@@ -179,7 +180,8 @@ public class LevelFlow : MonoBehaviour
         else running = loader.LoadLevel(GameData.LevelIndex);
         foreach(var booster in gameIn.GetComponentsInChildren<BoosterBase>(true)) booster.BoosterData();
         if (!running) ShowMenu();
-      //  else if (!tutorial && bannerAds != null) bannerAds.Show();
+      // YENI: Level veya tutorial oynanirken banner gosterilir.
+        else if (bannerAds != null) bannerAds.Show();
         
     }
     public void FinishTutorial()
@@ -245,7 +247,7 @@ public class LevelFlow : MonoBehaviour
         if (SoundManager.Instance != null) SoundManager.Instance.PlayWinSound();
         yield return new WaitForSecondsRealtime(confettiDelay);
         bool adClosed = false;
-        if (interstitialAds != null && interstitialAds.TryShow(() => adClosed = true))
+        if (interstitialAds != null && interstitialAds.TryShowAfterLevel(loader.CurrentLevelIndex, () => adClosed = true))
             yield return new WaitUntil(() => adClosed);
         if (!running || !completed) yield break;
        // completePanel.transform.SetAsLastSibling();
@@ -260,6 +262,9 @@ public class LevelFlow : MonoBehaviour
     }
     public void NextLevel()
     {
+        // YENI: Odullu reklam bitmeden yeni levele ve odul animasyonuna gecme.
+        if (adController != null && adController.FullScreenBusy) return;
+        if (rewardClaim != null && rewardClaim.pending) return;
         coinEarnAnimation.Play(
             rewardCoin,
             coinAnimationStartPos,
@@ -285,6 +290,7 @@ public class LevelFlow : MonoBehaviour
     private void RefreshRewardButton()
     {
         bool ready = rewardedAds != null && rewardedAds.IsReady;
+        if (earnCoinButton != null) earnCoinButton.interactable = ready;
         bool available = completed && rewardClaim != null && !rewardClaim.claimed && !rewardClaim.pending;
         if (doubleRewardButton != null) doubleRewardButton.interactable = available && ready;
         if (doubleRewardLabel != null)
@@ -301,15 +307,10 @@ public class LevelFlow : MonoBehaviour
         {
             if (claim.claimed) return;
             claim.claimed = true;
-            coinEarnAnimation.Play(
-            rewardCoin,
-            coinAnimationStartPos,
-            () =>
-            {
-                GameData.AddCoins(rewardClaim.amount);
-               
-            }
-        );
+            // YENI: Odul reklam onayinda kaydolur; gorsel animasyona bagli degildir.
+            GameData.AddCoins(claim.amount);
+            if (this != null && coinEarnAnimation != null)
+                coinEarnAnimation.Play(rewardCoin, coinAnimationStartPos, () => { });
             if (this != null && ReferenceEquals(rewardClaim, claim))
             {
                 rewardText.text = (claim.amount * 2).ToString();
@@ -325,29 +326,16 @@ public class LevelFlow : MonoBehaviour
     }
     public void WacthEarnCoinReward()
     {
+        // AdMob odul onayinda sabit altin miktarini bir kez kaydet.
+        if (rewardedAds == null || !rewardedAds.IsReady) { RefreshRewardButton(); return; }
+        int amount = earnCoinAmount;
         if (earnCoinButton != null) earnCoinButton.interactable = false;
-        if (rewardedAds != null && rewardedAds.IsReady)
+        bool started = rewardedAds.TryShow(() =>
         {
-            rewardedAds.TryShow(() =>
-            {
-                coinEarnAnimation.Play(
-            rewardCoin,
-            rewardCoinSpawnPos,
-            () =>
-            {
-                GameData.AddCoins(earnCoinAmount);
-
-            });
-
-
-            }, () =>
-            {
-                if (earnCoinButton != null) earnCoinButton.interactable = true;
-            });
-        }
-        else
-        {
-            if (earnCoinButton != null) earnCoinButton.interactable = true;
-        }
+            GameData.AddCoins(amount);
+            if (this != null && coinEarnAnimation != null)
+                coinEarnAnimation.Play(rewardCoin, rewardCoinSpawnPos, () => { });
+        }, () => { if (this != null) RefreshRewardButton(); });
+        if (!started) RefreshRewardButton();
     }
 }

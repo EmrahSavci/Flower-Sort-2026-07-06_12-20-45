@@ -13,6 +13,7 @@ public class SoundManager : MonoBehaviour
     [Header("Audio Clips")]
     [SerializeField] private AudioClip backgroundMusic;
     [SerializeField] private AudioClip buttonClickSound;
+    [SerializeField] private AudioClip buttonCloseSound;
     [SerializeField] private AudioClip winSoundClip;
     [SerializeField] private AudioClip loseSoundClip;
     [SerializeField] private AudioClip flowerMoveSoundClip;
@@ -52,6 +53,13 @@ public class SoundManager : MonoBehaviour
         if (buttonClickSound != null)
         {
             sfxAudioSource.PlayOneShot(buttonClickSound);
+        }
+    }
+    public void PlayButtonCloseSound()
+    {
+        if (buttonCloseSound != null)
+        {
+            sfxAudioSource.PlayOneShot(buttonCloseSound);
         }
     }
     public void PlayWinSound()

@@ -12,50 +12,34 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6f78192cec1344d83a177ac5e6139ab3, type: 3}
   m_Name: Settings
   m_EditorClassIdentifier: Assembly-CSharp::GameAnalyticsSDK.Setup.Settings
-  TotalMessagesSubmitted: 0
-  TotalMessagesFailed: 0
-  DesignMessagesSubmitted: 0
-  DesignMessagesFailed: 0
-  QualityMessagesSubmitted: 0
-  QualityMessagesFailed: 0
-  ErrorMessagesSubmitted: 0
-  ErrorMessagesFailed: 0
-  BusinessMessagesSubmitted: 0
-  BusinessMessagesFailed: 0
-  UserMessagesSubmitted: 0
-  UserMessagesFailed: 0
-  CustomArea: 
   gameKey:
-  - 22cb170cdc21e5ea78183ed305f2ecf9
+  - 65b96bfd80465e913ef80fbf62a1da14
   secretKey:
-  - 33815c35b249283e6eb8fc3cbc30d389d7c3d598
+  - 63e51562d761089b90238965e778edb946f9bea0
   Build:
   - 0.1
   SelectedPlatformOrganization:
-  - Voodoo
+  - 
   SelectedPlatformStudio:
-  - Voodoo
+  - 
   SelectedPlatformGame:
-  - Flower Sort - android (EmrahSAVC?)
-  SelectedPlatformGameID: 5d6b0500
-  SelectedOrganization: 01000000
-  SelectedStudio: 01000000
-  SelectedGame: 01000000
-  NewVersion: 
-  Changes: 
-  SignUpOpen: 1
+  - 
+  SelectedPlatformGameID: ffffffff
+  SelectedOrganization: 00000000
+  SelectedStudio: 00000000
+  SelectedGame: 00000000
+  NewVersion: 8.3.1
+  Changes: 'Fixed:
+
+    - Android: native SDK updated to 7.2.1, fixes a startup crash
+    on some Android 14 devices (#65)'
   StudioName: Emrah Savci
   GameName: Flower Sort
-  OrganizationName: 
-  OrganizationIdentifier: 
   EmailGA: emrahsavci63@gmail.com
-  IntroScreen: 0
   InfoLogEditor: 1
   InfoLogBuild: 1
   VerboseLogBuild: 0
   UseManualSessionHandling: 0
-  SendExampleGameDataToMyGame: 0
-  InternetConnectivity: 0
   CustomDimensions01: []
   CustomDimensions02: []
   CustomDimensions03: []
@@ -63,41 +47,16 @@ MonoBehaviour:
   ResourceCurrencies: []
   LastCreatedGamePlatform: 0
   Platforms: 0b000000
-  CurrentInspectorState: 0
-  ClosedHints: 
-  DisplayHints: 0
-  DisplayHintsScrollState: {x: 0, y: 0}
-  Logo: {fileID: 0}
-  UpdateIcon: {fileID: 0}
-  InfoIcon: {fileID: 0}
-  DeleteIcon: {fileID: 0}
-  GameIcon: {fileID: 0}
-  HomeIcon: {fileID: 0}
-  InstrumentIcon: {fileID: 0}
-  QuestionIcon: {fileID: 0}
-  UserIcon: {fileID: 0}
-  AmazonIcon: {fileID: 0}
-  GooglePlayIcon: {fileID: 0}
-  iosIcon: {fileID: 0}
-  macIcon: {fileID: 0}
-  windowsPhoneIcon: {fileID: 0}
   UsePlayerSettingsBuildNumber: 0
+  BuildNumberAutoDetect: 01
   SubmitErrors: 1
   NativeErrorReporting: 0
   MaxErrorCount: 10
   SubmitFpsAverage: 0
   SubmitFpsCritical: 0
-  IncludeGooglePlay: 1
   FpsCriticalThreshold: 20
   FpsCirticalSubmitInterval: 1
-  PlatformFoldOut: 
-  CustomDimensions01FoldOut: 0
-  CustomDimensions02FoldOut: 0
-  CustomDimensions03FoldOut: 0
-  ResourceItemTypesFoldOut: 0
-  ResourceCurrenciesFoldOut: 0
   EnableMemoryHistogram: 0
-  EnableHealthEvent: 0
   EnableFPSHistogram: 0
   EnableSDKInitEvent: 0
   EnableHardwareTracking: 0

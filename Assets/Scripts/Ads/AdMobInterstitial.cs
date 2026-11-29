@@ -12,6 +12,12 @@ public sealed class AdMobInterstitial : MonoBehaviour
     private bool loading, showing;
     private float retryAt, loadedAt;
     private void Awake() { controller = GetComponent<AdMobController>(); }
+    // YENI: Ilk level dahil her tamamlama sonunda hazir reklam gosterilir; sure/level siniri yoktur.
+    public bool TryShowAfterLevel(int level, Action onClosed)
+    {
+
+        return TryShow(onClosed);
+    }
     private void Update()
     {
         if (showing || !controller.IsReady) return;
@@ -43,10 +49,12 @@ public sealed class AdMobInterstitial : MonoBehaviour
         showing = true;
         var current = ad;
         bool finished = false;
+
         void Finish()
         {
             if (finished) return;
             finished = true;
+
             current.Destroy(); ad = null; showing = false; retryAt = 0;
             controller.EndFullScreen(this);
             onClosed?.Invoke();
